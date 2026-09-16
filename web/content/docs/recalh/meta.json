@@ -1,0 +1,15 @@
+{
+  "title": "RECALH",
+  "description": "Registro de Calificaciones Históricas de SIEMPRE.NET",
+  "icon": "History",
+  "pages": [
+    "---Introducción---",
+    "...introduccion",
+    "---Cuentas---",
+    "...cuentas",
+    "---Ajustes---",
+    "...ajustes",
+    "---Calificaciones---",
+    "...calificaciones"
+  ]
+}

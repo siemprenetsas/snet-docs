@@ -1,0 +1,19 @@
+{
+  "title": "Páginas web",
+  "description": "Ayuda de WordPress para sitios institucionales SIEMPRE.NET",
+  "icon": "Globe",
+  "pages": [
+    "---WordPress---",
+    "...wordpress",
+    "---Escritorio---",
+    "...escritorio",
+    "---Entradas---",
+    "...entradas",
+    "---Medios---",
+    "...medios",
+    "---Usuarios---",
+    "...usuarios",
+    "---Elementor---",
+    "...elementor"
+  ]
+}

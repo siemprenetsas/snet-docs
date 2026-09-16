@@ -1,0 +1,23 @@
+{
+  "title": "MORCE",
+  "description": "Módulo de Orientación y Convivencia Escolar de SIEMPRE.NET",
+  "icon": "HeartHandshake",
+  "pages": [
+    "---Primeros pasos---",
+    "...pasos-iniciales",
+    "---Interfaz---",
+    "...interfaz",
+    "---Institución---",
+    "...institucion",
+    "---Administración---",
+    "...administracion",
+    "---Proyectos---",
+    "...proyectos",
+    "---Orientación---",
+    "...orientacion",
+    "---Convivencia---",
+    "...convivencia",
+    "---Capacitación virtual---",
+    "...capacitacion"
+  ]
+}

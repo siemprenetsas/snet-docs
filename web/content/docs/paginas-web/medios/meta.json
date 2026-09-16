@@ -1,0 +1,5 @@
+{
+  "title": "Medios",
+  "icon": "Images",
+  "pages": ["biblioteca", "anadir-nuevo", "editar-imagen", "subir-videos"]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Google Workspace",
+  "description": "Google Workspace for Education de SIEMPRE.NET",
+  "icon": "Mail",
+  "pages": [
+    "---Plataforma---",
+    "...introduccion",
+    "---Consola Admin---",
+    "...consola-admin",
+    "---Todos los usuarios---",
+    "...todos-los-usuarios",
+    "---Dudas frecuentes---",
+    "...dudas-frecuentes"
+  ]
+}

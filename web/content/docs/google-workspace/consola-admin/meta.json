@@ -1,0 +1,12 @@
+{
+  "title": "Consola Admin",
+  "icon": "Shield",
+  "pages": [
+    "ingresar-consola-admin",
+    "correos-masivos",
+    "correos-manuales",
+    "administracion-de-usuarios",
+    "creacion-de-grupos",
+    "informes-en-sinai"
+  ]
+}

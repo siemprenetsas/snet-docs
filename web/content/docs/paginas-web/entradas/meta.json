@@ -1,0 +1,5 @@
+{
+  "title": "Entradas",
+  "icon": "FileText",
+  "pages": ["todas-las-entradas", "anadir-nueva", "categorias", "etiquetas"]
+}

@@ -1,0 +1,7 @@
+{
+  "title": "Cuentas",
+  "icon": "Users",
+  "pages": [
+    "gestion-de-usuarios"
+  ]
+}

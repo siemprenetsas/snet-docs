@@ -1,0 +1,11 @@
+{
+  "title": "Página principal del curso",
+  "icon": "LayoutDashboard",
+  "pages": [
+    "texto-de-introduccion",
+    "ocultar-y-personalizar-iconos",
+    "herramientas-de-creacion-de-contenidos",
+    "herramientas-de-administracion",
+    "herramientas-de-interaccion"
+  ]
+}

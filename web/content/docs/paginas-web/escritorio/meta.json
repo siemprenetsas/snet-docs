@@ -1,0 +1,5 @@
+{
+  "title": "Escritorio",
+  "icon": "Monitor",
+  "pages": ["escritorio", "actualizaciones"]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Productos",
+  "description": "Centro de ayuda de SIEMPRE.NET",
+  "root": true,
+  "pages": [
+    "chamilo",
+    "sistema-electoral",
+    "morce",
+    "recalh",
+    "paginas-web",
+    "google-workspace"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Calificaciones",
+  "icon": "FileText",
+  "pages": [
+    "registrar-estudiantes",
+    "certificado-y-recuperaciones"
+  ]
+}

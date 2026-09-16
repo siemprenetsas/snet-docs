@@ -1,0 +1,12 @@
+{
+  "title": "Pasos iniciales",
+  "icon": "LogIn",
+  "pages": [
+    "que-es-chamilo",
+    "como-ingresar-a-chamilo",
+    "generalidades",
+    "creacion-de-cursos",
+    "administracion-del-curso",
+    "editor-de-contenido"
+  ]
+}

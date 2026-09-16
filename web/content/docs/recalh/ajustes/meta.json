@@ -1,0 +1,9 @@
+{
+  "title": "Ajustes",
+  "icon": "CalendarDays",
+  "pages": [
+    "calendarios",
+    "modelos-y-grados",
+    "areas-e-intensidades"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Tareas",
+  "icon": "ClipboardList",
+  "pages": [
+    "tareas",
+    "como-crear-una-tarea",
+    "calificar-tareas"
+  ]
+}

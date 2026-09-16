@@ -1,0 +1,12 @@
+# See https://help.github.com/articles/ignoring-files/
+
+node_modules
+.next/
+out/
+.source/
+.DS_Store
+*.pem
+.env*
+.vercel
+*.tsbuildinfo
+next-env.d.ts

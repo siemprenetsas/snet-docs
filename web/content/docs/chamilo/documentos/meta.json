@@ -1,0 +1,15 @@
+{
+  "title": "Documentos",
+  "icon": "FolderOpen",
+  "pages": [
+    "documentos",
+    "crear-documento",
+    "dibujar",
+    "grabar-mi-voz",
+    "enviar-documento",
+    "crear-una-carpeta",
+    "ver-presentacion",
+    "cuota-de-espacio-del-curso",
+    "guardando-documentos-zip"
+  ]
+}

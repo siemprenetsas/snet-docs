@@ -1,0 +1,29 @@
+{
+  "title": "Chamilo",
+  "description": "Aula virtual LMS de SIEMPRE.NET",
+  "icon": "GraduationCap",
+  "pages": [
+    "---Pasos iniciales---",
+    "...pasos-iniciales",
+    "---Página principal del curso---",
+    "...pagina-principal",
+    "---Descripción del curso---",
+    "...descripcion-del-curso",
+    "---Documentos---",
+    "...documentos",
+    "---Lecciones---",
+    "...lecciones",
+    "---Enlaces---",
+    "...enlaces",
+    "---Ejercicios---",
+    "...ejercicios",
+    "---Foros---",
+    "...foros",
+    "---Usuarios---",
+    "...usuarios",
+    "---Tareas---",
+    "...tareas",
+    "---Capacitación---",
+    "...capacitacion"
+  ]
+}

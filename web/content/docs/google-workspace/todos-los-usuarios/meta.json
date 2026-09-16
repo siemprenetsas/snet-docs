@@ -1,0 +1,10 @@
+{
+  "title": "Todos los usuarios",
+  "icon": "HardDrive",
+  "pages": [
+    "como-ingresar",
+    "recuperar-contrasena",
+    "calendar-y-meet",
+    "google-drive"
+  ]
+}

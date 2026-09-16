@@ -1,0 +1,13 @@
+{
+  "title": "Ejercicios",
+  "icon": "ListChecks",
+  "pages": [
+    "ejercicios",
+    "crear-ejercicio",
+    "parametros-avanzados",
+    "calificar-ejercicios",
+    "banco-de-preguntas",
+    "---Tipos de ejercicios---",
+    "...tipos-de-ejercicios"
+  ]
+}

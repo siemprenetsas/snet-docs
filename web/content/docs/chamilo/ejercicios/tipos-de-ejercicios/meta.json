@@ -1,0 +1,23 @@
+{
+  "title": "Tipos de ejercicios",
+  "icon": "ListChecks",
+  "pages": [
+    "anadir-preguntas",
+    "respuesta-unica",
+    "respuesta-multiple",
+    "rellenar-blancos",
+    "expresion-oral",
+    "hotspot",
+    "combinacion-exacta",
+    "relacionar",
+    "respuesta-abierta",
+    "respuesta-unica-con-no-se",
+    "verdadero-falso-multiple",
+    "combinacion-verdadero-falso",
+    "respuesta-global-multiple",
+    "pregunta-calculada",
+    "respuesta-de-imagen-unica",
+    "arrastrable",
+    "correspondencia-arrastrable"
+  ]
+}

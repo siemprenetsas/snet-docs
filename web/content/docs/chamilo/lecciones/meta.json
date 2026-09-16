@@ -1,0 +1,11 @@
+{
+  "title": "Lecciones",
+  "icon": "BookOpen",
+  "pages": [
+    "lecciones",
+    "como-crear-una-leccion",
+    "configuracion-de-las-lecciones",
+    "agregar-contenido-a-la-leccion",
+    "prerrequisitos"
+  ]
+}
