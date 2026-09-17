@@ -8,6 +8,7 @@ export const docs = defineDocs({
     schema: pageSchema.extend({
       guide: z.boolean().optional(),
       section: z.boolean().optional(),
+      product: z.boolean().optional(),
     }).passthrough(),
     postprocess: {
       includeProcessedMarkdown: true,

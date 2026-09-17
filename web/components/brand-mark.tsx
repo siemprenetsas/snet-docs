@@ -4,25 +4,39 @@ import { cn } from '@/lib/cn';
 
 export function BrandMark({
   compact = false,
+  linked = true,
   className,
 }: {
   compact?: boolean;
+  linked?: boolean;
   className?: string;
 }) {
-  return (
-    <Link href="/" className={cn('snet-brand', compact && 'is-compact', className)}>
+  const classNames = cn('snet-brand', compact && 'is-compact', className);
+  const inner = (
+    <>
       <Image
         src="/images/brand/siempre-net.png"
-        alt=""
+        alt="SIEMPRE.NET"
         width={48}
         height={48}
         className="snet-brand-mark"
         priority
+        unoptimized
       />
       <span>
         <strong>SIEMPRE.NET</strong>
         <small>Centro de ayuda</small>
       </span>
+    </>
+  );
+
+  if (!linked) {
+    return <span className={classNames}>{inner}</span>;
+  }
+
+  return (
+    <Link href="/" className={classNames}>
+      {inner}
     </Link>
   );
 }

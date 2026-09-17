@@ -92,3 +92,19 @@ export const catalogProducts = products.filter((product) => !product.featured);
 export function isExternalHref(href: string) {
   return href.startsWith('https://') || href.startsWith('http://');
 }
+
+export function isSinaiHref(href: string) {
+  const [path] = href.split(/[?#]/);
+  return (
+    path.startsWith('https://ayudasinai.siempre.net.co') ||
+    path.startsWith('http://ayudasinai.siempre.net.co') ||
+    path === '/docs/sinai' ||
+    path.startsWith('/docs/sinai/') ||
+    path === '/sinai' ||
+    path.startsWith('/sinai/')
+  );
+}
+
+export function opensInNewWindow(href: string) {
+  return isSinaiHref(href);
+}

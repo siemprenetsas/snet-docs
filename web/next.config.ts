@@ -9,12 +9,20 @@ const nextConfig: NextConfig = {
   },
   async rewrites() {
     return [
+      { source: '/chamilo', destination: '/docs/chamilo' },
       { source: '/chamilo/:path*', destination: '/docs/chamilo/:path*' },
       { source: '/sistema-electoral', destination: '/docs/sistema-electoral' },
       { source: '/sistema-electoral/:path*', destination: '/docs/sistema-electoral/:path*' },
+      { source: '/morce', destination: '/docs/morce' },
       { source: '/morce/:path*', destination: '/docs/morce/:path*' },
+      { source: '/recalh', destination: '/docs/recalh' },
       { source: '/recalh/:path*', destination: '/docs/recalh/:path*' },
+      { source: '/paginas-web', destination: '/docs/paginas-web' },
       { source: '/paginas-web/:path*', destination: '/docs/paginas-web/:path*' },
+      {
+        source: '/google-workspace-for-education',
+        destination: '/docs/google-workspace',
+      },
       {
         source: '/google-workspace-for-education/:path*',
         destination: '/docs/google-workspace/:path*',

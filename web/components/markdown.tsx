@@ -16,6 +16,7 @@ import { DynamicCodeBlock } from 'fumadocs-ui/components/dynamic-codeblock';
 import defaultMdxComponents from 'fumadocs-ui/mdx';
 import { visit } from 'unist-util-visit';
 import type { ElementContent, Root, RootContent } from 'hast';
+import { opensInNewWindow } from '@/lib/products';
 
 export interface Processor {
   process: (content: string) => Promise<ReactNode>;
@@ -78,10 +79,13 @@ function createProcessor(): Processor {
 }
 
 function ChatLink({ href, onClick, ...props }: ComponentProps<'a'>) {
+  const newWindow = href ? opensInNewWindow(href) : false;
+
   return (
     <a
       href={href}
       {...props}
+      {...(newWindow ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
       onClick={(event) => {
         onClick?.(event);
         if (!event.defaultPrevented) event.stopPropagation();

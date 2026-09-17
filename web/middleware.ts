@@ -8,5 +8,19 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/docs/:path*', '/paginas-web/:path*', '/morce/:path*', '/recalh/:path*', '/chamilo/:path*', '/sistema-electoral/:path*', '/google-workspace-for-education/:path*'],
+  matcher: [
+    '/docs/:path*',
+    '/paginas-web',
+    '/paginas-web/:path*',
+    '/morce',
+    '/morce/:path*',
+    '/recalh',
+    '/recalh/:path*',
+    '/chamilo',
+    '/chamilo/:path*',
+    '/sistema-electoral',
+    '/sistema-electoral/:path*',
+    '/google-workspace-for-education',
+    '/google-workspace-for-education/:path*',
+  ],
 };

@@ -6,7 +6,7 @@ import { ThemeSwitch } from '@/components/theme-switch';
 export function baseOptions(): BaseLayoutProps {
   return {
     nav: {
-      title: <BrandMark compact />,
+      title: <BrandMark compact linked={false} />,
       children: (
         <FontSizeSwitch className="sinai-font-size-switch--sidebar-header me-1" />
       ),

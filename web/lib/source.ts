@@ -1,79 +1,11 @@
 import { docs } from '@/.source/server';
 import { loader } from 'fumadocs-core/source';
-import { createElement } from 'react';
 import { chamiloSectionByName, chamiloSectionHrefs } from '@/lib/chamilo-nav';
+import { iconNameForHref } from '@/lib/docs-icons';
 import { googleWorkspaceSectionByName, googleWorkspaceSectionHrefs } from '@/lib/google-workspace-nav';
 import { morceSectionByName, morceSectionHrefs } from '@/lib/morce-nav';
 import { recalhSectionByName, recalhSectionHrefs } from '@/lib/recalh-nav';
 import { wordpressSectionByName, wordpressSectionHrefs } from '@/lib/wordpress-nav';
-import {
-  BookOpen,
-  BookOpenCheck,
-  Building2,
-  CalendarDays,
-  CircleHelp,
-  ClipboardList,
-  FileText,
-  FolderKanban,
-  FolderOpen,
-  Globe,
-  GraduationCap,
-  HardDrive,
-  HeartHandshake,
-  History,
-  Images,
-  Info,
-  LayoutDashboard,
-  LayoutTemplate,
-  Link2,
-  ListChecks,
-  LogIn,
-  Mail,
-  MessagesSquare,
-  Monitor,
-  Presentation,
-  Settings,
-  Shield,
-  Users,
-  UsersRound,
-  Vote,
-  WandSparkles,
-  type LucideIcon,
-} from 'lucide-react';
-
-const menuIcons: Record<string, LucideIcon> = {
-  BookOpen,
-  BookOpenCheck,
-  Building2,
-  CalendarDays,
-  CircleHelp,
-  ClipboardList,
-  FileText,
-  FolderKanban,
-  FolderOpen,
-  Globe,
-  GraduationCap,
-  HardDrive,
-  HeartHandshake,
-  History,
-  Images,
-  Info,
-  LayoutDashboard,
-  LayoutTemplate,
-  Link2,
-  ListChecks,
-  LogIn,
-  Mail,
-  MessagesSquare,
-  Monitor,
-  Presentation,
-  Settings,
-  Shield,
-  Users,
-  UsersRound,
-  Vote,
-  WandSparkles,
-};
 
 const SECTION_BY_NAME = {
   ...wordpressSectionByName,
@@ -90,6 +22,46 @@ const SECTION_LANDINGS = new Set<string>([
   ...googleWorkspaceSectionHrefs,
 ]);
 
+type TreeNode = {
+  type?: string;
+  name?: unknown;
+  url?: string;
+  icon?: unknown;
+  $id?: string;
+  children?: TreeNode[];
+};
+
+function withMenuIcon(node: TreeNode): TreeNode {
+  if (node.type === 'separator') {
+    const label = typeof node.name === 'string' ? node.name : '';
+    const url = SECTION_BY_NAME[label];
+    if (!url) return node;
+    return {
+      type: 'page',
+      name: node.name,
+      url,
+      $id: node.$id,
+      icon: iconNameForHref(url),
+    };
+  }
+
+  if (node.type === 'page' && node.url) {
+    return {
+      ...node,
+      icon: typeof node.icon === 'string' ? node.icon : iconNameForHref(node.url),
+    };
+  }
+
+  if (node.type === 'folder' && node.children) {
+    return {
+      ...node,
+      children: node.children.map(withMenuIcon),
+    };
+  }
+
+  return node;
+}
+
 export const source = loader({
   baseUrl: '/docs',
   source: docs.toFumadocsSource(),
@@ -97,77 +69,45 @@ export const source = loader({
     transformers: [
       {
         separator(node) {
-          const label = typeof node.name === 'string' ? node.name : '';
-          const url = SECTION_BY_NAME[label];
-          if (!url) return node;
-
-          return {
-            type: 'page' as const,
-            name: node.name,
-            url,
-            $id: node.$id,
-          };
+          return withMenuIcon(node) as typeof node;
         },
         folder(node, folderPath) {
+          const stamped = withMenuIcon(node);
           const normalized = folderPath.replaceAll('\\', '/');
-          const productRoots = ['paginas-web', 'chamilo', 'morce', 'recalh', 'google-workspace'];
+          const productRoots = ['paginas-web', 'chamilo', 'morce', 'recalh', 'google-workspace', 'sistema-electoral'];
           const isProductRoot = productRoots.some(
             (product) => normalized.endsWith(`/${product}`) || folderPath === product,
           );
 
-          if (!isProductRoot) return node;
+          if (!isProductRoot) return stamped as typeof node;
 
+          const product = productRoots.find(
+            (slug) => normalized.endsWith(`/${slug}`) || folderPath === slug,
+          );
+          const productIndexUrl = product ? `/docs/${product}` : '';
           const seenLandings = new Set<string>();
 
           return {
-            ...node,
-            children: node.children.filter((child) => {
+            ...stamped,
+            children: (stamped.children ?? []).filter((child) => {
               const url = 'url' in child && child.url ? String(child.url) : '';
+              if (productIndexUrl && child.type === 'page' && url === productIndexUrl) {
+                return false;
+              }
               if (child.type === 'page' && SECTION_LANDINGS.has(url)) {
                 if (seenLandings.has(url)) return false;
                 seenLandings.add(url);
               }
               return true;
             }),
-          };
+          } as typeof node;
         },
       },
     ],
   },
   icon(icon) {
-    if (!icon) return;
-
-    const Icon = menuIcons[icon] ?? BookOpenCheck;
-    return createElement(Icon, {
-      className: 'snet-menu-icon',
-      'aria-hidden': true,
-    });
+    return icon;
   },
 });
 
-type TreeNode = {
-  type?: string;
-  name?: unknown;
-  url?: string;
-  index?: { url?: string };
-  children?: TreeNode[];
-};
-
-function nodeTouchesProduct(node: TreeNode, product: string): boolean {
-  const haystack = `${node.url ?? ''} ${node.index?.url ?? ''} ${String(node.name ?? '')}`;
-  if (haystack.includes(`/docs/${product}`) || haystack.includes(`/${product}`)) {
-    return true;
-  }
-  return (node.children ?? []).some((child) => nodeTouchesProduct(child, product));
-}
-
-export function treeForProduct(tree: TreeNode, product: string) {
-  const match = (tree.children ?? []).find((child) => nodeTouchesProduct(child, product));
-
-  if (!match?.children) return tree;
-
-  return {
-    ...tree,
-    children: match.children,
-  };
-}
+export { treeForProduct } from '@/lib/product-tree';

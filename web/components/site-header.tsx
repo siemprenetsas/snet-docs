@@ -55,7 +55,6 @@ export function SiteHeader() {
               ))}
             </div>
           </details>
-          <a href={siteLinks.webinars} target="_blank" rel="noopener noreferrer">Webinar <ArrowUpRight aria-hidden="true" /></a>
           <a href={siteLinks.about} target="_blank" rel="noopener noreferrer">Nosotros <ArrowUpRight aria-hidden="true" /></a>
           <Link className="snet-nav-contact" href="/#atencion" onClick={() => setOpen(false)}>Contáctenos</Link>
         </nav>

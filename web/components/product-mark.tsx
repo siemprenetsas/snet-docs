@@ -33,9 +33,10 @@ export function ProductMark({ slug, placement = 'page' }: ProductMarkProps) {
 
 export function productSlugFromPathname(pathname: string) {
   if (pathname.includes('paginas-web')) return 'paginas-web';
+  if (pathname.includes('google-workspace')) return 'google-workspace';
+  if (pathname.includes('sistema-electoral')) return 'sistema-electoral';
   if (pathname.includes('chamilo')) return 'chamilo';
   if (pathname.includes('morce')) return 'morce';
   if (pathname.includes('recalh')) return 'recalh';
-  if (pathname.includes('google-workspace')) return 'google-workspace';
   return undefined;
 }
