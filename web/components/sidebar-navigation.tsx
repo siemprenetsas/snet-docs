@@ -6,6 +6,7 @@ import { chamiloSectionHrefs } from '@/lib/chamilo-nav';
 import { googleWorkspaceSectionHrefs } from '@/lib/google-workspace-nav';
 import { morceSectionHrefs } from '@/lib/morce-nav';
 import { recalhSectionHrefs } from '@/lib/recalh-nav';
+import { sistemaElectoralSectionHrefs } from '@/lib/sistema-electoral-nav';
 import { wordpressSectionHrefs } from '@/lib/wordpress-nav';
 
 /** Marca el título de agrupación activo, como en sinai-docs. */
@@ -24,6 +25,7 @@ export function SidebarMenuDecoration() {
       ...morceSectionHrefs,
       ...recalhSectionHrefs,
       ...googleWorkspaceSectionHrefs,
+      ...sistemaElectoralSectionHrefs,
     ]);
 
     const markSectionTitles = (sidebar: HTMLElement) => {

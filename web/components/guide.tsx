@@ -2,6 +2,7 @@
 
 import { ContentImageTrigger } from '@/components/content-image';
 import { YouTube } from '@/components/youtube';
+import { AlertTriangle, ImageOff, Info, VideoOff } from 'lucide-react';
 import type { ReactNode } from 'react';
 
 export { YouTube };
@@ -20,6 +21,63 @@ export function GuideVideos({ children, compact = false }: { children: ReactNode
 
 export function GuideImageGroup({ children }: { children: ReactNode }) {
   return <div className="snet-guide-preview-group not-prose">{children}</div>;
+}
+
+/** Agrupa capturas consecutivas para que compartan una fila. */
+export function GuideImageRow({ children }: { children: ReactNode }) {
+  return <div className="snet-guide-preview-group not-prose">{children}</div>;
+}
+
+/** Envuelve una tabla Markdown de campos u opciones. */
+export function GuideDataTable({ children }: { children: ReactNode }) {
+  return <div className="snet-guide-table">{children}</div>;
+}
+
+function PendingBlock({ label, icon, children }: { label: string; icon: ReactNode; children: ReactNode }) {
+  return (
+    <div className="not-prose my-4 flex items-start gap-3 rounded-xl border border-dashed border-fd-primary/40 bg-fd-primary/5 px-4 py-3 text-sm text-fd-muted-foreground">
+      {icon}
+      <div>
+        <p className="m-0 text-xs font-bold uppercase tracking-[0.08em] text-fd-primary">{label}</p>
+        <div className="mt-1 leading-6">{children}</div>
+      </div>
+    </div>
+  );
+}
+
+/** Reserva el bloque superior cuando la guía todavía no tiene tutorial. */
+export function GuideVideoPending({ children }: { children: ReactNode }) {
+  return (
+    <PendingBlock label="Tutorial pendiente" icon={<VideoOff className="mt-0.5 size-4 shrink-0 text-fd-primary" aria-hidden="true" />}>
+      {children}
+    </PendingBlock>
+  );
+}
+
+/** Marca el lugar de una captura que todavía no existe. */
+export function GuideImagePending({ children }: { children: ReactNode }) {
+  return (
+    <PendingBlock label="Captura pendiente" icon={<ImageOff className="mt-0.5 size-4 shrink-0 text-fd-primary" aria-hidden="true" />}>
+      {children}
+    </PendingBlock>
+  );
+}
+
+export function GuideCallout({ children, type = 'info' }: { children: ReactNode; type?: 'info' | 'warning' }) {
+  const isWarning = type === 'warning';
+  const Icon = isWarning ? AlertTriangle : Info;
+
+  return (
+    <aside
+      className={[
+        'snet-guide-callout not-prose my-4 flex gap-3 rounded-lg border p-3 text-sm leading-6 text-fd-foreground',
+        isWarning ? 'border-amber-500/30 bg-amber-500/10' : 'border-fd-primary/25 bg-fd-primary/10',
+      ].join(' ')}
+    >
+      <Icon className={isWarning ? 'mt-0.5 size-5 shrink-0 text-amber-600 dark:text-amber-400' : 'mt-0.5 size-5 shrink-0 text-fd-primary'} />
+      <div className="[&>p]:m-0 [&>p+p]:mt-2">{children}</div>
+    </aside>
+  );
 }
 
 export function GuideImageTrigger({

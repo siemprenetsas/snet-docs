@@ -9,7 +9,7 @@ import { notFound } from 'next/navigation';
 import { getMDXComponents } from '@/mdx-components';
 import type { Metadata } from 'next';
 import { ProductMark } from '@/components/product-mark';
-import { ProductIntroBanner } from '@/components/product-intro-banner';
+import { SectionHub } from '@/components/section-hub';
 
 export default async function Page(props: {
   params: Promise<{ slug?: string[] }>;
@@ -24,6 +24,8 @@ export default async function Page(props: {
   const isSection = Boolean(pageMeta.section);
   const productSlug = params.slug?.[0];
   const isProductIntro = pageMeta.product === true && params.slug?.length === 1;
+  const isHub = isSection || isProductIntro;
+  const sectionKey = params.slug?.join('/') ?? '';
 
   const pageClassName = [
     isGuide && 'snet-guide-page',
@@ -35,16 +37,20 @@ export default async function Page(props: {
 
   return (
     <DocsPage
-      toc={isSection || isProductIntro ? [] : page.data.toc}
-      full={page.data.full}
+      toc={isHub ? [] : page.data.toc}
+      full={isHub || page.data.full}
       className={pageClassName}
     >
-      {isProductIntro && productSlug ? (
-        <ProductIntroBanner
-          slug={productSlug}
-          title={page.data.title}
-          description={page.data.description}
-        />
+      {isHub ? (
+        <DocsBody>
+          <SectionHub
+            section={sectionKey}
+            productSlug={productSlug ?? ''}
+            title={page.data.title}
+            description={page.data.description}
+            productLanding={isProductIntro}
+          />
+        </DocsBody>
       ) : (
         <div className={isGuide ? 'snet-guide-heading' : isSection ? 'snet-section-heading' : undefined}>
           {productSlug ? <ProductMark slug={productSlug} placement="page" /> : null}
@@ -58,9 +64,7 @@ export default async function Page(props: {
           </DocsDescription>
         </div>
       )}
-      <DocsBody>
-        <MDXContent components={getMDXComponents()} />
-      </DocsBody>
+      {!isHub ? <DocsBody><MDXContent components={getMDXComponents()} /></DocsBody> : null}
     </DocsPage>
   );
 }

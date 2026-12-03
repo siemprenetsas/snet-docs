@@ -1,7 +1,8 @@
 import defaultMdxComponents from 'fumadocs-ui/mdx';
 import type { MDXComponents } from 'mdx/types';
 import type { ComponentProps } from 'react';
-import { GuideFAQ, GuideFAQItem, GuideImageGroup, GuideImageTrigger, GuideVideos } from '@/components/guide';
+import type { CardProps } from 'fumadocs-ui/components/card';
+import { GuideCallout, GuideDataTable, GuideFAQ, GuideFAQItem, GuideImageGroup, GuideImagePending, GuideImageRow, GuideImageTrigger, GuideVideoPending, GuideVideos } from '@/components/guide';
 import { YouTube } from '@/components/youtube';
 import { ContentImage } from '@/components/content-image';
 import { iconNameForHref, menuIcons } from '@/lib/docs-icons';
@@ -18,7 +19,7 @@ function DocsLink(props: ComponentProps<'a'>) {
   return <DefaultLink {...props} />;
 }
 
-function DocsCard(props: ComponentProps<NonNullable<MDXComponents['Card']>>) {
+function DocsCard(props: CardProps) {
   const DefaultCard = defaultMdxComponents.Card;
   const href = typeof props.href === 'string' ? props.href : '';
   const iconName = iconNameForHref(href);
@@ -44,6 +45,11 @@ export function getMDXComponents(components?: MDXComponents): MDXComponents {
     GuideVideos,
     GuideImageTrigger,
     GuideImageGroup,
+    GuideImageRow,
+    GuideImagePending,
+    GuideVideoPending,
+    GuideCallout,
+    GuideDataTable,
     GuideFAQ,
     GuideFAQItem,
     img: ContentImage,

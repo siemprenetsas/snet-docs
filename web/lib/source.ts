@@ -5,6 +5,7 @@ import { iconNameForHref } from '@/lib/docs-icons';
 import { googleWorkspaceSectionByName, googleWorkspaceSectionHrefs } from '@/lib/google-workspace-nav';
 import { morceSectionByName, morceSectionHrefs } from '@/lib/morce-nav';
 import { recalhSectionByName, recalhSectionHrefs } from '@/lib/recalh-nav';
+import { sistemaElectoralSectionByName, sistemaElectoralSectionHrefs } from '@/lib/sistema-electoral-nav';
 import { wordpressSectionByName, wordpressSectionHrefs } from '@/lib/wordpress-nav';
 
 const SECTION_BY_NAME = {
@@ -13,6 +14,7 @@ const SECTION_BY_NAME = {
   ...morceSectionByName,
   ...recalhSectionByName,
   ...googleWorkspaceSectionByName,
+  ...sistemaElectoralSectionByName,
 };
 const SECTION_LANDINGS = new Set<string>([
   ...wordpressSectionHrefs,
@@ -20,6 +22,7 @@ const SECTION_LANDINGS = new Set<string>([
   ...morceSectionHrefs,
   ...recalhSectionHrefs,
   ...googleWorkspaceSectionHrefs,
+  ...sistemaElectoralSectionHrefs,
 ]);
 
 type TreeNode = {
