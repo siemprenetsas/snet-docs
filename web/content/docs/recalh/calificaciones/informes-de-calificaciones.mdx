@@ -1,0 +1,79 @@
+---
+title: Consolidado, índices y libro
+description: "Genere el consolidado de calificaciones por grado, el índice del libro y el libro de calificaciones."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Generar el consolidado por grado, el índice y el libro de calificaciones. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué informes genera RECALH?
+
+Además del certificado por estudiante, el menú **Calificaciones** tiene tres informes de grupo:
+
+- **Consolidado por Grado:** las calificaciones de todos los estudiantes de un grado.
+- **Indices:** el índice de un libro de calificaciones del año.
+- **Libro de Calificaciones:** el libro de un grado, en formato del Decreto 1290 o del Decreto 0230.
+
+Los tres se ven en un visor de informes. Desde la barra del visor puede imprimirlos o exportarlos.
+
+#### 2. Consolidado por grado
+
+Ingrese a **Calificaciones → Consolidado por Grado**.
+
+<GuideImagePending>
+  Pantalla Consolidado de Calificaciones por Grado (Secretaria/ConCalif.aspx) con Año, Modelo, Grado, el botón **Ver Informe** y el visor con el consolidado. Archivo previsto: `web/public/images/guides/recalh/informes-de-calificaciones/consolidado-por-grado.webp`.
+</GuideImagePending>
+
+1. Seleccione el **Año**, el **Modelo** y el **Grado**. La lista **Modelo** depende del año y la lista **Grado** depende del modelo.
+2. Haga clic en **Ver Informe**.
+
+#### 3. Índice del libro de calificaciones
+
+Ingrese a **Calificaciones → Indices**.
+
+<GuideImagePending>
+  Pantalla Indice del Libro de Calificaciones (Secretaria/IndiceLibro.aspx) con Calendario, Libro, el botón **Ver Informe** y el visor con el índice. Archivo previsto: `web/public/images/guides/recalh/informes-de-calificaciones/indice-libro.webp`.
+</GuideImagePending>
+
+1. Seleccione el **Calendario**.
+2. Seleccione el **Libro**. La lista muestra los números de libro que tienen los estudiantes de ese año.
+3. Haga clic en **Ver Informe**.
+
+El índice se genera para un solo libro y un solo año. El número de libro de cada estudiante se escribe en **Número Libro de Calificaciones**, en el formulario de [Registrar estudiantes](/recalh/calificaciones/registrar-estudiantes). Los estudiantes que se agregan con **Nuevo Estudiante** quedan en el libro 1 hasta que usted cambie ese número.
+
+#### 4. Libro de calificaciones
+
+Ingrese a **Calificaciones → Libro de Calificaciones**.
+
+<GuideImagePending>
+  Pantalla Libro de Calificaciones (Secretaria/LibroCalificaciones.aspx) con Informe, Año, Modelo, Grado, la casilla Firmas digitales, el botón **Ver Informe** y el visor con el libro. Archivo previsto: `web/public/images/guides/recalh/informes-de-calificaciones/libro-calificaciones.webp`.
+</GuideImagePending>
+
+1. En **Informe**, seleccione **Libro de Califiaciones 1290** o **Libro de Calificaciones 0230**.
+2. Seleccione el **Año**, el **Modelo** y el **Grado**.
+3. Marque **Firmas digitales** si quiere incluir las firmas del rector y de la secretaría.
+4. Haga clic en **Ver Informe**.
+
+Use el libro 1290 para años 2010 en adelante y el 0230 para 2009 y anteriores. En esta pantalla la lista **Año** muestra todos los años, sin importar el formato, y RECALH no impide elegir un formato que no corresponde al año: elíjalo usted según el año.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Por qué la lista Libro de Indices está vacía?">
+    El calendario seleccionado no tiene estudiantes registrados. La lista se llena al elegir el **Calendario**, con los números de libro de los estudiantes de ese año. Si falta un número de libro, escríbalo en **Número Libro de Calificaciones** al registrar o modificar al estudiante.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿De dónde salen las firmas del libro?">
+    De las firmas digitales cargadas en **Ajustes → Institución**. Vea [Datos de la institución](/recalh/ajustes/datos-de-la-institucion).
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Por qué el informe no muestra datos?">
+    Revise que haya seleccionado el año, el modelo y el grado, y que el grado tenga estudiantes con calificaciones. Después haga clic de nuevo en **Ver Informe**.
+  </GuideFAQItem>
+</GuideFAQ>

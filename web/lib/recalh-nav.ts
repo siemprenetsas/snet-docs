@@ -3,6 +3,7 @@ export const recalhSectionHrefs = [
   '/docs/recalh/cuentas',
   '/docs/recalh/ajustes',
   '/docs/recalh/calificaciones',
+  '/docs/recalh/administracion',
 ];
 
 export const recalhSectionByName: Record<string, string> = {
@@ -10,4 +11,5 @@ export const recalhSectionByName: Record<string, string> = {
   Cuentas: '/docs/recalh/cuentas',
   Ajustes: '/docs/recalh/ajustes',
   Calificaciones: '/docs/recalh/calificaciones',
+  Archivos: '/docs/recalh/administracion',
 };

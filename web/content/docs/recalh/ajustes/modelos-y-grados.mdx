@@ -1,39 +1,74 @@
 ---
 title: Modelos y grados
-description: "Asocie modelos y grados al calendario antes de registrar estudiantes."
+description: "Revise, agregue o elimine los grados de cada modelo en un calendario antes de registrar estudiantes."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/recalh-3/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Para qué sirve
+## Video tutorial
 
-Después de crear el calendario, debe crear los **modelos y grados** en los que registrará estudiantes. El modelo (por ejemplo, el que use su sede) debe existir en la lista; si no aparece, solicite a la línea de servicio al cliente que lo habilite.
+<GuideVideoPending>
+  - Agregar y eliminar grados por modelo y calendario. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
 
-## Paso a paso
+## Guía paso a paso
 
-### Agregar grados
+### 1. ¿Qué es Modelos y grados?
 
-1. Abra **Ajustes** y luego **Modelos y Grados**.
-2. Seleccione el **calendario** para el que va a crear los grados.
-3. Seleccione el **modelo**. Si no está en la lista, pida su habilitación a servicio al cliente.
-4. Seleccione los **grados** del modelo. Puede marcar varios manteniendo presionada la tecla **Control**.
-5. Pulse **Agregar**. En la parte inferior deben aparecer los grados agregados.
+Cada calendario tiene **modelos** y cada modelo tiene **grados**. Los estudiantes y las áreas se registran en un grado de un modelo.
 
-### Eliminar grados
+Al crear un calendario, RECALH genera tres modelos con sus grados:
 
-1. Seleccione el calendario y el modelo donde están los grados.
-2. Marque la casilla a la izquierda de cada grado que va a quitar.
-3. Pulse **Eliminar**.
+- **TRADICIONAL:** Transición a Once.
+- **ESCUELA NUEVA:** Transición a Quinto.
+- **ADULTOS:** CLEI 1 a CLEI 6.
 
-> **Nota:** no se recomienda eliminar grados, salvo que esté seguro de que en ese grado no hay estudiantes registrados para el modelo y el calendario correspondientes.
+En esta pantalla revisa esos grados y agrega o quita los que necesite. Los modelos no se crean aquí.
+
+Ingrese a **Ajustes → Modelos y Grados**.
+
+<GuideImagePending>
+  Pantalla Modelos y grados (Secretaria/ModelosGradosView.aspx) con Calendario, Modelo, la lista de grados y los botones **Agregar** y **Eliminar** a la izquierda, y la tabla IdGrado, Grado y Nivel a la derecha. Archivo previsto: `web/public/images/guides/recalh/modelos-y-grados/pantalla-modelos-grados.webp`.
+</GuideImagePending>
+
+#### 2. Agregar grados
+
+1. Seleccione el **Calendario**.
+2. Seleccione el **Modelo**. La tabla de la derecha muestra los grados que ya tiene.
+3. En la lista de grados, haga clic en el grado. Para marcar varios, mantenga presionada la tecla **Control** mientras hace clic.
+4. Haga clic en **Agregar**.
+
+Si se agregan, aparece *Dato Agregados* y la tabla se actualiza. Si el grado ya estaba, aparece *Los datos que desea agregar ya estan agregado en este calendrio y modelo*. Si no marcó ninguno, aparece *Por favor selecione un grado para continuar*.
+
+Cuando marca varios grados, el mensaje corresponde al último grado marcado. Revise la tabla de la derecha para confirmar cuáles quedaron agregados.
+
+La lista de grados es la misma para todos los modelos. Elija solo los grados que corresponden al modelo seleccionado.
+
+#### 3. Eliminar grados
+
+1. Seleccione el **Calendario** y el **Modelo**.
+2. Marque la casilla de cada grado en la columna **IdGrado**.
+3. Haga clic en **Eliminar**.
+4. En la ventana **Confirmar**, haga clic en **Confirmar Eliminación**.
+
+Debe aparecer *Datos eliminados*. Si hace clic en **Eliminar** sin marcar ningún grado, la ventana **Confirmar** se abre igual, pero al confirmar aparece *Por favor selecione un grado para poder completar la accion* y no se elimina nada.
+
+<GuideCallout type="warning">
+  La ventana de confirmación avisa que eliminar un grado puede generar pérdida de información relacionada. En la práctica, RECALH no elimina un grado que ya tiene áreas o estudiantes en ese calendario y modelo: la acción falla y puede aparecer un mensaje de error del sistema. Elimine un grado solo si no tiene áreas ni estudiantes.
+</GuideCallout>
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
   <GuideFAQItem index="01" question="¿Por qué no veo el modelo de mi institución?">
-    El catálogo de modelos lo habilita SIEMPRE.NET. Solicite el que corresponda a servicio al cliente; no lo invente con un modelo parecido.
+    RECALH solo genera los modelos TRADICIONAL, ESCUELA NUEVA y ADULTOS al crear el calendario, y esta pantalla no crea modelos. Si necesita otro modelo, solicítelo a servicio al cliente de SIEMPRE.NET.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿Puedo usar Control para varios grados?">
-    Sí. Mantenga **Control** mientras hace clic en cada grado y luego pulse **Agregar**.
+  <GuideFAQItem index="02" question="¿Puedo seleccionar varios grados a la vez?">
+    Sí. Mantenga presionada **Control** mientras hace clic en cada grado y luego haga clic en **Agregar**.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Qué significa la columna Nivel?">
+    Es el nivel educativo que RECALH asigna solo, según el grado. Transición queda en un nivel; Primero a Quinto y CLEI 1 y 2 en otro; Sexto a Noveno y CLEI 3 y 4 en otro; y Décimo, Once y CLEI 5 y 6 en el último. No se edita.
   </GuideFAQItem>
 </GuideFAQ>

@@ -1,37 +1,96 @@
 ---
 title: Gestión de usuarios
-description: "Cree y administre las cuentas que operan RECALH."
+description: "Cree usuarios, asigne el rol y el estado, y desvincule cuentas de SNET CORE."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/recalh-3/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Tutorial
+## Video tutorial
 
 <GuideVideos compact>
-  <YouTube id="xgqNTtZIR3Y" title="Gestión de usuarios en RECALH" />
+<YouTube id="xgqNTtZIR3Y" title="Gestión de usuarios en RECALH" />
 </GuideVideos>
 
-## Para qué sirve
+## Guía paso a paso
 
-La **gestión de usuarios** define quién puede configurar ajustes y quién registra calificaciones. Un usuario mal asignado puede borrar estudiantes o alterar certificados. El video recorre el alta y la administración de cuentas.
+### 1. ¿Qué es Gestión de usuarios?
 
-## Paso a paso
+**Gestión de usuarios** muestra, ordenados por alias, los usuarios de la institución en la que usted está trabajando, y permite crear usuarios nuevos y editar los existentes. Si usted es Super y entró a otra institución desde [Instituciones](/recalh/cuentas/instituciones), verá y creará los usuarios de esa institución. Solo la ven los perfiles **Super** y **Supervisor**. Si un usuario de Secretaría abre la dirección, RECALH lo saca de la pantalla.
 
-1. Ingrese con un perfil que pueda administrar usuarios.
-2. Abra el módulo de usuarios que muestra el video.
-3. Cree o actualice la cuenta: nombre, correo o identificador, y el rol (consulta, registro o administración).
-4. Entregue la contraseña inicial por un canal institucional y pida el cambio en el primer ingreso.
-5. Desactive cuentas de personas que ya no trabajan en la sede; no las deje abiertas “por si acaso”.
+Ingrese a **Gestión → Gestión de Usuarios**.
 
-> **Nota:** no comparta un único usuario entre secretaría y rectoría. El historial de quién modificó un estudiante se pierde si todos entran igual.
+<GuideImagePending>
+  Pantalla Gestión de usuarios (Super/Usuarios/GestionUsuarios.aspx) con el botón **Nuevo** y la tabla de usuarios con las columnas Alias de Usuario, IdUsuario, Contacto, Contraseña, Vinculado y Opc. Archivo previsto: `web/public/images/guides/recalh/gestion-de-usuarios/lista-usuarios.webp`.
+</GuideImagePending>
+
+<GuideDataTable>
+
+| Columna | Qué muestra |
+| --- | --- |
+| **Alias de Usuario** | Nombre con el que se identifica al usuario. |
+| **IdUsuario** | Usuario de RECALH y, debajo, el rol entre paréntesis. |
+| **Contacto** | Correo y teléfono que llegan de SNET CORE al vincular la cuenta. |
+| **Contraseña** | Contraseña de RECALH, solo mientras la cuenta no está vinculada. Si ya está vinculada, muestra asteriscos. |
+| **Vinculado** | **Vinculado** si la cuenta ya se unió con SNET CORE, o **No**. |
+| **Opc.** | **Desvincular** (solo en cuentas vinculadas) y **Editar**. |
+
+</GuideDataTable>
+
+#### 2. Crear un usuario
+
+1. Haga clic en **Nuevo**.
+2. En **IdUsuario**, escriba el usuario. No use espacios ni los caracteres `-`, `@`, `*` o `&`. RECALH lo guarda en minúsculas. Use hasta 20 caracteres.
+3. En **Rol**, seleccione el perfil. El rol Super solo aparece si usted es Super.
+4. En **Alias de Usuario**, escriba el nombre de la persona.
+5. Haga clic en **Crear**. Debe aparecer *Creado correctamente* y el formulario queda vacío para un nuevo usuario. Si **IdUsuario**, **Rol** o **Alias de Usuario** están vacíos, aparece un asterisco rojo junto al nombre del campo y el usuario no se crea.
+6. Haga clic en **Volver a la lista** y copie la contraseña que aparece en la columna **Contraseña** del nuevo usuario.
+7. Entregue el IdUsuario y esa contraseña a la persona para que [vincule su cuenta](/recalh/introduccion/inicio-de-sesion) de SNET CORE.
+
+<GuideImagePending>
+  Formulario Usuario (Super/Usuarios/Usuario.aspx) en modo creación con IdUsuario, Rol, Alias de Usuario, Estado deshabilitado y los botones **Crear** y **Volver a la lista**. Archivo previsto: `web/public/images/guides/recalh/gestion-de-usuarios/formulario-usuario.webp`.
+</GuideImagePending>
+
+El usuario nuevo queda en estado **Activo** y pertenece a la institución en la que usted está trabajando. RECALH genera una contraseña aleatoria de 10 caracteres. El IdUsuario es único en todo RECALH, no solo en su institución. Si el IdUsuario ya existe, aparece *El idUsuario que intenta crear ya existe*. Si usa caracteres no permitidos, aparece *Caractares no validos -@\*& [Espacios]*. Si el usuario no se puede guardar, por ejemplo porque el IdUsuario supera los 20 caracteres, aparece *Error en el proceso de creación*.
+
+#### 3. Editar un usuario
+
+1. Haga clic en **Editar** al frente del usuario.
+2. Cambie el **Alias de Usuario**. Si usted es Super, también puede cambiar el **Rol** y el **Estado**.
+3. Haga clic en **Guardar**. Debe aparecer *Actualizado correctamente*. Si el cambio no se puede guardar, aparece *Error en el proceso de actualización*.
+
+El **IdUsuario** no se puede cambiar. Los estados disponibles son **Activo**, **Inactivo** y **Bloquedado**. Un usuario inactivo o bloqueado no puede entrar a RECALH con **Iniciar con SNET CORE**.
+
+<GuideCallout>
+  Si usted es Supervisor, solo se guarda el alias. Los cambios de rol o estado que haga en el formulario no se guardan. Pídalos a un usuario Super.
+</GuideCallout>
+
+#### 4. Desvincular una cuenta de SNET CORE
+
+Use **Desvincular** cuando la cuenta de SNET CORE quedó unida a un usuario equivocado o cuando la persona debe vincular otra cuenta.
+
+1. Haga clic en **Desvincular** al frente del usuario.
+2. Copie la nueva contraseña que aparece en la columna **Contraseña**.
+3. Entréguela a la persona para que vuelva a vincular su cuenta.
+
+<GuideCallout type="warning">
+  **Desvincular** se ejecuta de inmediato, sin confirmación. La persona no podrá entrar hasta que vuelva a vincular la cuenta con la contraseña nueva.
+</GuideCallout>
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿Cuántos administradores debo tener?">
-    Al menos dos personas de confianza, para no quedar sin acceso si una cuenta se bloquea. El resto de secretaría puede tener rol de registro.
+  <GuideFAQItem index="01" question="¿Cómo elimino un usuario que ya no trabaja en la institución?">
+    RECALH no tiene opción para eliminar usuarios. Pida a un usuario Super que cambie su estado a **Inactivo** o **Bloquedado**. Así la persona no puede entrar.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿El docente de aula necesita usuario en RECALH?">
-    En general, no. RECALH es el historial institucional. El boletín del año en curso sigue en SINAI.
+  <GuideFAQItem index="02" question="¿Por qué la contraseña aparece con asteriscos?">
+    La cuenta ya está vinculada con SNET CORE. La persona entra con su cuenta de SNET CORE y la contraseña de RECALH ya no se usa.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Por qué no puedo asignar el rol Super?">
+    Ese rol solo lo puede asignar otro usuario Super.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿De dónde salen el correo y el teléfono?">
+    Se toman de la cuenta de SNET CORE cuando la persona vincula su cuenta. No se escriben en este formulario.
   </GuideFAQItem>
 </GuideFAQ>

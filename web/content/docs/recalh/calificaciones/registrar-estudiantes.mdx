@@ -1,44 +1,135 @@
 ---
 title: Registrar estudiantes
-description: "Agregue estudiantes, calificaciones y recuperaciones en el grado histórico."
+description: "Agregue estudiantes a un grado y registre sus datos, calificaciones y recuperaciones en un solo formulario."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/recalh-3/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Tutorial
+## Video tutorial
 
 <GuideVideos compact>
-  <YouTube id="ja8lBP16n24" title="Ingreso de estudiantes en RECALH" />
+<YouTube id="ja8lBP16n24" title="Ingreso de estudiantes en RECALH" />
 </GuideVideos>
 
-## Antes de empezar
+## Guía paso a paso
 
-El registro directo de estudiantes en RECALH está habilitado **solo para instituciones autorizadas**. Debe existir el [calendario](/recalh/ajustes/calendarios), los [modelos y grados](/recalh/ajustes/modelos-y-grados) y las [áreas](/recalh/ajustes/areas-e-intensidades) del grado.
+### 1. ¿Qué es Registro de Estudiantes?
 
-## Paso a paso
+**Listado Estudiantes por Grado** muestra los estudiantes de un grado y abre el formulario donde se registran sus datos, sus calificaciones por área y sus recuperaciones.
 
-1. Abra el menú **Calificaciones** y luego **Registrar Estudiantes**.
-2. Seleccione el **calendario**, el **modelo** y el **grado**. Si el grado ya tiene estudiantes, verá la lista.
-3. Pulse **Nuevo Estudiante**. Se abre el formulario de datos básicos, calificaciones y recuperaciones.
-4. Diligencie los datos, las notas y las recuperaciones si aplican.
-5. Pulse **Guardar Cambios**.
+Antes de empezar, el grado debe tener [calendario](/recalh/ajustes/calendarios), [modelo y grado](/recalh/ajustes/modelos-y-grados) y [áreas](/recalh/ajustes/areas-e-intensidades).
 
-### Otras acciones en el formulario
+Ingrese a **Calificaciones → Registro de Estudiantes**.
 
-- **Guardar Cambios y Cerrar:** guarda y vuelve a la lista.
-- **Eliminar Estudiante:** borra al estudiante con todas sus calificaciones y recuperaciones. Hágalo con precaución.
-- **Eliminar Calificaciones:** quita las notas seleccionadas. Si las borró por error, vuelva a la lista, pulse **Modificar** al frente del estudiante y se regenerarán las líneas de asignaturas sin nota.
-- **Volver a la Lista:** regresa sin guardar cambios.
+<GuideImagePending>
+  Pantalla Listado Estudiantes por Grado (Secretaria/ListaEstudiantes.aspx) con Calendario, Modelo, Grado, el botón **Nuevo Estudiante** y la tabla con **Modificar** y **Certificado**. Archivo previsto: `web/public/images/guides/recalh/registrar-estudiantes/listado-por-grado.webp`.
+</GuideImagePending>
 
-> **Nota:** el certificado y las recuperaciones se detallan en [Certificado y recuperaciones](/recalh/calificaciones/certificado-y-recuperaciones).
+#### 2. Ver los estudiantes del grado
+
+1. Seleccione el **Calendario**.
+2. Seleccione el **Modelo**.
+3. Seleccione el **Grado**.
+
+La tabla muestra **Codigo**, **Estudiante**, **TipoDoc**, **# Documento**, **# Matricula**, **# Libro**, **Folio** y **Situacion Academica**, ordenados por nombre, con 25 estudiantes por página. Haga clic en el título de una columna para ordenar la tabla por ella. En **Opciones** están:
+
+- **Modificar:** abre el formulario del estudiante.
+- **Certificado:** abre el certificado del estudiante.
+
+#### 3. Agregar un estudiante
+
+1. Con el calendario, el modelo y el grado seleccionados, haga clic en **Nuevo Estudiante**.
+2. Diligencie los datos del estudiante, sus calificaciones y, si aplica, sus recuperaciones.
+3. Haga clic en **Guardar Cambios** o en **Guardar Cambios y Cerrar**.
+
+Al hacer clic en **Nuevo Estudiante**, RECALH crea de inmediato el registro con el siguiente código del calendario y con una línea de calificación por cada área del grado. Los campos de nombre quedan con los textos **Apellidos** y **Nombres**, el **Número de Documento** y el **Número de Matrícula** quedan en 0, y el **Número Libro de Calificaciones** y el **Folio Libro de de Calificaciones** quedan en 1. Corríjalos al diligenciar el formulario: con el número de libro se arma el índice del libro.
+
+<GuideCallout type="warning">
+  Si sale del formulario sin guardar, el estudiante queda en la lista con el nombre **Apellidos Nombres**. Ábralo con **Modificar** y complételo, o elimínelo con **Eliminar Estudiante**.
+</GuideCallout>
+
+#### 4. Datos del estudiante
+
+<GuideImagePending>
+  Formulario del estudiante (Secretaria/NuevoEstudiante.aspx) con la barra de botones, el bloque Datos del Estudiante y la tabla Calificaciones. Archivo previsto: `web/public/images/guides/recalh/registrar-estudiantes/formulario-estudiante.webp`.
+</GuideImagePending>
+
+El bloque **Datos del Estudiante** muestra el **Calendario**, el **Modelo**, el **Grado** y el **Codigo**, que no se editan.
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Apellidos** y **Nombres** | Nombre del estudiante. Máximo 50 caracteres cada uno. |
+| **Tipo de Documento** y **Número de Documento** | Identificación del estudiante. El número admite hasta 20 caracteres. |
+| **Número de Matrícula** | Máximo 10 caracteres. |
+| **Número Libro de Calificaciones** | Solo números, máximo 3 dígitos. Con este número se arma el índice del libro. |
+| **Folio Libro de de Calificaciones** | Solo números, máximo 4 dígitos. |
+| **Situación Académica** | Resultado del año para el estudiante. Se elige de la lista: RECALH no la calcula a partir de las notas. |
+| **Observaciones** | Notas adicionales. |
+
+</GuideDataTable>
+
+<GuideCallout type="warning">
+  Respete los máximos indicados. Si un dato los supera, RECALH no lo guarda y puede mostrar igualmente el mensaje *Cambios guardados correctamente*. Después de guardar, revise los datos del estudiante en la lista.
+</GuideCallout>
+
+#### 5. Calificaciones
+
+La tabla **Calificaciones** tiene una fila por área, con **Area**, **HS** (horas semanales) y **HT** (horas totales).
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Nota** | Calificación del área, con máximo 30 caracteres. |
+| **Desempeño** | Desempeño del área, con máximo 30 caracteres. |
+| **Faltas** | Inasistencias. Solo números, máximo 2 dígitos. Si lo deja vacío, se guarda 0. |
+
+</GuideDataTable>
+
+La nota y el desempeño se guardan tal como los escribe: RECALH no calcula el desempeño a partir de la nota.
+
+Para quitar líneas de calificación:
+
+1. Marque la casilla de cada área en la columna **Id**.
+2. Haga clic en **Eliminar Calificaciones**.
+3. Acepte el mensaje *¿Confirma que desea eliminar las calificaciones de las Áreas seleccionadas?*
+
+Si las borró por error, vaya a **Calificaciones → Calificaciones y Refuerzos**, seleccione al estudiante y haga clic en **Generar Planilla**. RECALH vuelve a crear, vacías, las líneas de las áreas que le faltan.
+
+<GuideCallout type="warning">
+  Guarde antes de eliminar calificaciones o de agregar o eliminar recuperaciones. Esas acciones recargan el formulario con lo que está guardado, y se pierde lo que haya escrito sin guardar.
+</GuideCallout>
+
+#### 6. Recuperaciones
+
+En la parte inferior del formulario está el bloque **Recuperaciones**. Vea los pasos en [Certificado y recuperaciones](/recalh/calificaciones/certificado-y-recuperaciones).
+
+#### 7. Botones del formulario
+
+- **Guardar Cambios y Cerrar:** guarda los datos, las calificaciones y las recuperaciones, y vuelve a la lista.
+- **Guardar Cambios:** guarda todo y deja el formulario abierto. Debe aparecer **Cambios guardados correctamente**.
+- **Eliminar Estudiante:** borra al estudiante con sus calificaciones y recuperaciones, después del mensaje *¿Confirma que desea eliminar el estudiante actual? Se eliminarán las calificaciones y las recuperaciones del estudiante*. Si el estudiante tiene archivos adjuntos, RECALH no puede eliminarlo: elimine antes sus archivos en la pestaña **Archivos del estudiante** de [Calificaciones y refuerzos](/recalh/calificaciones/calificaciones-y-refuerzos).
+- **Eliminar Calificaciones:** borra las calificaciones de las áreas marcadas.
+- **Certificado:** abre el certificado del estudiante. Guarde antes para ver los datos actualizados.
+- **Volver a la lista:** regresa a la lista sin guardar.
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿Por qué no veo Registrar Estudiantes?">
-    La sede puede no estar autorizada, o su usuario no tiene el permiso. Confirme ambas cosas con administración o con soporte.
+  <GuideFAQItem index="01" question="¿Qué pasa si elimino un estudiante?">
+    Se borran el estudiante, sus calificaciones y sus recuperaciones de ese año y grado. No hay forma de deshacerlo desde RECALH. Antes de eliminar, revise que el estudiante no tenga archivos adjuntos: con archivos adjuntos RECALH no elimina al estudiante, y sus calificaciones y recuperaciones pueden quedar borradas.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿Qué pasa si elimino un estudiante?">
-    Se pierden sus calificaciones y recuperaciones de ese registro. No hay un deshacer documentado: verifique antes de confirmar.
+  <GuideFAQItem index="02" question="¿Por qué el estudiante nuevo no tiene áreas?">
+    El grado no tenía áreas cuando lo creó. Cree las áreas en **Ajustes → Área e Intensidades**, vaya a **Calificaciones → Calificaciones y Refuerzos**, seleccione al estudiante y haga clic en **Generar Planilla**.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Cómo se asigna el código del estudiante?">
+    RECALH toma el código más alto del calendario y le suma uno. El código tiene 8 dígitos y no se edita.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Hay otra pantalla para cargar notas?">
+    Sí. En [Calificaciones y refuerzos](/recalh/calificaciones/calificaciones-y-refuerzos) se actualizan las notas de un estudiante ya registrado, sus refuerzos y sus archivos.
   </GuideFAQItem>
 </GuideFAQ>

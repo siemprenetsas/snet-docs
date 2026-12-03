@@ -2,6 +2,7 @@
   "title": "Cuentas",
   "icon": "Users",
   "pages": [
-    "gestion-de-usuarios"
+    "gestion-de-usuarios",
+    "instituciones"
   ]
 }

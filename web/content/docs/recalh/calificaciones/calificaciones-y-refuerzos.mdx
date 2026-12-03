@@ -1,0 +1,121 @@
+---
+title: Calificaciones y refuerzos
+description: "Actualice las notas de un estudiante, registre refuerzos, adjunte archivos y vea su certificado en pestañas."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Actualizar calificaciones, refuerzos y archivos de un estudiante. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué es Calificaciones y refuerzos?
+
+**Ver o Actualizar Calificaciones y Refuerzos** trabaja sobre un estudiante ya registrado. Tiene cuatro pestañas:
+
+- **Calificaciones:** nota, desempeño y faltas de cada área.
+- **Refuerzos:** refuerzos o recuperaciones por área.
+- **Archivos del estudiante:** documentos de soporte del estudiante.
+- **Certificado:** certificado del estudiante.
+
+Para crear estudiantes nuevos use [Registrar estudiantes](/recalh/calificaciones/registrar-estudiantes).
+
+Ingrese a **Calificaciones → Calificaciones y Refuerzos**.
+
+<GuideImagePending>
+  Pantalla Ver o Actualizar Calificaciones y Refuerzos (Secretaria/Calificaciones.aspx) con Año, Modelo, Grado, Estudiante, los botones **Generar Planilla**, **Guardar Cambios** y **Certificado**, y la pestaña **Calificaciones** abierta. Archivo previsto: `web/public/images/guides/recalh/calificaciones-y-refuerzos/pestana-calificaciones.webp`.
+</GuideImagePending>
+
+#### 2. Seleccionar el estudiante
+
+1. Seleccione el **Año**.
+2. Seleccione el **Modelo**.
+3. Seleccione el **Grado**.
+4. Seleccione el **Estudiante**.
+
+Las pestañas se llenan con los datos del estudiante.
+
+#### 3. Actualizar calificaciones
+
+En la pestaña **Calificaciones**, cada fila es un área con **Area / Asignatura**, **Calificación**, **Desempeño**, **Faltas**, **H. Sem.** y **H. Tot.**
+
+1. Escriba la **Calificación**, el **Desempeño** y las **Faltas** de cada área. En **Faltas** escriba solo números enteros. La calificación y el desempeño se guardan tal como los escribe: RECALH no calcula el desempeño a partir de la nota.
+2. Haga clic en **Guardar Cambios**, en la parte superior.
+
+Debe aparecer **Registro de calificaciones guardado correctamente**. En esta pantalla, si el calendario está cerrado, aparece **No se pueden modificar calificaciones para un calendario cerrado** y no se guarda nada.
+
+Otras acciones:
+
+- **Generar Planilla:** crea, vacías, las líneas de las áreas que el estudiante seleccionado todavía no tiene. Úsela después de agregar áreas al grado; no afecta a los demás estudiantes, así que repítala con cada uno.
+- **Eliminar**, al final de la fila: borra la calificación de esa área después de confirmar *¿Realmente desea eliminar la calificación?* Debe aparecer **Calificación eliminada correctamente**.
+- **Sincronizar:** vuelve a cargar la tabla.
+
+#### 4. Registrar refuerzos
+
+Abra la pestaña **Refuerzos**.
+
+<GuideImagePending>
+  Pestaña **Refuerzos** con el bloque Registro de Refuerzos (Area, Calificación, Desempeño, Fecha, Observación), el botón **Guardar Refuerzo** y la tabla de refuerzos registrados. Archivo previsto: `web/public/images/guides/recalh/calificaciones-y-refuerzos/pestana-refuerzos.webp`.
+</GuideImagePending>
+
+1. En **Area**, seleccione el área del refuerzo.
+2. Escriba la **Calificación**, el **Desempeño**, la **Fecha** y la **Observación**. La **Calificación** es obligatoria; la calificación y el desempeño admiten hasta 30 caracteres. Escriba la **Fecha** con el mismo formato con que RECALH muestra las fechas en la tabla de refuerzos.
+3. Haga clic en **Guardar Refuerzo**. Debe aparecer **El registro se guardadó correctamente**.
+
+Si el mensaje no aparece, el refuerzo no se guardó: revise que la calificación esté escrita, que la fecha sea válida y que el área no tenga ya un refuerzo.
+
+La tabla inferior muestra los refuerzos con **Fecha**, **Area**, **Calificaciones**, **Desempeno** y **Observaciones**. Para borrar uno, haga clic en el ícono de borrar de la fila y confirme *¿Realmente desea eliminar el refuerzo?* Debe aparecer **Refuerzo eliminado correctamente**. **Sincronizar** vuelve a cargar la tabla.
+
+<GuideCallout>
+  Cada estudiante admite un solo refuerzo por área. Si el área ya tiene uno, el nuevo no se guarda. Elimine el anterior y registre el nuevo.
+</GuideCallout>
+
+#### 5. Adjuntar archivos del estudiante
+
+Abra la pestaña **Archivos del estudiante**.
+
+<GuideImagePending>
+  Pestaña **Archivos del estudiante** con Carga de archivos del Alumno (Descripción, Adjuntar Archivo, **Cargar**) y la Lista de Archivos del Alumno con **Sincronizar**. Archivo previsto: `web/public/images/guides/recalh/calificaciones-y-refuerzos/pestana-archivos.webp`.
+</GuideImagePending>
+
+1. Escriba la **Descripción** del archivo.
+2. En **Adjuntar Archivo**, seleccione el archivo.
+3. Haga clic en **Cargar**.
+
+Se aceptan archivos pdf, jpg, png, gif, tif, xls, xlsx, csv, docx, doc, odt, rtf, txt, xml, zip y rar, de máximo 5 MB. La extensión debe estar escrita en minúsculas (por ejemplo, .pdf y no .PDF). Estos son los mensajes que puede ver:
+
+- Si no selecciona archivo: *No se ha seleccionado un archivo. por favor seleccionelo.*
+- Si el tipo de archivo no está permitido: *Archivo no válido. Debe ser un archivo del tipo: pdf, jpg, png, gif, tif, xls, xlsx, csv, docx, doc, odt, rtf, txt, xml, zip, rar*
+- Si el archivo pesa más de 5 MB: *Tamaño de archivo no válido. Maximo 5MB y Minimo 1 KB*
+
+En **Lista de Archivos del Alumno** puede **Descargar** el archivo, editar su descripción o eliminarlo después de confirmar *¿Realmente desea eliminar el archivo?* Haga clic en **Sincronizar** para actualizar la lista.
+
+#### 6. Ver el certificado
+
+1. Abra la pestaña **Certificado**.
+2. Seleccione el tipo: **Certificado Decreto 1290** o **Certificado Decreto 0230**.
+3. Haga clic en **Certificado**, en la parte superior.
+
+El certificado se muestra en la pestaña y se puede imprimir o exportar desde la barra del visor. Si cambia el tipo de certificado, vuelva a hacer clic en **Certificado**. Esta pestaña no tiene la casilla de firmas digitales ni el número del certificado: para eso use [Certificado y recuperaciones](/recalh/calificaciones/certificado-y-recuperaciones).
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Por qué no se guardan las calificaciones?">
+    Si aparece *No se pueden modificar calificaciones para un calendario cerrado*, el calendario está cerrado. Solo el perfil Super puede abrirlo en **Ajustes → Calendarios**, columna **Abierto o Cerrado**. Si el calendario está abierto y el mensaje persiste, revise que **Faltas** tenga solo números.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Refuerzos y recuperaciones son lo mismo?">
+    Sí. Esta pantalla los llama refuerzos y el formulario de Registro de Estudiantes los llama recuperaciones. Se guardan en el mismo lugar y salen en el certificado.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Qué tipo de certificado selecciono?">
+    Use **Certificado Decreto 1290** para años 2010 en adelante y **Certificado Decreto 0230** para 2009 y anteriores.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Dónde veo los archivos de todos los estudiantes?">
+    En **Administración → Archivos por estudiante**. Vea [Archivos](/recalh/administracion/archivos).
+  </GuideFAQItem>
+</GuideFAQ>

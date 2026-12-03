@@ -1,0 +1,82 @@
+---
+title: Buscar estudiantes
+description: "Encuentre un estudiante por nombre o por año y grado, y abra su certificado."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Buscar estudiantes por nombre o por año y grado. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué es Buscar?
+
+El menú **Buscar** tiene dos formas de encontrar a un estudiante en todos los años registrados de la institución. Desde el resultado se abre el certificado del estudiante.
+
+- **Nombres y Apellidos:** busca por nombre en todos los calendarios. Es la pantalla que se abre al iniciar sesión.
+- **Alumnos por Año y Grado:** lista los estudiantes de un año y un grado.
+
+#### 2. Buscar por nombres y apellidos
+
+Ingrese a **Buscar → Nombres y Apellidos**, o haga clic en **Inicio**.
+
+<GuideImagePending>
+  Pantalla Buscar Estudiantes (Secretaria/Default.aspx) con la caja **Apellidos y Nombres**, el botón **Buscar** y la tabla de resultados con Año, Grado, Estudiante, Identificación, Registro, Situación Académica y **Certificado**. Archivo previsto: `web/public/images/guides/recalh/buscar-estudiantes/buscar-por-nombre.webp`.
+</GuideImagePending>
+
+1. Escriba una parte del apellido o del nombre del estudiante. Si escribe varias palabras, deben ir seguidas y en el orden **Apellidos Nombres**.
+2. Haga clic en **Buscar** o presione **Enter**.
+3. En el resultado, haga clic en **Certificado** al frente del registro que necesita.
+
+Debe escribir algo antes de buscar: con la caja vacía no aparece ningún resultado.
+
+El resultado muestra un registro por cada año en que está el estudiante, ordenado por nombre, con 30 registros por página. Haga clic en el título de una columna para ordenar la tabla por ella.
+
+<GuideDataTable>
+
+| Columna | Qué muestra |
+| --- | --- |
+| **Año** | Calendario del registro. |
+| **Grado** | Código y nombre del grado, y el código del modelo. |
+| **Estudiante** | Código y nombre del estudiante. |
+| **Identificación** | Tipo y número de documento. |
+| **Registro** | Nro. Matricula, Libro de Calificaciones y Folio de Calificaciones. |
+| **Situación Académica** | Resultado del año. |
+| **Opciones** | El botón **Certificado**. |
+
+</GuideDataTable>
+
+#### 3. Buscar por año y grado
+
+Ingrese a **Buscar → Alumnos por Año y Grado**.
+
+<GuideImagePending>
+  Pantalla Buscar Estudiantes por Año y Grado (Secretaria/BuscarGrado.aspx) con Calendario, Grado, Estudiante, el botón **Buscar** y la tabla de resultados. Archivo previsto: `web/public/images/guides/recalh/buscar-estudiantes/buscar-por-grado.webp`.
+</GuideImagePending>
+
+1. Seleccione el **Calendario**.
+2. Seleccione el **Grado**. La tabla muestra los estudiantes de ese grado.
+3. Si quiere filtrar por nombre, escriba una parte del apellido o del nombre en **Estudiante** y haga clic en **Buscar**. Con la caja vacía, **Buscar** no muestra resultados.
+4. Haga clic en **Certificado** al frente del estudiante.
+
+La tabla muestra **Alumno**, **Codigo**, **No. Documento**, **No. Matricula**, **Libro de Calificaciones**, **Folio de Calificaciones**, **Situacion Academica** y **Opciones**, con 30 estudiantes por página. Haga clic en el título de una columna para ordenar la tabla.
+
+#### 4. Certificado del estudiante
+
+Al hacer clic en **Certificado**, se abre **Certificado Definitivo** con el certificado del estudiante. El formato depende del año: Decreto 1290 para 2010 en adelante y Decreto 0230 para años anteriores. Vea [Certificado y recuperaciones](/recalh/calificaciones/certificado-y-recuperaciones).
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Por qué no encuentro al estudiante por su nombre?">
+    La búsqueda compara lo que escribe con el apellido y el nombre unidos, en ese orden (**Apellidos Nombres**). Escriba una parte del apellido o del nombre, o varias palabras seguidas empezando por los apellidos.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Puedo editar los datos desde la búsqueda?">
+    No. La búsqueda solo abre el certificado. Para editar use **Ajustes → Editar Estudiantes** **Calificaciones → Registro de Estudiantes** o **Calificaciones → Calificaciones y Refuerzos**.
+  </GuideFAQItem>
+</GuideFAQ>

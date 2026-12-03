@@ -1,32 +1,77 @@
 ---
 title: ¿Qué es RECALH?
-description: "RECALH consolida en un solo sistema las calificaciones de años anteriores."
+description: "RECALH guarda las calificaciones de años anteriores y emite certificados, consolidados, índices y libros de calificaciones."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/recalh-3/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## ¿Qué es RECALH?
+## Video tutorial
 
-**RECALH** (Registro de Calificaciones Históricas) es la plataforma en línea de SIEMPRE.NET para que la institución concentre las notas de **años anteriores** que hoy están en bases de datos, archivos de texto, Excel o Access.
+<GuideVideos compact>
+<YouTube id="0POn9FFylW8" title="RECALH (Registro de Calificaciones Históricas)" />
+</GuideVideos>
 
-No sustituye el boletín del año en curso de SINAI: sirve para el **historial**, los **certificados** de periodos ya cerrados y las **recuperaciones** asociadas a esas asignaturas.
+## Guía paso a paso
 
-El registro directo de estudiantes en RECALH está habilitado **solo para las instituciones autorizadas**. Si su sede aún no lo está, solicite la habilitación a servicio al cliente.
+### 1. ¿Qué es RECALH?
 
-## Qué podrá hacer
+**RECALH** (Registro de Calificaciones Históricas) es la plataforma web de SIEMPRE.NET donde la institución registra y conserva las calificaciones de **años anteriores**: estudiantes, notas por área, refuerzos o recuperaciones y archivos de soporte.
 
-- Configurar el **calendario** (año), el plan de estudios al pie del certificado y las áreas que se pueden reprobar sin perder el año.
-- Definir **modelos y grados**, y las **áreas e intensidades** de cada grado.
-- Registrar estudiantes, calificaciones y recuperaciones.
-- Ver y descargar el **certificado** de cada estudiante.
+Con esa información RECALH emite los documentos oficiales del historial:
+
+- **Certificados** por estudiante, con el formato del **Decreto 1290** (años 2010 en adelante) o del **Decreto 0230** (años 2009 y anteriores).
+- **Consolidado de Calificaciones por Grado**.
+- **Índice del Libro de Calificaciones**.
+- **Libro de Calificaciones**.
+
+Cada institución trabaja solo con sus datos. El perfil Super puede ingresar a cualquier institución y trabaja con los datos de la que haya elegido. La información se organiza así: **Institución → Calendario (año) → Modelo → Grado → Áreas y estudiantes → Calificación y refuerzo**.
+
+<GuideImagePending>
+  Pantalla de inicio de RECALH después de iniciar sesión (Secretaria/Default.aspx), con el escudo y el nombre de la institución, el icono **Mis aplicaciones**, el nombre del usuario, el rol, el menú superior y el panel **Buscar Estudiantes** con la caja **Apellidos y Nombres** y el botón **Buscar**. Archivo previsto: `web/public/images/guides/recalh/que-es-recalh/pantalla-inicio.webp`.
+</GuideImagePending>
+
+#### 2. Perfiles y menú
+
+El menú superior cambia según el rol del usuario. El rol se ve en la parte superior, debajo del nombre.
+
+<GuideDataTable>
+
+| Perfil | Menús disponibles |
+| --- | --- |
+| **Super** (administrador de SIEMPRE.NET) | **Buscar**, **Registro** (Institucion, Calendarios), **Gestión** (Gestión de Usuarios, Instituciones), **Calificaciones**, **Ajustes** (incluye Planes de Estudio), **Administración** y **Salir**. |
+| **Supervisor** | **Buscar**, **Gestión** (Gestión de Usuarios), **Calificaciones**, **Ajustes** (incluye Planes de Estudio), **Administración** y **Salir**. |
+| **Secretaría** | **Buscar**, **Calificaciones**, **Ajustes** (sin Planes de Estudio), **Administración** y **Salir**. |
+
+</GuideDataTable>
+
+Las opciones de los menús que comparten los tres perfiles son:
+
+- **Buscar:** Alumnos por Año y Grado y Nombres y Apellidos.
+- **Calificaciones:** Registro de Estudiantes, Certificados, Calificaciones y Refuerzos, Consolidado por Grado, Indices y Libro de Calificaciones.
+- **Ajustes:** Institución, Actualizar Logo, Calendarios, Modelos y Grados, Área e Intensidades y Editar Estudiantes. **Planes de Estudio** solo aparece para Super y Supervisor.
+- **Administración:** Archivos por Calendario, Archivos por Grado, Archivos por Areas y Archivos por estudiante.
+
+#### 3. Orden recomendado de trabajo
+
+1. Revise los [datos de la institución](/recalh/ajustes/datos-de-la-institucion), las firmas y el escudo que salen en los informes.
+2. Cree los [calendarios](/recalh/ajustes/calendarios) de los años que va a registrar.
+3. Revise los [modelos y grados](/recalh/ajustes/modelos-y-grados) de cada calendario.
+4. Cree las [áreas e intensidades](/recalh/ajustes/areas-e-intensidades) de cada grado.
+5. [Registre los estudiantes](/recalh/calificaciones/registrar-estudiantes) con sus calificaciones y recuperaciones.
+6. Emita el [certificado](/recalh/calificaciones/certificado-y-recuperaciones) y los [informes](/recalh/calificaciones/informes-de-calificaciones).
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
   <GuideFAQItem index="01" question="¿RECALH reemplaza a SINAI?">
-    No. SINAI gestiona el año lectivo vigente. RECALH concentra el historial de años anteriores y la emisión de certificados de ese historial.
+    No. SINAI gestiona el año lectivo vigente. RECALH guarda el historial de años anteriores y emite los certificados y libros de ese historial.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿Puedo registrar estudiantes sin autorización?">
-    El procedimiento de esta ayuda aplica solo a instituciones debidamente autorizadas. Si el menú no aparece, pida habilitación a soporte.
+  <GuideFAQItem index="02" question="¿Qué formato de certificado usa cada año?">
+    Los años 2010 en adelante usan el formato del Decreto 1290. Los años 2009 y anteriores usan el del Decreto 0230. En **Calificaciones → Certificados** la lista de años cambia según el tipo de certificado que seleccione.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Por qué no veo algunos menús?">
+    El menú depende del rol del usuario. Por ejemplo, **Gestión de Usuarios** solo aparece para Super y Supervisor, **Registro** e **Instituciones** solo para Super, y **Planes de Estudio** no aparece para Secretaría. Si necesita otro perfil, pídalo a quien administra los usuarios de su institución.
   </GuideFAQItem>
 </GuideFAQ>

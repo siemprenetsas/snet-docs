@@ -1,40 +1,106 @@
 ---
 title: Calendarios
-description: "Cree o modifique el año, el pie del certificado y las áreas reprobables."
+description: "Cree los años que va a registrar, redacte el plan de estudios del certificado y defina las áreas pendientes."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/recalh-3/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Para qué sirve el calendario
+## Video tutorial
 
-En RECALH, el **calendario** es el año lectivo histórico que va a documentar. Ahí también se redacta el **plan de estudios** que aparece al pie de los certificados y se define cuántas **áreas puede reprobar** el estudiante en ese año sin perderlo.
+<GuideVideoPending>
+  - Crear y modificar calendarios en RECALH. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
 
-Cree el calendario **antes** de modelos, grados y estudiantes.
+## Guía paso a paso
 
-## Paso a paso
+### 1. ¿Qué es Calendarios?
 
-### Crear un calendario nuevo
+En RECALH el **calendario** es el año histórico que va a registrar. Cada calendario guarda el **plan de estudios** que sale en los certificados, el número de **áreas pendientes** y si está **abierto o cerrado**.
 
-1. Abra el menú **Ajustes** y luego **Calendarios**.
-2. En el formulario diligencie el calendario (año).
-3. Redacte el plan de estudios (el texto que se verá al pie de los certificados).
-4. Defina el número de áreas que el estudiante puede reprobar en ese año sin perderlo.
-5. Pulse **Crear Calendario**.
+Cree el calendario antes de registrar áreas y estudiantes. Al crearlo, RECALH genera los modelos **TRADICIONAL**, **ESCUELA NUEVA** y **ADULTOS** con sus grados predeterminados. No crea áreas ni estudiantes: esos datos se registran después, grado por grado.
 
-### Modificar un calendario
+Ingrese a **Ajustes → Calendarios**. El perfil Super también la encuentra en **Registro → Calendarios**.
 
-1. Escriba los cambios al frente del año correspondiente.
-2. Pulse **Guardar Cambios**.
+<GuideImagePending>
+  Pantalla Calendarios (Super/Calendarios/Calendarios.aspx) con el aviso **Importante!** y el rango permitido, el formulario de creación a la izquierda y la tabla de calendarios con el botón **Guardar** a la derecha. Archivo previsto: `web/public/images/guides/recalh/calendarios/pantalla-calendarios.webp`.
+</GuideImagePending>
 
-> **Nota:** un cambio en el pie del certificado afecta los documentos que se generen después. Revise la redacción antes de emitir certificados masivos.
+#### 2. Crear calendarios
+
+El aviso **Importante!** indica, entre corchetes, el primer y el último año permitidos. Solo puede crear calendarios dentro de ese rango.
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Calendario Inicial** | Primer año que va a crear. Es obligatorio. |
+| **Calendario Final** | Último año que va a crear. Es obligatorio. Para crear un solo año, escriba el mismo año en los dos campos. |
+| **Áreas Pendientes** | Número de áreas pendientes del año, en número entero. Escríbalo siempre. RECALH lo guarda con el calendario, pero no lo usa para validar ni bloquear calificaciones. |
+| **Plan de Estudios** | Texto que aparece al pie de los certificados. Es obligatorio, con máximo 300 caracteres. |
+
+</GuideDataTable>
+
+1. Diligencie los cuatro campos.
+2. Haga clic en **Crear**.
+
+RECALH crea un calendario por cada año del rango y muestra *Calendarios agregados correctamente*. Los años que ya existían no se modifican. Si todos los años del rango ya existen, aparece *Los calendarios que desea crear ya estan agregados, por favor intente con otro rango*. Este mismo aviso aparece si el **Calendario Inicial** es mayor que el **Calendario Final**, porque no hay años que crear.
+
+Si el año está fuera del rango, aparece un aviso de validación y no se crea nada: *El calendario inicial ... es menor al permitido en el rango (...)* o *El calendario final ... es mayor al permitido en el rango (...)*.
+
+#### 3. Modificar calendarios
+
+La tabla de la derecha muestra los calendarios del más reciente al más antiguo.
+
+<GuideDataTable>
+
+| Columna | Qué define |
+| --- | --- |
+| **Calendario** | Año. No se edita. |
+| **Plan de estudios** | Texto del pie del certificado. Es obligatorio. |
+| **Áreas pendientes** | Número de áreas pendientes del año, en número entero. Es obligatorio. |
+| **Abierto o Cerrado** | Marcado, el calendario está abierto. Solo el perfil Super puede cambiarlo. |
+
+</GuideDataTable>
+
+1. Cambie los datos en la fila del año.
+2. Haga clic en **Guardar**, debajo de la tabla.
+
+**Guardar** guarda todas las filas de la tabla al mismo tiempo. Debe aparecer *Datos modificados: (N)*, donde N es el número de calendarios guardados.
+
+<GuideCallout type="warning">
+  En un calendario cerrado, la pantalla **Calificaciones y Refuerzos** no guarda calificaciones y muestra *No se pueden modificar calificaciones para un calendario cerrado*. Los calendarios se crean abiertos.
+</GuideCallout>
+
+#### 4. Cambiar el rango permitido
+
+Esta opción solo aparece para el perfil Super. El rango es propio de cada institución. Cambiarlo solo define qué años se pueden crear: no modifica los calendarios que ya existen.
+
+1. Haga clic en **Editar**, junto al rango del aviso **Importante!**.
+2. En la ventana **Editar el rango de fechas de calendario**, escriba el **Calendario Inicial** y el **Calendario Final**.
+3. Haga clic en **Guardar**. Debe aparecer *Dato modificado*.
+
+<GuideImagePending>
+  Ventana **Editar el rango de fechas de calendario** con Calendario Inicial, Calendario Final y los botones **Guardar** y **Cancelar**. Archivo previsto: `web/public/images/guides/recalh/calendarios/editar-rango.webp`.
+</GuideImagePending>
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿Debo crear un calendario por cada año histórico?">
-    Sí. Cada año que vaya a certificar necesita su calendario, con sus grados y áreas.
+  <GuideFAQItem index="01" question="¿Debo crear un calendario por cada año?">
+    Sí. Cada año que vaya a certificar necesita su calendario, con sus grados y áreas. Con **Calendario Inicial** y **Calendario Final** puede crear varios años de una vez.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿Puedo borrar un calendario con estudiantes?">
-    No lo haga. Primero confirme que no hay registros asociados. Si tiene duda, consulte a soporte antes de eliminar.
+  <GuideFAQItem index="02" question="¿Puedo eliminar un calendario?">
+    No. La pantalla no tiene opción para eliminar calendarios. Revise el rango antes de hacer clic en **Crear**.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Por qué no puedo marcar Abierto o Cerrado?">
+    Solo el perfil Super puede abrir o cerrar calendarios. Para los demás perfiles la casilla aparece deshabilitada.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Dónde más puedo cambiar el plan de estudios?">
+    Los perfiles Super y Supervisor también lo cambian en [Planes de estudio](/recalh/ajustes/planes-de-estudio). Es el mismo texto.
+  </GuideFAQItem>
+  <GuideFAQItem index="05" question="¿El calendario nuevo trae las áreas del año anterior?">
+    No. RECALH solo genera los modelos y sus grados. Cree las áreas de cada grado en [Áreas e intensidades](/recalh/ajustes/areas-e-intensidades).
   </GuideFAQItem>
 </GuideFAQ>

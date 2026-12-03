@@ -2,7 +2,10 @@
   "title": "Calificaciones",
   "icon": "FileText",
   "pages": [
+    "buscar-estudiantes",
     "registrar-estudiantes",
-    "certificado-y-recuperaciones"
+    "calificaciones-y-refuerzos",
+    "certificado-y-recuperaciones",
+    "informes-de-calificaciones"
   ]
 }

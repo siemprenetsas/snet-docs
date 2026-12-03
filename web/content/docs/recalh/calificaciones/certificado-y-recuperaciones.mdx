@@ -1,40 +1,116 @@
 ---
 title: Certificado y recuperaciones
-description: "Descargue el certificado y registre o elimine recuperaciones de asignaturas."
+description: "Genere el certificado de un estudiante con número y firmas digitales, y registre o elimine sus recuperaciones."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/recalh-3/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Certificado
+## Video tutorial
 
-En el formulario del estudiante, **Certificado** abre el documento de ese registro histórico para verlo y descargarlo. El pie del certificado toma el plan de estudios que usted redactó en [Calendarios](/recalh/ajustes/calendarios).
+<GuideVideoPending>
+  - Generar certificados con número y firmas digitales. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Registrar y eliminar recuperaciones. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
 
-## Recuperaciones
+## Guía paso a paso
 
-En la parte inferior del mismo formulario puede documentar la recuperación de una asignatura ya registrada.
+### 1. ¿Qué es el certificado?
 
-### Agregar una recuperación
+El **certificado** muestra las calificaciones de un estudiante en un año, con sus recuperaciones, los datos de la institución, el plan de estudios del calendario y, si lo pide, las firmas digitales.
 
-1. Abra el estudiante con **Modificar** o desde **Nuevo Estudiante** si aún está en el formulario.
-2. Seleccione la asignatura en la zona inferior.
-3. Pulse **Agregar Recuperación**.
-4. Indique la calificación, la fecha y la observación.
-5. Guarde los cambios.
+RECALH tiene dos formatos:
 
-### Eliminar una recuperación
+- **Certificado Decreto 1290:** para años 2010 en adelante.
+- **Certificado Decreto 0230:** para años 2009 y anteriores.
 
-1. Seleccione la recuperación en el listado del estudiante.
-2. Pulse **Eliminar Recuperación**.
+Hay tres formas de generarlo: desde **Calificaciones → Certificados**; con el botón **Certificado** de la búsqueda, de la lista de estudiantes o del formulario del estudiante; o en la pestaña **Certificado** de [Calificaciones y refuerzos](/recalh/calificaciones/calificaciones-y-refuerzos).
 
-> **Nota:** eliminar la recuperación no elimina por sí sola la calificación original del área. Si también debe quitar notas, use **Eliminar Calificaciones** con cuidado, como se indica en [Registrar estudiantes](/recalh/calificaciones/registrar-estudiantes).
+#### 2. Generar el certificado desde Certificados
+
+Ingrese a **Calificaciones → Certificados**.
+
+<GuideImagePending>
+  Pantalla Certificados (Secretaria/Certificados.aspx) con Tipo de Certificado, Año, Modelo, Grado, Estudiante, Certificado No, la casilla Firmas digitales, el botón **Ver Informe** y el visor del certificado. Archivo previsto: `web/public/images/guides/recalh/certificado-y-recuperaciones/pantalla-certificados.webp`.
+</GuideImagePending>
+
+1. En **Tipo de Certificado**, seleccione **Certificado Decreto 1290** o **Certificado Decreto 0230**. La lista **Año** muestra solo los años de ese formato.
+2. Seleccione el **Año**, el **Modelo**, el **Grado** y el **Estudiante**.
+3. En **Certificado No**, revise o escriba el número del certificado.
+4. Marque **Firmas digitales** si quiere que el certificado incluya las firmas del rector y de la secretaría.
+5. Haga clic en **Ver Informe**.
+
+El certificado aparece en el visor. Desde la barra del visor puede imprimirlo o exportarlo.
+
+RECALH no exige condiciones para mostrar el certificado. Antes de imprimirlo, revise que el estudiante tenga sus calificaciones completas y su **Situación Académica** registrada.
+
+<GuideCallout type="warning">
+  **Certificado No** es un solo número para toda la institución, de máximo 10 caracteres. Al hacer clic en **Ver Informe**, RECALH guarda el número que esté escrito y todos los usuarios lo verán. RECALH no lo aumenta solo: escriba el siguiente número antes de generar cada certificado.
+</GuideCallout>
+
+Las firmas se cargan en [Datos de la institución](/recalh/ajustes/datos-de-la-institucion).
+
+#### 3. Certificado Definitivo desde un estudiante
+
+Al hacer clic en **Certificado** en **Buscar**, en **Registro de Estudiantes** o en el formulario del estudiante, se abre **Certificado Definitivo**.
+
+<GuideImagePending>
+  Pantalla Certificado Definitivo (Secretaria/Certificado.aspx) con el campo **Certificado Definitivo No.**, el botón **Asignar Numero** y el visor del certificado. Archivo previsto: `web/public/images/guides/recalh/certificado-y-recuperaciones/certificado-definitivo.webp`.
+</GuideImagePending>
+
+El certificado se muestra de inmediato. RECALH elige el formato según el año: Decreto 1290 para 2010 en adelante y Decreto 0230 para años anteriores.
+
+Para ponerle número:
+
+1. Escriba el número en **Certificado Definitivo No.**
+2. Haga clic en **Asignar Numero**. RECALH guarda el número y vuelve a generar el certificado.
+
+Es el mismo número institucional de **Certificado No**: si lo cambia aquí, también cambia en **Calificaciones → Certificados**.
+
+Esta pantalla no tiene la casilla de firmas digitales. Si necesita las firmas, use **Calificaciones → Certificados**.
+
+#### 4. Registrar recuperaciones en el formulario del estudiante
+
+En **Calificaciones → Registro de Estudiantes**, haga clic en **Modificar** al frente del estudiante. El bloque **Recuperaciones** está en la parte inferior del formulario.
+
+<GuideImagePending>
+  Bloque **Recuperaciones** del formulario del estudiante (Secretaria/NuevoEstudiante.aspx) con los botones **Agregar Recuperación** y **Eliminar Recuperación**, la fila de captura (Area, Calificación, Desempeño, Fecha, Observación) y las recuperaciones registradas. Archivo previsto: `web/public/images/guides/recalh/certificado-y-recuperaciones/bloque-recuperaciones.webp`.
+</GuideImagePending>
+
+Para agregar una recuperación:
+
+1. En la fila de captura, seleccione el **Area**.
+2. Escriba la **Calificación**, el **Desempeño**, la **Fecha** y la **Observación**. La calificación y el desempeño admiten hasta 30 caracteres. Escriba la **Fecha** con el mismo formato con que RECALH muestra las fechas de las recuperaciones ya registradas.
+3. Haga clic en **Agregar Recuperación**. La recuperación aparece en la lista de abajo.
+
+**Agregar Recuperación** y **Eliminar Recuperación** recargan el formulario con lo que está guardado. Si escribió datos del estudiante o notas, haga clic en **Guardar Cambios** antes, para no perderlos.
+
+Las recuperaciones de la lista también se pueden corregir en sus casillas (**Calificación**, **Desempeño**, **Fecha** y **Observación**). Los cambios se guardan con **Guardar Cambios**.
+
+Para eliminar recuperaciones:
+
+1. Marque la casilla de cada recuperación en la lista.
+2. Haga clic en **Eliminar Recuperación**.
+3. Acepte el mensaje *¿Confirma que desea eliminar las recuperaciones seleccionadas?*
+
+<GuideCallout>
+  Eliminar una recuperación no borra la calificación original del área. Para quitar notas use **Eliminar Calificaciones**, como se explica en [Registrar estudiantes](/recalh/calificaciones/registrar-estudiantes).
+</GuideCallout>
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿El certificado sale en blanco?">
-    Confirme que el estudiante tiene áreas y notas, y que el calendario tiene el texto del plan de estudios. Sin áreas no hay cuerpo de certificado.
+  <GuideFAQItem index="01" question="¿Por qué el certificado sale sin áreas?">
+    Puede que el estudiante no tenga líneas de calificación. Revise que el grado tenga áreas y, en **Calificaciones → Calificaciones y Refuerzos**, seleccione al estudiante y haga clic en **Generar Planilla** para crear las líneas que faltan.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿La recuperación cambia el certificado de inmediato?">
-    Tras guardar, vuelva a abrir **Certificado** para ver el documento actualizado. Si no cambia, recargue o verifique que guardó el formulario.
+  <GuideFAQItem index="02" question="¿Puedo registrar dos recuperaciones en la misma área?">
+    No. Cada estudiante admite una sola recuperación por área, y RECALH no agrega una segunda. Si necesita cambiarla, corrija sus casillas en la lista o elimínela y agréguela de nuevo.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿La recuperación cambia el certificado?">
+    Sí, después de guardar. Vuelva a hacer clic en **Certificado** o en **Ver Informe** para ver el documento actualizado.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Por qué no aparece el año que busco en Certificados?">
+    La lista **Año** depende del tipo de certificado. Para años 2009 o anteriores seleccione **Certificado Decreto 0230**; para 2010 en adelante, **Certificado Decreto 1290**.
   </GuideFAQItem>
 </GuideFAQ>

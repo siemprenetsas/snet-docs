@@ -1,0 +1,114 @@
+---
+title: Archivos
+description: "Cargue, busque, descargue y elimine archivos de soporte por calendario, grado, área o estudiante."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Cargar y administrar archivos por calendario, grado, área y estudiante. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué es Archivos?
+
+El menú **Administración** guarda documentos de soporte del historial, como actas, planillas escaneadas o libros digitalizados. Cada archivo se asocia a un nivel:
+
+- **Archivos por Calendario:** documentos de un año.
+- **Archivos por Grado:** documentos de un grado en un año y modelo.
+- **Archivos por Areas:** documentos de un área de un grado.
+- **Archivos por estudiante:** documentos de un estudiante.
+
+Las cuatro pantallas tienen la misma estructura: arriba se carga el archivo y abajo se buscan y administran los archivos cargados. Se diferencian en los campos que se piden al cargar y en lo que muestra la lista inferior.
+
+<GuideImagePending>
+  Pantalla Archivos por Calendario (Secretaria/Archivos/CalendariosArchivos.aspx) con el bloque Cargar archivo por Calendario (Descripción, Calendario, Adjuntar Archivo, **Cargar**) y la Lista de Archivos por calendario con la caja **Buscar** y el botón **Buscar**. Archivo previsto: `web/public/images/guides/recalh/archivos/archivos-por-calendario.webp`.
+</GuideImagePending>
+
+#### 2. Cargar un archivo
+
+Ingrese a **Administración** y elija la opción del nivel que necesita.
+
+1. Escriba la **Descripción** del archivo. No es obligatoria, pero la búsqueda usa el nombre y la descripción.
+2. Seleccione dónde se guarda el archivo, según la pantalla:
+   - **Archivos por Calendario:** **Calendario**.
+   - **Archivos por Grado:** **Calendario**, **Modelos** y **Grados**.
+   - **Archivos por Areas:** **Calendario**, **Modelos**, **Grados** y **Areas**.
+   - **Archivos por estudiante:** **Calendario**, **Modelos**, **Grados** y **Alumno**.
+3. En **Adjuntar Archivo**, seleccione el archivo.
+4. Haga clic en **Cargar**.
+
+En las pantallas con varias listas, cada lista depende de la anterior: primero elija el **Calendario** y luego se cargan los **Modelos**, los **Grados** y lo que sigue. Todas las listas empiezan en *Seleccione*. Elija una opción real en cada una antes de cargar. La pantalla no lo impide: si deja alguna en *Seleccione*, el archivo no queda asociado donde usted quería, y el mensaje que aparece puede ser de error o de carga correcta. Por eso, después de cargar, confirme siempre que el archivo aparece en la lista.
+
+Se aceptan archivos pdf, jpg, png, gif, tif, xls, xlsx, csv, docx, doc, odt, rtf, txt, xml, zip y rar, de hasta 20 MB. La extensión debe estar en minúsculas, por ejemplo `.pdf` y no `.PDF`; de lo contrario aparece el mensaje de archivo no válido.
+
+<GuideImagePending>
+  Pantalla Archivos por estudiante (Secretaria/Archivos/AlumnoArchivos.aspx) con Descripción, Calendario, Modelos, Grados, Alumno, Adjuntar Archivo y la Lista de Archivos por Alumnos. Archivo previsto: `web/public/images/guides/recalh/archivos/archivos-por-estudiante.webp`.
+</GuideImagePending>
+
+Los mensajes aparecen sobre el formulario. Mensajes posibles:
+
+- *No se ha seleccionado un archivo. por favor seleccionelo.*
+- *Archivo no válido. Debe ser un archivo del tipo: pdf, jpg, png, gif, tif, xls, xlsx, csv, docx, doc, odt, rtf, txt, xml, zip, rar*
+- *Tamaño de archivo no válido. Maximo 20MB y Minimo 1 KB*
+- *Archivo guardado correctamente*
+
+El archivo conserva su nombre original en la lista. Si el sistema lo recibe pero no puede asociarlo (por ejemplo, porque falta elegir el calendario), puede aparecer un mensaje que empieza por *Error al intentar...*.
+
+#### 3. Buscar, descargar, editar y eliminar
+
+La lista inferior muestra solo archivos de la institución en la que está trabajando. Lo que muestra al abrir la pantalla depende del nivel:
+
+<GuideDataTable>
+
+| Pantalla | La lista muestra | Columnas |
+| --- | --- | --- |
+| **Archivos por Calendario** | Todos los archivos de calendarios de la institución. | Nombre, Descripción, Descargar y Calendario. |
+| **Archivos por Grado** | Los archivos del **Calendario**, **Modelos** y **Grados** elegidos arriba. | Calendario, Grado, Nombre, Descripción y Descargas. |
+| **Archivos por Areas** | Los archivos del **Calendario**, **Modelos**, **Grados** y **Areas** elegidos arriba. | Calendario, Area, Nombre Archivo, Descripción y Descargas. |
+| **Archivos por estudiante** | Los archivos de los estudiantes del **Calendario** y los **Grados** elegidos arriba. | Nombre Completo, Nombre Archivo, Descripción y Descargas. |
+
+</GuideDataTable>
+
+Si no ha elegido las listas de arriba, en Grado, Areas y estudiante la lista aparece vacía con el texto *No hay registros de datos para mostrar.* Las listas se muestran de 10 en 10 y puede ordenarlas con el título de cada columna.
+
+Para buscar:
+
+1. Escriba parte del nombre o de la descripción en la caja de búsqueda.
+2. Haga clic en **Buscar**.
+
+La búsqueda recorre todos los archivos de ese nivel de la institución, sin importar lo elegido en las listas de arriba. Si deja la caja vacía y hace clic en **Buscar**, la lista vuelve a mostrar solo lo que corresponde a lo elegido arriba.
+
+En cada fila puede:
+
+- Hacer clic en **Descargar** para abrir el archivo en una pestaña nueva.
+- Hacer clic en el ícono de editar (**Edita el registro**) para cambiar la descripción. En la ventana **Descripción**, escriba el texto y haga clic en **Guardar** (o **Cancelar**).
+- Hacer clic en el ícono de eliminar (**Borrar registro**). En la ventana **Confirmar**, lea *¿Realmente desea eliminar el archivo?* y haga clic en **Confirmar** (o **Cancelar**). Debe aparecer *Archivo borrado*.
+
+<GuideCallout type="warning">
+  Eliminar un archivo lo borra del servidor. No se puede recuperar desde RECALH.
+</GuideCallout>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Puedo cambiar el archivo sin eliminarlo?">
+    No. Solo se edita la descripción. Para reemplazar el archivo, elimínelo y cárguelo de nuevo.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Los archivos del estudiante son los mismos de Calificaciones y Refuerzos?">
+    Sí. La pestaña **Archivos del estudiante** de [Calificaciones y refuerzos](/recalh/calificaciones/calificaciones-y-refuerzos) muestra los archivos del estudiante seleccionado. Desde esa pestaña el límite de carga es 5 MB.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Otras instituciones ven mis archivos?">
+    No. Cada lista muestra solo los archivos de la institución en la que está trabajando. El perfil Super ve los de la institución a la que ingresó.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="Cargué un archivo y no lo veo en la lista. ¿Qué hago?">
+    En **Archivos por Grado**, **Archivos por Areas** y **Archivos por estudiante**, la lista solo muestra lo que coincide con las listas desplegables de arriba. Vuelva a elegir el **Calendario**, los **Modelos**, los **Grados** y, según la pantalla, las **Areas** o el **Alumno** con los que cargó el archivo, o búsquelo por nombre o descripción. Si aun así no aparece, pudo quedar sin asociar porque faltaba elegir alguna lista: cárguelo de nuevo.
+  </GuideFAQItem>
+  <GuideFAQItem index="05" question="¿Por qué me dice que el archivo no es válido si es un PDF?">
+    La aplicación solo reconoce las extensiones en minúsculas. Si el archivo termina en `.PDF`, `.JPG` u otra extensión en mayúsculas, aparece el mensaje de archivo no válido. Cambie la extensión a minúsculas y cárguelo de nuevo.
+  </GuideFAQItem>
+</GuideFAQ>

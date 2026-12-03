@@ -1,0 +1,71 @@
+---
+title: Instituciones
+description: "Registre instituciones nuevas y entre a cualquiera de ellas con el perfil Super."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Registrar una institución e ingresar a ella desde la lista de instituciones. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué es Instituciones?
+
+**Instituciones** es la lista de todas las instituciones registradas en RECALH. Desde ahí el perfil **Super** entra a trabajar en cualquiera de ellas. **Registro → Institucion** crea una institución nueva.
+
+Estas opciones solo aparecen en el menú del perfil **Super**. Si otro perfil abre la lista, RECALH lo envía a Gestión de usuarios.
+
+#### 2. Buscar e ingresar a una institución
+
+Ingrese a **Gestión → Instituciones**.
+
+<GuideImagePending>
+  Pantalla Instituciones (Super/Instituciones/Instituciones.aspx) con el título **Instituciones de RECALH, total:** seguido del número de instituciones, la caja de búsqueda con **Buscar** y la tabla con Logo, Institución (nombre y municipio), Dane, Nit y el botón **Ingresar**. Archivo previsto: `web/public/images/guides/recalh/instituciones/lista-instituciones.webp`.
+</GuideImagePending>
+
+1. Escriba parte del nombre en la caja de búsqueda y haga clic en **Buscar**. La búsqueda es solo por nombre de la institución. La lista muestra 10 instituciones por página, ordenadas por nombre, y cada fila muestra el nombre seguido del municipio.
+2. Haga clic en **Ingresar** al frente de la institución.
+
+RECALH cambia la institución de trabajo, y su nombre y su escudo en la parte superior. No aparece ningún mensaje de confirmación y usted sigue en la lista. Todo lo que haga después, como calendarios, estudiantes o certificados, se aplica a esa institución.
+
+<GuideCallout type="warning">
+  Antes de modificar datos, revise el escudo y el nombre de la institución en la parte superior. Los cambios se guardan en la institución en la que ingresó.
+</GuideCallout>
+
+#### 3. Registrar una institución
+
+Ingrese a **Registro → Institucion**.
+
+<GuideImagePending>
+  Formulario **Registro de Instituciones** (Super/Instituciones/InstitucionView.aspx) con Codigo, Dane, Nombre, Nit, Municipio (lista con búsqueda), Dirección, Telefono, Email y el botón **Crear Institución**. Archivo previsto: `web/public/images/guides/recalh/instituciones/registro-institucion.webp`.
+</GuideImagePending>
+
+1. Revise el **Codigo**. RECALH propone el siguiente consecutivo. Puede cambiarlo, con máximo 5 caracteres.
+2. Diligencie **Dane** (máximo 20 caracteres), **Nombre** (máximo 100), **Nit** (máximo 20), **Dirección**, **Telefono** y **Email**. Todos son obligatorios, igual que el **Codigo**: si alguno está vacío, aparece un asterisco rojo junto al nombre del campo y la institución no se crea.
+3. Seleccione el **Municipio**. La lista muestra cada municipio seguido de su departamento y permite escribir para buscar.
+4. Haga clic en **Crear Institución**.
+
+Si el registro se crea, RECALH vuelve a la lista de instituciones, sin mensaje de confirmación. La institución nueva queda con el escudo predeterminado de RECALH; para cambiarlo, ingrese a ella y use **Ajustes → Actualizar Logo**. Si el código ya existe, aparece un aviso con el título *Validacion* y el texto *El codigo que ingreso ya esta agregado porfavor intente con otro*.
+
+El formulario no revisa el formato del **Email** ni valida que el **Dane** o el **Nit** no estén repetidos en otra institución. Verifíquelos antes de crear.
+
+Después, ingrese a la institución y complete los datos de rector, secretaría, firmas y textos de informes en [Datos de la institución](/recalh/ajustes/datos-de-la-institucion).
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Puedo cambiar el Dane o el Nit después?">
+    No desde la institución. En **Ajustes → Institución** el Codigo, el Dane y el Nit se muestran sin opción de edición.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Cómo vuelvo a mi institución después de ingresar a otra?">
+    Abra de nuevo **Gestión → Instituciones**, busque su institución y haga clic en **Ingresar**.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Se pueden eliminar instituciones?">
+    No. La pantalla solo permite buscar, ingresar y registrar instituciones.
+  </GuideFAQItem>
+</GuideFAQ>

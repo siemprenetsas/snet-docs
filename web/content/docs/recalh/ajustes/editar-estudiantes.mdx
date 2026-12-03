@@ -1,0 +1,63 @@
+---
+title: Editar estudiantes
+description: "Corrija los datos básicos de un estudiante ya registrado sin abrir sus calificaciones."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Corregir los datos básicos de un estudiante. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué es Editar estudiantes?
+
+**Actualización de Información del Estudiante** sirve para corregir los datos básicos de un estudiante, como nombres, documento, matrícula, folio o situación académica. No muestra calificaciones. Para las notas use [Registrar estudiantes](/recalh/calificaciones/registrar-estudiantes) o [Calificaciones y refuerzos](/recalh/calificaciones/calificaciones-y-refuerzos).
+
+Ingrese a **Ajustes → Editar Estudiantes**.
+
+<GuideImagePending>
+  Pantalla Actualización de Información del Estudiante (Secretaria/Estudiantes.aspx) con Año, Modelo, Grado, Estudiante, el formulario Información Básica del Estudiante y el botón **Guardar**. Archivo previsto: `web/public/images/guides/recalh/editar-estudiantes/pantalla-editar-estudiante.webp`.
+</GuideImagePending>
+
+#### 2. Corregir los datos
+
+1. Seleccione el **Año**, el **Modelo**, el **Grado** y el **Estudiante**. La lista de estudiantes muestra apellidos y nombres en orden alfabético.
+2. Corrija los datos en **Información Básica del Estudiante**.
+3. Haga clic en **Guardar**, que está debajo de las listas de selección. Debe aparecer *Dato Modificado*.
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Código** | Código del estudiante en el calendario. No se edita. |
+| **Número de Matrícula** | Número de matrícula. Máximo 10 caracteres. |
+| **Libro** | Número del libro de calificaciones. Aquí no se edita; se cambia en el formulario de Registro de Estudiantes. |
+| **Folio** | Folio del libro de calificaciones. Es obligatorio, con máximo 4 caracteres: si está vacío, RECALH no guarda y marca el campo con un asterisco. |
+| **Apellidos** y **Nombres** | Nombre del estudiante como sale en el certificado. Máximo 50 caracteres cada uno. |
+| **Tipo de Documento** y **Numero de Documento** | Identificación del estudiante. El número admite hasta 20 caracteres. |
+| **Situación Académica** | Resultado del año para el estudiante. |
+| **Observaciones** | Notas adicionales. |
+
+</GuideDataTable>
+
+Si escribe más caracteres de los permitidos en un campo, el cambio no se guarda.
+
+El bloque **Actualización** muestra el **Usuario** y la **Fecha** del último cambio. RECALH los llena al guardar.
+
+Los certificados y libros que genere después de guardar usan los datos corregidos. Los documentos que ya imprimió o descargó no cambian.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Puedo cambiar el estudiante de grado o de año?">
+    No. Esta pantalla solo corrige los datos básicos. El año, el modelo y el grado se fijan cuando se registra al estudiante.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Cómo cambio el número de libro?">
+    En **Calificaciones → Registro de Estudiantes**, haga clic en **Modificar** al frente del estudiante y cambie **Número Libro de Calificaciones**.
+  </GuideFAQItem>
+</GuideFAQ>

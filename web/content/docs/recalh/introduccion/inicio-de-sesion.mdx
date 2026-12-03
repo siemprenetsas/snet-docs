@@ -1,36 +1,74 @@
 ---
 title: Inicio de sesión
-description: "Entre a RECALH con el usuario y la contraseña institucionales."
+description: "Entre a RECALH con su cuenta de SNET CORE y vincúlela la primera vez con su usuario de RECALH."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/recalh-3/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Tutorial
+## Video tutorial
 
 <GuideVideos compact>
-  <YouTube id="OYEldenEBZw" title="Inicio de sesión en RECALH" />
+<YouTube id="OYEldenEBZw" title="Inicio de sesión en RECALH" />
 </GuideVideos>
 
-## Cómo entrar
+## Guía paso a paso
 
-El video de **inicio de sesión** muestra la pantalla de acceso a RECALH. Use el usuario que le asignó la institución o SIEMPRE.NET. No es la misma URL de SINAI: cada producto tiene su dirección.
+### 1. ¿Cómo se entra a RECALH?
 
-## Paso a paso
+RECALH no tiene usuario y contraseña propios en la pantalla de entrada. Se ingresa con la cuenta de **SNET CORE**, el inicio de sesión unificado de SIEMPRE.NET. La primera vez, RECALH le pide vincular esa cuenta con el usuario que le asignaron en RECALH.
 
-1. Abra la URL de RECALH que le entregaron (no improvisada desde otro sistema).
-2. Escriba el usuario y la contraseña.
-3. Confirme el acceso. Si es el primer ingreso, cambie la clave si la plataforma se lo pide.
-4. Verifique que ve el menú **Ajustes** y **Calificaciones**. Si no aparecen, su perfil o la autorización de la sede pueden estar incompletos.
+<GuideImagePending>
+  Pantalla de inicio de RECALH (Login.aspx), panel **Iniciar Sesión** con el botón **Iniciar con SNET CORE** y el enlace **Términos y Condiciones**. Archivo previsto: `web/public/images/guides/recalh/inicio-de-sesion/pantalla-login.webp`.
+</GuideImagePending>
 
-> **Nota:** si olvidó la contraseña, solicite el restablecimiento a quien administra RECALH en la institución o a servicio al cliente de SIEMPRE.NET.
+#### 2. Iniciar sesión
+
+1. Abra la dirección de RECALH que le entregaron.
+2. En el panel **Iniciar Sesión**, haga clic en **Iniciar con SNET CORE**.
+3. Escriba los datos de su cuenta de SNET CORE en la página que se abre.
+4. Si su cuenta ya está vinculada, RECALH abre la pantalla **Buscar Estudiantes** con el escudo, su nombre y su rol en la parte superior.
+
+Si el usuario de RECALH está inactivo o bloqueado, vuelve a la pantalla de inicio con el mensaje *Usuario inactivo o bloqueado*. Ese mensaje también aparece si regresa a la pantalla de inicio sin haber completado el ingreso con SNET CORE.
+
+#### 3. Vincular la cuenta la primera vez
+
+Si su cuenta de SNET CORE todavía no está vinculada con RECALH, aparece una pantalla con este mensaje: *Respetado usuario, para concluir el proceso de vinculación de la cuenta de SNET Core con la cuenta de RECALH, es necesario que ingrese el usuario y contraseña que se le asignó en RECALH*.
+
+<GuideImagePending>
+  Pantalla de vinculación (Web/Callback.aspx) con el aviso de vinculación, el título **Iniciar Sesión**, los campos **Usuario:** y **Contraseña:** y el botón **Iniciar Sesión**. Archivo previsto: `web/public/images/guides/recalh/inicio-de-sesion/vincular-cuenta.webp`.
+</GuideImagePending>
+
+1. En **Usuario**, escriba el IdUsuario que le asignaron en RECALH.
+2. En **Contraseña**, escriba la contraseña de RECALH. Quien administra los usuarios la ve en [Gestión de usuarios](/recalh/cuentas/gestion-de-usuarios), en la columna **Contraseña**.
+3. Haga clic en **Iniciar Sesión**.
+
+Si los datos no coinciden, aparece *Usuario o contraseña incorrecta*. Si el usuario está inactivo o bloqueado, RECALH vuelve a la pantalla de inicio con *Usuario inactivo o bloqueado*.
+
+<GuideCallout>
+  Cada vez que se entra con el usuario y la contraseña de RECALH en esta pantalla, RECALH cambia la contraseña de RECALH por una nueva que usted no necesita. Desde ese momento entra siempre con **Iniciar con SNET CORE**.
+</GuideCallout>
+
+Si la próxima vez que entra con **Iniciar con SNET CORE** vuelve a aparecer la pantalla de vinculación, la vinculación no quedó guardada. Como la contraseña de RECALH ya cambió, pida a quien administra los usuarios la contraseña nueva, que ve en la columna **Contraseña** de [Gestión de usuarios](/recalh/cuentas/gestion-de-usuarios), y repita el proceso.
+
+#### 4. Cerrar sesión
+
+Haga clic en **Salir** en el menú superior. RECALH cierra la sesión y también la sesión de SNET CORE. La sesión de RECALH tiene una duración limitada, de alrededor de dos horas desde que entró. Si vence, vuelva a entrar con **Iniciar con SNET CORE**.
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿Puedo entrar con el usuario de SINAI?">
-    Solo si la institución configuró las mismas credenciales. En caso de duda, use el usuario que le indicaron para RECALH.
+  <GuideFAQItem index="01" question="¿Dónde cambio mi contraseña?">
+    RECALH no tiene pantalla de cambio de contraseña. La contraseña que usa para entrar es la de su cuenta de SNET CORE y se administra allí.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿Qué hago si el acceso se niega?">
-    Confirme usuario, mayúsculas y que la institución esté autorizada. Si el dato es correcto, abra un caso de soporte.
+  <GuideFAQItem index="02" question="¿Qué hago si aparece Usuario inactivo o bloqueado?">
+    Su usuario de RECALH tiene el estado Inactivo o Bloquedado. Pida a un usuario con perfil Super que lo cambie a Activo en **Gestión → Gestión de Usuarios**. Si su usuario es de otra institución, el usuario Super debe ingresar primero a esa institución desde **Gestión → Instituciones**.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="Me equivoqué al vincular la cuenta. ¿Cómo lo corrijo?">
+    Quien administra los usuarios puede hacer clic en **Desvincular** en la lista de usuarios. RECALH genera una contraseña nueva y usted debe vincular la cuenta otra vez.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="Aparece un error de autenticación. ¿Qué hago?">
+    Si ve el mensaje *Respetado usuario, se ha presentado un falló al autenticarse. Por favor intentelo nuevamente de persistir su fallo comuniquese con su administrador*, intente de nuevo. Si el error persiste, comuníquese con su administrador.
   </GuideFAQItem>
 </GuideFAQ>

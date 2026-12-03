@@ -1,31 +1,106 @@
 ---
 title: Áreas e intensidades
-description: "Cree las áreas de cada grado con código, horas semanales y horas totales."
+description: "Cree, edite o elimine las áreas de cada grado con código, horas semanales, horas anuales y orden."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/recalh-3/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Para qué sirve
+## Video tutorial
 
-Para registrar calificaciones debe existir el catálogo de **áreas** del grado. Cada área lleva código, nombre, horas semanales y horas totales. Las áreas se crean **por cada grado** del calendario y del modelo.
+<GuideVideoPending>
+  - Crear y editar áreas e intensidades por grado. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
 
-## Paso a paso
+## Guía paso a paso
 
-1. Abra **Ajustes** y luego **Áreas e Intensidades**.
-2. Seleccione el **calendario**, el **modelo** y el **grado**.
-3. En la pestaña **Crear Áreas** registre el código, el área, las horas semanales y las horas totales.
-4. Pulse **Agregar**.
-5. Repita los pasos 2 a 4 para cada área que necesite en ese grado, y luego para los demás grados.
+### 1. ¿Qué es Áreas e intensidades?
 
-> **Nota:** las áreas se deben crear para cada grado del calendario y modelo. Copiar un grado a otro no es el flujo documentado: revise grado por grado.
+Las **áreas** son las líneas de calificación de cada grado. Cada estudiante recibe una línea por cada área de su grado, y esas líneas son las que salen en el certificado y en el libro de calificaciones.
+
+Las áreas se crean **por grado**, dentro de un calendario y un modelo.
+
+Ingrese a **Ajustes → Área e Intensidades**.
+
+<GuideImagePending>
+  Pantalla Registro de áreas (Secretaria/AreasView.aspx) con Calendario, Modelo y Grado, y las pestañas **Crear Areas** y **Editar Areas**. Archivo previsto: `web/public/images/guides/recalh/areas-e-intensidades/pantalla-areas.webp`.
+</GuideImagePending>
+
+#### 2. Seleccionar el grado
+
+1. Seleccione el **Calendario**.
+2. Seleccione el **Modelo**.
+3. Seleccione el **Grado**.
+
+La pestaña **Editar Areas** muestra las áreas que ya tiene el grado.
+
+#### 3. Crear áreas
+
+Abra la pestaña **Crear Areas**. Todos los campos son obligatorios.
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Codigo** | Código del área, con máximo 10 caracteres. No se puede repetir en el mismo grado. |
+| **Area** | Nombre del área, con máximo 100 caracteres. |
+| **H.Semanales** | Horas por semana. Escriba un número entero. |
+| **H.Anuales** | Horas totales del año. Escriba un número entero. |
+| **Orden** | Número de orden del área dentro del grado. Escriba un número entero. |
+
+</GuideDataTable>
+
+1. Diligencie los campos.
+2. Haga clic en **Agregar**. Debe aparecer *Dato agregado* y el formulario queda limpio.
+3. Repita para cada área del grado y luego para los demás grados.
+
+Si el código ya existe en el grado, aparece *el area que desea agregar ya esta agregada*. Si deja un campo vacío, RECALH no agrega el área y marca el campo con un asterisco.
+
+#### 4. Editar o eliminar áreas
+
+Abra la pestaña **Editar Areas**.
+
+<GuideImagePending>
+  Pestaña **Editar Areas** con los botones **Guardar** y **Eliminar** y la tabla Cod., Area, Horas.S, Horas.A y Orden. Archivo previsto: `web/public/images/guides/recalh/areas-e-intensidades/pestana-editar-areas.webp`.
+</GuideImagePending>
+
+Para editar:
+
+1. Cambie el nombre, las horas o el orden en la tabla. El código no se edita. Ningún campo de la tabla puede quedar vacío, y las horas y el orden son números enteros.
+2. Haga clic en **Guardar**. Debe aparecer *Datos modificados: (N)*, donde N es el número de áreas guardadas.
+
+**Guardar** guarda todas las filas de la tabla al mismo tiempo.
+
+Para eliminar:
+
+1. Marque la casilla de cada área en la columna **Cod.**
+2. Haga clic en **Eliminar**.
+3. En la ventana **Confirmar**, haga clic en **Confirmar Eliminación**. Debe aparecer *Datos eliminados: (N)*, donde N es el número de áreas eliminadas.
+
+Si no marcó ninguna área, aparece *Por favor selecione un area para continuar la accion* y no se elimina nada.
+
+<GuideCallout type="warning">
+  La ventana de confirmación avisa que eliminar un área puede generar pérdida de información relacionada. En la práctica, RECALH no elimina un área que ya tiene líneas de calificación de estudiantes: la acción falla y puede aparecer un mensaje de error del sistema. Las líneas se crean aunque todavía no tengan nota, apenas se registra un estudiante en el grado. Elimine solo áreas que ningún estudiante tenga todavía.
+</GuideCallout>
+
+#### 5. Áreas nuevas en estudiantes ya registrados
+
+Las líneas de calificación se crean cuando registra al estudiante. Si agrega un área después, el estudiante no la tiene todavía. Para agregarle la línea nueva, use una de estas opciones:
+
+- En **Calificaciones → Registro de Estudiantes**, haga clic en **Modificar** al frente del estudiante.
+- En **Calificaciones → Calificaciones y Refuerzos**, seleccione el estudiante y haga clic en **Generar Planilla**.
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
   <GuideFAQItem index="01" question="¿Puedo registrar un estudiante sin áreas?">
-    No de forma completa. Sin áreas no hay líneas de calificación ni certificado coherente.
+    RECALH crea al estudiante, pero sin líneas de calificación. El certificado sale sin áreas. Cree primero las áreas del grado.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿El código del área debe coincidir con SINAI?">
-    Conviene que coincida con el plan institucional para no mezclar asignaturas al certificar. Si hay duda, unifique el código con secretaría.
+  <GuideFAQItem index="02" question="¿Puedo copiar las áreas de un grado a otro?">
+    No. La pantalla no tiene opción de copia. Cree las áreas en cada grado.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Puedo cambiar el código de un área?">
+    No. Si el código está errado, elimine el área y créela de nuevo, siempre que ningún estudiante del grado tenga todavía esa área. Si ya la tienen, RECALH no deja eliminarla.
   </GuideFAQItem>
 </GuideFAQ>

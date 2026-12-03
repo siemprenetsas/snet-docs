@@ -1,0 +1,128 @@
+---
+title: Datos de la institución
+description: "Actualice los datos básicos, el rector, la secretaría, las firmas digitales, los textos de los informes y el escudo."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Actualizar los datos de la institución, las firmas digitales y el escudo. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué son los datos de la institución?
+
+Son los datos que RECALH imprime en los certificados y libros: nombre, rector, secretaría, firmas digitales, antetítulo, subtítulo, resolución de aprobación y pie de página. El escudo se cambia en una pantalla aparte.
+
+Ingrese a **Ajustes → Institución**.
+
+<GuideImagePending>
+  Pantalla Ajustes → Institución (Secretaria/UpdateInstitucion.aspx) con los bloques Información Básica, Rector(a), Secretario(a), Configuración de Informes y el botón **Guardar**. Archivo previsto: `web/public/images/guides/recalh/datos-de-la-institucion/pantalla-institucion.webp`.
+</GuideImagePending>
+
+#### 2. Información básica
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Codigo** | Código de la institución en RECALH. Se muestra sin opción de edición. |
+| **Nombre** | Nombre de la institución. Es obligatorio. Máximo 150 caracteres. |
+| **Dane** y **Nit** | Se muestran sin opción de edición. |
+| **Municipio** | Municipio y departamento de la institución, con el formato municipio-departamento. Se muestra sin opción de edición. |
+| **Dirección**, **Telefono** y **Email** | Datos de contacto. Son obligatorios. Máximo 100 caracteres en **Dirección**, 50 en **Telefono** y 100 en **Email**. |
+
+</GuideDataTable>
+
+Si deja vacío un campo obligatorio, RECALH no guarda y marca el campo con un asterisco. En **Nombre** aparece, además, el texto *Por favor llenar este campo*.
+
+#### 3. Rector(a) y Secretario(a)
+
+En cada bloque escriba el **Nombre**, la **Identificación** y el **Cargo** de la persona que firma los documentos. Cada campo admite hasta 50 caracteres.
+
+Para cargar la firma digital:
+
+1. En el bloque del rector o de la secretaría, haga clic en el selector de archivo y elija la imagen de la firma.
+2. Haga clic en **Subir**. Debe aparecer *Firma actualizada correctamente*.
+
+La imagen se carga en ese momento, sin necesidad de **Guardar**. Si cambió algún texto de la pantalla, haga clic en **Guardar** antes de subir o eliminar una firma: al terminar, la pantalla vuelve a mostrar los datos ya guardados y los cambios sin guardar se pierden.
+
+Use una imagen **.jpg** o **.png** de hasta 1 MB. La extensión debe estar en minúsculas. RECALH ajusta la imagen a **250px de ancho por 100px de alto**; si tiene otra proporción, se verá deformada. Prepare la firma con esas medidas.
+
+Si la carga no se completa, aparece uno de estos avisos:
+
+- *Por favor selecione un archivo*: no eligió ningún archivo.
+- *Por favor selecione un archivo tipo (.jpg) (.png) (.bmp)*: la extensión del archivo no es válida. Aunque el aviso menciona BMP, el sistema solo acepta **.jpg** y **.png**.
+- *No se pudo completar la acción, por favor intente nuevamente*: el archivo no pasó la validación del sistema, por ejemplo por ser un **.bmp**, por pesar demasiado o por tener un nombre de más de 200 caracteres.
+
+<GuideCallout type="warning">
+  En el último caso, la firma anterior ya se eliminó. Suba una imagen válida para reemplazarla.
+</GuideCallout>
+
+Para quitar una firma, haga clic en la **×** roja junto a la imagen y luego en **Confirmar** en la ventana *¿ Seguro que desea eliminar la firma digital ?*. Debe aparecer *Firma eliminada correctamente*. Aunque después el recuadro de la firma quede vacío y la **×** siga visible, la firma ya no está cargada. Si aparece *No se pudo completar la acción, intente de nuevo*, vuelva a intentarlo.
+
+La **×** solo aparece cuando hay una firma cargada. Mientras no la haya, la pantalla muestra una imagen de ejemplo.
+
+#### 4. Configuración de informes
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Antetítulo** | Texto de encabezado de la institución para los informes. |
+| **Subtítulo** | Texto complementario del encabezado. Máximo 100 caracteres. |
+| **Resolución de Aprobación de Estudios** | Resolución que aprueba los estudios de la institución. |
+| **Pie de Pagina** | Texto al pie de los informes. Máximo 100 caracteres. |
+
+</GuideDataTable>
+
+Cuando termine, haga clic en **Guardar**. Debe aparecer *Dato modificado*. Si escribe más caracteres de los permitidos en un campo, el cambio no se guarda.
+
+Los certificados y libros que genere después de guardar usan los datos nuevos. Los documentos que ya imprimió o descargó no cambian.
+
+#### 5. Actualizar el escudo
+
+Ingrese a **Ajustes → Actualizar Logo**.
+
+<GuideImagePending>
+  Pantalla Actualizar Escudo (Secretaria/UpdateLogo.aspx) con el texto de archivos permitidos, **Seleccione el Archivo**, el botón **Subir escudo** y la vista del escudo actual. Archivo previsto: `web/public/images/guides/recalh/datos-de-la-institucion/actualizar-escudo.webp`.
+</GuideImagePending>
+
+1. En **Seleccione el Archivo**, elija la imagen del escudo.
+2. Haga clic en **Subir escudo**.
+
+RECALH ajusta la imagen a 500 por 500 píxeles y la muestra en la parte superior de todas las pantallas. Aunque el texto de la pantalla indica que se conserva la proporción, la imagen se ajusta a ese tamaño; si no es cuadrada, se verá deformada. Use una imagen cuadrada.
+
+Aunque el texto de la pantalla menciona BMP, el sistema solo acepta **.jpg** y **.png**, de hasta 1 MB. Al terminar aparece el mensaje *Firma actualizada correctamente*, aunque se trate del escudo.
+
+Si la carga no se completa, aparece en rojo uno de estos mensajes:
+
+- *Debe seleccionar una imagen*: no eligió ningún archivo.
+- *Extención no válida. Solo se admiten: jpg, png*: el tipo de archivo no es válido.
+- *Tamaño de archivo no válido. Maximo 1MB*: el archivo pesa demasiado.
+- *Nombre de archivo demasiado largo*: el nombre tiene más de 200 caracteres.
+
+<GuideCallout type="warning">
+  RECALH borra el escudo actual antes de revisar el archivo nuevo. Si hace clic en **Subir escudo** sin elegir archivo, o si la carga falla por el tipo, el tamaño o el nombre del archivo, la institución queda sin escudo hasta que suba una imagen válida.
+</GuideCallout>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Debo hacer clic en Guardar después de subir una firma?">
+    No. La firma se carga al hacer clic en **Subir**. **Guardar** solo guarda los campos de texto. Haga clic en **Guardar** antes de subir la firma si cambió algún texto, para no perder esos cambios.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Qué tipo de imagen acepta la firma?">
+    Imágenes **.jpg** o **.png**, con la extensión en minúsculas, de hasta 1 MB. Si no elige archivo o la extensión no es válida, RECALH avisa que debe seleccionar un archivo.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Cómo se usan las firmas en los certificados?">
+    En **Calificaciones → Certificados** y en **Libro de Calificaciones** hay una casilla **Firmas digitales**. Márquela para que el informe incluya las firmas cargadas aquí.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Por qué no puedo cambiar el Dane, el Nit o el municipio?">
+    Esos campos se muestran sin opción de edición. Si están errados, solicite la corrección a servicio al cliente de SIEMPRE.NET.
+  </GuideFAQItem>
+</GuideFAQ>

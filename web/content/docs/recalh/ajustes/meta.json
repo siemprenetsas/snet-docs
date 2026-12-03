@@ -2,8 +2,11 @@
   "title": "Ajustes",
   "icon": "CalendarDays",
   "pages": [
+    "datos-de-la-institucion",
     "calendarios",
+    "planes-de-estudio",
     "modelos-y-grados",
-    "areas-e-intensidades"
+    "areas-e-intensidades",
+    "editar-estudiantes"
   ]
 }
