@@ -1,10 +1,23 @@
 ﻿'use client';
 
 import { useState } from 'react';
-import { ArrowUpRight, Check, Copy, Headphones, Mail, Phone } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, Headphones, Mail, Phone, type LucideIcon } from 'lucide-react';
 import { siteLinks } from '@/lib/site-links';
 
-const CHANNELS = [
+type Channel = {
+  href: string;
+  copyValue: string;
+  copyLabel: string;
+  copiedLabel: string;
+  icon: LucideIcon;
+  label: string;
+  value: string;
+  /** Clase opcional para el valor; solo el correo la usa. */
+  valueClassName?: string;
+  note: string;
+};
+
+const CHANNELS: readonly Channel[] = [
   {
     href: siteLinks.phone,
     copyValue: '300 913 4455',
@@ -26,7 +39,7 @@ const CHANNELS = [
     valueClassName: 'snet-channel-email',
     note: 'Cuéntenos cómo podemos ayudarle',
   },
-] as const;
+];
 
 function ChannelBody({
   icon: Icon,

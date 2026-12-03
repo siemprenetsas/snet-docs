@@ -16,4 +16,30 @@ export const docs = defineDocs({
   },
 });
 
-export default defineConfig();
+type MdNode = { type: string; name?: string | null; children?: MdNode[] };
+
+/**
+ * Quita los bloques <GuideImagePending> (capturas que todavía no existen) del
+ * sitio publicado: no se muestran, no entran al buscador ni al texto que lee el
+ * asistente. En `pnpm dev` siguen visibles para quien redacta las guías.
+ * Cuando la captura exista, se reemplaza el bloque por <GuideImageTrigger>.
+ */
+function remarkHidePendingCaptures() {
+  const removePending = (node: MdNode) => {
+    if (!node.children) return;
+    node.children = node.children.filter(
+      (child) => !(child.type === 'mdxJsxFlowElement' && child.name === 'GuideImagePending'),
+    );
+    node.children.forEach(removePending);
+  };
+
+  return (tree: MdNode) => {
+    if (process.env.NODE_ENV === 'production') removePending(tree);
+  };
+}
+
+export default defineConfig({
+  mdxOptions: {
+    remarkPlugins: [remarkHidePendingCaptures],
+  },
+});
