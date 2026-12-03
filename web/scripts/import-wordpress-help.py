@@ -1,4 +1,11 @@
-"""Download WordPress BetterDocs posts and their images for paginas-web."""
+"""Download WordPress BetterDocs posts and their images for paginas-web.
+
+MIGRACIÓN HISTÓRICA: NO VOLVER A EJECUTAR.
+Este script hizo la importación inicial de las guías de Páginas web desde el
+WordPress anterior. Las guías se ajustaron después; ejecutarlo de nuevo podría
+sobrescribirlas. Además descarga las imágenes en JPG/PNG, y el sitio ahora usa
+solo WebP.
+"""
 
 from __future__ import annotations
 

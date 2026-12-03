@@ -1,3 +1,9 @@
+// MIGRACIÓN HISTÓRICA: NO VOLVER A EJECUTAR.
+// Este script hizo la importación inicial de las guías de Chamilo desde el
+// WordPress anterior. Las guías se pulieron después con otros scripts y a mano;
+// ejecutarlo de nuevo las sobrescribiría.
+// Además descarga las imágenes en JPG/PNG, y el sitio ahora usa solo WebP.
+
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';

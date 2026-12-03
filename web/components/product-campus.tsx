@@ -1,5 +1,5 @@
 ﻿import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/no-prefetch-link';
 import type { CSSProperties } from 'react';
 import { ArrowRight, LifeBuoy } from 'lucide-react';
 import { ProductLink } from '@/components/product-link';

@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/no-prefetch-link';
 import { ArrowRight, Compass } from 'lucide-react';
 import { SiteFooter } from '@/components/site-footer';
 import { SiteHeader } from '@/components/site-header';

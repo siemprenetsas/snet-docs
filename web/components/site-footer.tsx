@@ -1,4 +1,4 @@
-﻿import Link from 'next/link';
+﻿import Link from '@/components/no-prefetch-link';
 import { ArrowUpRight, BookOpenCheck, ChevronRight, ShieldCheck } from 'lucide-react';
 import { BrandMark } from '@/components/brand-mark';
 import { siteLinks } from '@/lib/site-links';

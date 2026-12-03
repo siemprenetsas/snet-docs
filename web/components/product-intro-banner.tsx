@@ -3,12 +3,12 @@ import { ProductMark } from '@/components/product-mark';
 import { products } from '@/lib/products';
 
 const PRODUCT_INTRO_HERO: Record<string, string> = {
-  chamilo: '/images/chamilo/hero.jpg',
-  morce: '/images/morce/hero.jpg',
-  recalh: '/images/recalh/hero.jpg',
-  'paginas-web': '/images/paginas-web/hero.jpg',
-  'google-workspace': '/images/google-workspace/hero.jpg',
-  'sistema-electoral': '/images/sistema-electoral/hero.jpg',
+  chamilo: '/images/chamilo/hero.webp',
+  morce: '/images/morce/hero.webp',
+  recalh: '/images/recalh/hero.webp',
+  'paginas-web': '/images/paginas-web/hero.webp',
+  'google-workspace': '/images/google-workspace/hero.webp',
+  'sistema-electoral': '/images/sistema-electoral/hero.webp',
 };
 
 export function ProductIntroBanner({

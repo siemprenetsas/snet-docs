@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { RootProvider } from "fumadocs-ui/provider/next";
 import { SiempreAssistant } from "@/components/siempre-assistant";
+import { FumadocsNoPrefetchLink } from "@/components/no-prefetch-link";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -42,6 +43,9 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         <Script id="snet-font-size-bootstrap" strategy="beforeInteractive" dangerouslySetInnerHTML={{ __html: FONT_SIZE_BOOTSTRAP }} />
         <RootProvider
+          // Los enlaces de Fumadocs (menú lateral, pestañas, pie de página y
+          // enlaces de las guías) nunca precargan páginas.
+          components={{ Link: FumadocsNoPrefetchLink }}
           theme={{
             defaultTheme: "system",
             enableSystem: true,

@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/no-prefetch-link';
 import type { ComponentProps, CSSProperties, ReactNode } from 'react';
 import { isExternalHref, opensInNewWindow } from '@/lib/products';
 

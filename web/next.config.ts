@@ -5,7 +5,6 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   images: {
     dangerouslyAllowSVG: true,
-    minimumCacheTTL: 0,
   },
   async rewrites() {
     return [
