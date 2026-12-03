@@ -1,0 +1,14 @@
+{
+  "title": "Preparación",
+  "icon": "ClipboardList",
+  "pages": [
+    "procesos-electorales",
+    "cargos",
+    "candidatos",
+    "electores",
+    "pines-y-notificaciones",
+    "asignar-electores-a-cargos",
+    "puestos-y-mesas",
+    "asignacion-de-mesas"
+  ]
+}

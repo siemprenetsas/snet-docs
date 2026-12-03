@@ -1,0 +1,106 @@
+---
+title: Usuarios
+description: "Cree usuarios, edite sus datos, active o inactive y asigne roles."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Crear usuarios y asignarles un rol. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Usuarios
+
+En **Usuarios** se administran las cuentas de las personas que trabajan en el sistema: administradores, operadores y administradores de mesa. Los electores no necesitan usuario.
+
+**Administracion → Usuarios**
+
+La tabla muestra los usuarios de su institución con **Foto**, **Nombre**, **Correo**, **Documento**, **Teléfono**, **Estado** y **Acciones**, 20 por página. Para encontrar a una persona, escriba en el campo **Buscar por correo, nombre o documento...**: la tabla se filtra mientras escribe. El botón de la **X**, junto al buscador, limpia la búsqueda.
+
+<GuideImagePending>
+  Pantalla `/Usuarios`: botón **Nuevo usuario**, buscador y tabla de usuarios con el interruptor de **Estado** y el botón **Editar**. Archivo previsto: `web/public/images/guides/sistema-electoral/usuarios/lista-de-usuarios.webp`.
+</GuideImagePending>
+
+#### 2. Cree un usuario
+
+1. Haga clic en **Nuevo usuario**.
+2. Si quiere, seleccione una foto en **Foto de perfil**.
+3. Diligencie la **Información personal.**
+4. Escriba una **Contraseña** o haga clic en el botón de generar, a la derecha del campo, para crear una de 12 caracteres.
+5. Haga clic en **Crear cuenta**.
+
+El sistema crea el usuario con el rol **AdministradorMesa**, le envía al correo sus credenciales y muestra *Se ha enviado un mensaje al correo electrónico del remitente con sus credenciales de acceso.* Luego abre la pantalla de edición del usuario nuevo, donde puede asignarle otro rol como se explica en el paso 4. Los **Nombres** y **Apellidos** se guardan en mayúsculas.
+
+Para volver a la lista sin crear el usuario, haga clic en **Regresar**.
+
+<GuideImagePending>
+  Pantalla `/Usuarios/CrearUsuario`: bloque **Foto de perfil** y formulario **Información personal.** con el campo **Contraseña** y su botón de generar. Archivo previsto: `web/public/images/guides/sistema-electoral/usuarios/crear-usuario.webp`.
+</GuideImagePending>
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Tipo de documento** y **Número de documento** | Identificación del usuario. El número debe tener entre 5 y 20 caracteres. No se puede crear un usuario con un número ya registrado. |
+| **Nombres** y **Apellidos** | Nombre que aparece en la barra superior y en las mesas. Cada uno debe tener al menos 3 caracteres. |
+| **Teléfono** | Teléfono de contacto. Es opcional; si lo escribe, debe tener entre 8 y 20 caracteres. |
+| **E-mail** | Correo con el que inicia sesión y al que llegan las credenciales. No se puede crear un usuario con un correo ya registrado. |
+| **Contraseña** | Contraseña inicial. Debe tener al menos 8 caracteres. En el primer ingreso el sistema le pide al usuario cambiarla. |
+
+</GuideDataTable>
+
+#### 3. Edite un usuario
+
+1. En la fila del usuario, haga clic en **Editar** (ícono de lápiz).
+2. Corrija la información personal o la foto.
+3. Haga clic en **Guardar cambios**.
+
+El sistema confirma con *El usuario … se actualizó correctamente.* y regresa a la lista. Desde la edición también puede usar **Nuevo** para crear otro usuario o **Regresar** para volver a la lista.
+
+Solo se pueden editar los usuarios activos en la institución.
+
+#### 4. Asigne el rol
+
+1. Edite el usuario.
+2. Abra el panel **Asignar Rol**. La tabla muestra los roles de la institución: **Administrador**, **AdministradorMesa** y **Operador**.
+3. Marque o desmarque los roles en la columna **Asignado**.
+
+Cada cambio se guarda al momento con el aviso *El rol ha sido asignado correctamente* o *El rol ha sido desasignado correctamente*.
+
+Si la persona no va a atender una mesa, marque primero el rol nuevo y después desmarque **AdministradorMesa**.
+
+<GuideImagePending>
+  Pantalla `/Usuarios/Editar`, panel **Asignar Rol**: tabla con las casillas **Asignado** y el nombre de cada rol. Archivo previsto: `web/public/images/guides/sistema-electoral/usuarios/asignar-rol.webp`.
+</GuideImagePending>
+
+#### 5. Active o inactive un usuario
+
+1. En la columna **Estado**, haga clic en el interruptor del usuario.
+2. En la ventana **¿Cambiar estado?**, haga clic en **Sí, cambiar**. Con **Cancelar**, el estado no cambia.
+
+El sistema confirma con *El estado del usuario ha cambiado correctamente*. Un usuario inactivo no puede entrar a la institución ni ser editado.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Quién puede crear usuarios?">
+    Los usuarios con rol **Administrador**. El **Operador** puede ver la lista, pero no crear, editar ni cambiar el estado de los usuarios.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="El sistema dice “Este email ya se encuentra en uso.”">
+    Ya existe una cuenta con ese correo. Búsquela en la lista. Si la persona pertenece a otra institución, pida al soporte de SIEMPRE.NET que la vincule a la suya.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Puedo dejar un usuario sin rol?">
+    No. Si intenta desmarcar el único rol, la casilla vuelve a quedar marcada y el sistema avisa *No se puede dejar un usuario sin rol asignado*.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Por qué no puedo editar un usuario?">
+    Porque está inactivo: *No se puede editar un usuario inactivo.* Actívelo primero con el interruptor de **Estado**.
+  </GuideFAQItem>
+  <GuideFAQItem index="05" question="El sistema dice “Ya existe un usuario con este numero de documento”.">
+    Ya hay una cuenta registrada con ese número de documento. Búsquela en la lista por su documento. Si la persona pertenece a otra institución, pida al soporte de SIEMPRE.NET que la vincule a la suya.
+  </GuideFAQItem>
+</GuideFAQ>

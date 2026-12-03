@@ -1,0 +1,9 @@
+{
+  "title": "Usuarios y permisos",
+  "icon": "Users",
+  "pages": [
+    "usuarios",
+    "roles-y-menus",
+    "perfil-de-institucion"
+  ]
+}

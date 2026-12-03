@@ -1,0 +1,121 @@
+---
+title: Procesos electorales
+description: "Cree, edite, copie o elimine una elección y defina si se vota por mesas."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Crear una elección y configurar la votación por mesas. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Elecciones
+
+La pantalla **Elecciones** reúne todos los procesos electorales de la institución. Desde aquí se crea una elección nueva, se cambia su estado, se edita, se copia o se elimina, y se abren el progreso y los resultados.
+
+**Elecciones → Procesos**
+
+Las elecciones se organizan en tres pestañas:
+
+- **Año Actual:** tarjetas de las elecciones cuya fecha de inicio es de este año, con su estado, las fechas de **Inicio** y **Cierre** y sus botones.
+- **Años Anteriores:** tarjetas agrupadas por año.
+- **Todas:** tabla con **Nombre**, **Fecha de inicio**, **Fecha de cierre**, **Estado**, **Cambios de estado** y **Opciones**. Una elección que empieza en un año posterior al actual solo aparece en esta pestaña.
+
+En la parte superior también están **Descargar plantilla para electores**, **Nueva elección**, **Cargos** e **Ir a votar**.
+
+<GuideImagePending>
+  Pantalla `/ProcesosElectorales`, pestaña **Año Actual**: tarjetas de elecciones con su estado, fechas de inicio y cierre, botones de cambio de estado y botones de opciones. Archivo previsto: `web/public/images/guides/sistema-electoral/procesos-electorales/lista-de-elecciones.webp`.
+</GuideImagePending>
+
+#### 2. Cree una elección
+
+1. Haga clic en **Nueva elección**.
+2. Escriba el **Nombre del proceso electoral**.
+3. Seleccione la **Fecha de inicio** y la **Fecha de finalización**, con día y hora. El sistema propone la fecha y hora actuales como inicio y un día después como finalización.
+4. Si los estudiantes van a votar en mesas atendidas por un administrador, marque **Votacion por mesas**.
+5. Haga clic en **Guardar**.
+
+La elección se crea en estado **Borrador** y queda como elección activa. El sistema confirma con *La elección … ha sido creada correctamente.*
+
+<GuideImagePending>
+  Ventana **Nueva elección** en `/ProcesosElectorales`: nombre, fechas de inicio y finalización y casilla **Votacion por mesas** en el bloque **Configuración**. Archivo previsto: `web/public/images/guides/sistema-electoral/procesos-electorales/nueva-eleccion.webp`.
+</GuideImagePending>
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Nombre del proceso electoral** | Nombre con el que se identifica la elección en listas y reportes. Debe tener entre 3 y 100 caracteres. |
+| **Fecha de inicio** | Desde qué día y hora los electores pueden votar. Formato día/mes/año hora:minutos. |
+| **Fecha de finalización** | Hasta qué día y hora se puede votar. El calendario no deja elegir una fecha anterior a la de inicio. Después de esta fecha se puede cerrar la elección. |
+| **Votacion por mesas** | *La votación por mesa exige a los electores votar por mesas*: habilita los menús **Puestos** y **Mesas** y exige que un administrador de mesa abra el ingreso de los electores. |
+
+</GuideDataTable>
+
+#### 3. Edite una elección
+
+1. Ubique la elección y haga clic en el botón **Editar** (ícono de lápiz).
+2. En la ventana **Actualizar elección**, corrija el nombre, las fechas o la casilla **Votacion por mesas**.
+3. Haga clic en **Guardar cambios**.
+
+El sistema confirma con *La elección … ha sido actualizada correctamente.* El botón **Editar** aparece mientras la elección está en **Borrador** o **Preparado**.
+
+#### 4. Copie una elección
+
+Use la copia para repetir un proceso sin volver a digitar cargos y electores.
+
+1. Ubique una elección en estado **En Proceso** o **Terminado**.
+2. Haga clic en **Hacer copia** (ícono de dos hojas).
+
+El sistema crea una elección nueva en **Borrador** con el nombre terminado en `_Copia`, las mismas fechas corridas seis meses, la misma configuración de **Votacion por mesas**, los mismos cargos y los mismos electores, cada elector con un PIN nuevo. Revise las fechas: el sistema avisa *Revise las fechas de inicio y finalización de la nueva copia realizada*.
+
+<GuideCallout>
+  La copia no incluye los candidatos, las mesas, la asignación de electores a cargos ni la asignación de electores a mesas. Antes de cambiar el estado, registre los candidatos en **Candidatos**, asigne los electores en **Cargos → Gestionar Electores** y, si la elección es por mesas, revise los puestos, cree las mesas y asigne los electores a cada mesa.
+</GuideCallout>
+
+#### 5. Elimine una elección
+
+1. Ubique una elección en estado **Borrador**.
+2. Haga clic en **Eliminar** (ícono de papelera).
+3. Escriba **CONFIRMAR** en mayúsculas. Si la escribe en minúsculas, el sistema responde *Debe ser en MAYUSCULAS para continuar.*
+4. Haga clic en **Eliminar**.
+
+<GuideCallout type="warning">
+  Al eliminar la elección se borran sus votos, candidatos, cargos, electores, mesas y puestos. No se puede deshacer.
+</GuideCallout>
+
+#### 6. Use los botones de estado
+
+Los botones de **Cambios de estado** cambian según el momento de la elección:
+
+- **Preparado →**: pasa de **Borrador** a **Preparado** después de revisar que la elección esté completa.
+- **← Borrador**: devuelve una elección **Preparado** a **Borrador**.
+- **Iniciar →**: abre la votación. Pide escribir **CONFIRMAR** porque, una vez iniciada, la elección ya no se puede modificar.
+- **Ver progreso**: muestra la participación desde que la elección está **En Proceso**.
+- **Cerrar esta elección**: cierra la votación. También pide escribir **CONFIRMAR**. Si todavía no ha pasado la fecha de finalización, el sistema responde *La fecha de cierre establecida en la elección no se ha cumplido, su elección aún se encuentra en proceso.*
+- **Ver resultados**: aparece cuando la elección está **Terminado**.
+- **ir a la Administracion de Mesas**: aparece desde que la elección está **En Proceso** si usted es responsable de alguna mesa de la elección.
+
+Vea el paso a paso en [Estados de la elección](/sistema-electoral/jornada/estados-de-la-eleccion).
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Puedo eliminar una elección que ya está en proceso?">
+    No. El botón **Eliminar** solo aparece en **Borrador** para los usuarios de la institución.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Para qué sirve “Ir a votar”?">
+    Abre en otra pestaña la pantalla **Entrar a votar**, donde el elector escribe su número de identificación y su PIN.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Qué es “Descargar plantilla para electores”?">
+    Descarga el archivo de Excel con el formato que exige la importación de electores. Vea [Electores](/sistema-electoral/preparacion/electores).
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Puedo cambiar la votación por mesas después de crear la elección?">
+    Sí, desde **Editar** mientras la elección esté en **Borrador** o **Preparado**. Si la activa, la elección debe estar en **Borrador** para crear puestos y mesas y asignar cada elector a una mesa; el sistema lo exige antes de pasar a **Preparado** y antes de iniciar.
+  </GuideFAQItem>
+</GuideFAQ>

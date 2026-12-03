@@ -1,0 +1,105 @@
+---
+title: Inicio de sesión
+description: "Ingreso de usuarios, selección de institución y de elección, y recuperación de contraseña."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Iniciar sesión, elegir la institución y recuperar la contraseña. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Iniciar Sesión
+
+La pantalla **Iniciar Sesión** es la entrada para administradores, operadores y administradores de mesa. Desde ella también se abre el ingreso de los electores con el botón **Soy un elector**, que se abre en una pestaña nueva del navegador, y la recuperación de contraseña con el enlace **He olvidado mi contraseña**.
+
+<GuideImagePending>
+  Pantalla `/AutenticacionLogin/Login`: campos **Email** y **Contraseña**, casilla **Mantener sesión iniciada**, botones **Ingresar** y **Soy un elector** y enlace **He olvidado mi contraseña**. Archivo previsto: `web/public/images/guides/sistema-electoral/inicio-de-sesion/iniciar-sesion.webp`.
+</GuideImagePending>
+
+#### 2. Ingrese con su usuario
+
+1. Escriba su correo en **Email**.
+2. Escriba su **Contraseña**. La contraseña tiene al menos 8 caracteres. Haga clic en el ícono del ojo si quiere verla mientras la escribe.
+3. Marque **Mantener sesión iniciada** si está en un equipo personal.
+4. Haga clic en **Ingresar**.
+
+Según su usuario, el sistema lo lleva a un lugar distinto:
+
+- **Una sola institución:** entra directo a la página de inicio.
+- **Varias instituciones:** se abre la pantalla para elegir la institución.
+- **Administrador de mesa:** si **AdministradorMesa** es su único rol en la institución, entra al panel de su mesa o a la lista de sus mesas. Vea [Administrador de mesa](/sistema-electoral/jornada/administrador-de-mesa).
+
+Si es la primera vez que entra con la contraseña que recibió por correo, el sistema abre la ventana **Cambiar contraseña**:
+
+1. En **Contraseña actual**, escriba la contraseña que recibió.
+2. Escriba la **Contraseña nueva** y repítala en **Confirme la contraseña**. Debe tener al menos 8 caracteres.
+3. Haga clic en **Cambiar contraseña**.
+
+Si hace clic en **Cancelar**, la ventana no vuelve a aparecer. Puede cambiar la contraseña más tarde desde su [perfil](/sistema-electoral/introduccion/perfil-de-usuario).
+
+#### 3. Elija la institución
+
+Si su usuario está vinculado a varias instituciones, verá el mensaje **Selecciona la institución con la que quieres iniciar sesión**.
+
+1. Ubique la tarjeta de la institución. Solo aparecen las instituciones abiertas en las que su usuario está activo.
+2. Haga clic en **Ingresar** debajo del nombre.
+
+<GuideImagePending>
+  Pantalla `/AutenticacionLogin/ElegirInstitucion`: tarjetas de instituciones con su logo y el botón **Ingresar**. Archivo previsto: `web/public/images/guides/sistema-electoral/inicio-de-sesion/elegir-institucion.webp`.
+</GuideImagePending>
+
+Para cambiar de institución sin cerrar sesión, haga clic en el nombre de la institución, arriba del menú lateral, y seleccione **Cambio de Institución**.
+
+#### 4. Seleccione la elección activa
+
+Al iniciar sesión, el sistema deja activa la elección más reciente de la institución. Si eligió la institución en la pantalla de selección, revise en la lista **Elecciones:** cuál quedó activa. Para trabajar con otra:
+
+1. En la barra superior, abra la lista **Elecciones:**.
+2. Seleccione la elección. La lista va de la más reciente a la más antigua.
+
+La página vuelve al inicio con la nueva elección activa. Cargos, candidatos, electores, puestos y mesas se muestran para esa elección.
+
+#### 5. Recupere su contraseña
+
+1. En **Iniciar Sesión**, haga clic en **He olvidado mi contraseña**.
+2. Escriba su correo en **Email**.
+3. Haga clic en **Recuperar contraseña**.
+
+El sistema genera una contraseña nueva de 8 caracteres, la envía a su correo y muestra *Se ha enviado un mensaje a su correo electronico con su nueva contraseña de acceso*. La contraseña anterior deja de funcionar. Entre con la nueva y cámbiela desde su [perfil](/sistema-electoral/introduccion/perfil-de-usuario).
+
+Para regresar a **Iniciar Sesión** sin recuperar la contraseña, haga clic en **Volver**.
+
+<GuideImagePending>
+  Pantalla `/Usuarios/RecuperacionClave`: campo **Email** y botones **Recuperar contraseña** y **Volver**. Archivo previsto: `web/public/images/guides/sistema-electoral/inicio-de-sesion/recuperar-contrasena.webp`.
+</GuideImagePending>
+
+#### 6. Cierre la sesión
+
+1. En la barra superior, haga clic en su nombre.
+2. Seleccione **Salir**.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="El sistema dice “El usuario y contraseña no validos”. ¿Qué reviso?">
+    Revise que la contraseña esté bien escrita. Si el correo no está registrado, el mensaje es *El usuario y la contraseña no validos*. Si no recuerda la contraseña, use **He olvidado mi contraseña**. Si el correo no está registrado, la recuperación responde *Este e-mail no existe, pruebe con otro.*
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Por qué aparece “Usuario inactivo”?">
+    Su usuario está inactivo en todas sus instituciones o la institución está cerrada. Pida al administrador de su institución que lo active en **Administracion → Usuarios**.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="Soy administrador de mesa y no puedo entrar. ¿Por qué?">
+    El sistema solo deja entrar al administrador de mesa cuando tiene una mesa asignada en una elección **En Proceso** que tenga activa la **Votacion por mesas**. Según el caso, muestra *No se cuenta con elecciones creadas en estos momentos. Por favor comuniquese con su administrador*, *Usted no se encuentra asignado como administrador de mesa en una elección*, *La elección a la que se encuentra asignado no ha iniciado o ya terminó. Por favor verifique* o *Su elección no se encuentra habilitada para votar por mesa*.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Dónde entran los estudiantes?">
+    Con el botón **Soy un elector** de la pantalla de inicio de sesión. Vea [Cómo votar](/sistema-electoral/jornada/como-votar).
+  </GuideFAQItem>
+  <GuideFAQItem index="05" question="¿Qué significa “Este usuario no cuenta con un rol para acceder a este programa”?">
+    Su usuario no tiene ningún rol asignado. Pida al administrador de su institución que le asigne uno en **Administracion → Usuarios**, al editar su usuario.
+  </GuideFAQItem>
+</GuideFAQ>

@@ -1,0 +1,72 @@
+---
+title: Progreso de la votación
+description: "Sufragantes, abstención y gráfico por cargo durante la jornada."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Seguir el progreso de la votación durante la jornada. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Progreso de la votación
+
+**Progreso de la votación** muestra durante la jornada cuántos electores han votado en cada cargo. Está disponible desde que la elección pasa a **En Proceso**.
+
+**Elecciones → Procesos → Ver progreso**
+
+La pantalla tiene tres bloques:
+
+- **Gráfico:** torta con **Sufragantes** y **Abstencion** del cargo seleccionado en la lista **Cargos**.
+- **Resultados:** tarjetas **Sufragantes** (“Electores que ya han votado.”), **Abstención** (“Electores que no han votado.”), con sus porcentajes, y **Electores en TOTAL**.
+- **Electores:** tabla con el PIN y el estado del PIN de cada elector, y filtros por **Grupos** y, si la elección es por mesas, por **Mesas**.
+
+Las cifras de las tarjetas y del gráfico corresponden al cargo seleccionado: **Electores en TOTAL** cuenta los electores asignados a ese cargo.
+
+<GuideImagePending>
+  Pantalla `/Resultados/GetProgreso`: lista **Cargos**, gráfico de torta de sufragantes y abstención, y tarjetas **Sufragantes**, **Abstención** y **Electores en TOTAL**. Archivo previsto: `web/public/images/guides/sistema-electoral/progreso-de-la-votacion/progreso.webp`.
+</GuideImagePending>
+
+#### 2. Revise el avance por cargo
+
+1. En la lista **Cargos**, seleccione el cargo.
+2. Revise el gráfico y las tarjetas de participación.
+
+<GuideCallout type="info">
+  El sistema cuenta como sufragante a cada elector que ya entró a votar con su documento y PIN, aunque todavía no haya marcado un candidato en ese cargo.
+</GuideCallout>
+
+#### 3. Encuentre a quienes no han votado
+
+1. En la sección **Electores**, filtre por **Grupos** (y por **Mesas**, si la elección es por mesas).
+2. Revise la columna **Estado de PIN**: **No usado** indica que el elector no ha terminado de votar.
+3. Si un elector perdió su PIN, reenvíelo desde **Electores**. Vea [PINs y notificaciones](/sistema-electoral/preparacion/pines-y-notificaciones).
+
+<GuideCallout type="warning">
+  La tabla **Electores** muestra el PIN de cada elector. No proyecte ni comparta esta pantalla durante la jornada.
+</GuideCallout>
+
+<GuideImagePending>
+  Pantalla `/Resultados/GetProgreso`, sección **Electores**: filtros de grupo y mesa y tabla con **PIN**, **Estado de PIN** y botón de envío. Archivo previsto: `web/public/images/guides/sistema-electoral/progreso-de-la-votacion/electores-por-votar.webp`.
+</GuideImagePending>
+
+Haga clic en **Regresar** para volver a **Elecciones**.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Por qué no veo el botón Ver progreso?">
+    Aparece cuando la elección está **En Proceso** o **Terminado**. En **Borrador** y **Preparado** todavía no hay votación.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Los datos de progreso son los resultados oficiales?">
+    No. Son el avance de la jornada. Los resultados finales se consultan con **Ver resultados** cuando la elección está **Terminado**. Vea [Resultados y reportes](/sistema-electoral/resultados/resultados-y-reportes).
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="Un elector aparece como sufragante, pero su PIN sigue como No usado. ¿Es normal?">
+    Sí. El elector ya entró a votar, pero todavía no ha votado por todos sus cargos. El PIN pasa a **Usado** cuando termina.
+  </GuideFAQItem>
+</GuideFAQ>

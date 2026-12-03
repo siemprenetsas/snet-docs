@@ -1,5 +1,17 @@
 {
   "title": "Sistema electoral",
   "description": "Sistema Electoral Estudiantil de SIEMPRE.NET",
-  "icon": "Vote"
+  "icon": "Vote",
+  "pages": [
+    "---Conozca el sistema---",
+    "...introduccion",
+    "---Preparación---",
+    "...preparacion",
+    "---Jornada electoral---",
+    "...jornada",
+    "---Resultados---",
+    "...resultados",
+    "---Usuarios y permisos---",
+    "...usuarios"
+  ]
 }

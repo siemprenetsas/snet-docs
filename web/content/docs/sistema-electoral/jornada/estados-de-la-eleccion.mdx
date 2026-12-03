@@ -1,0 +1,110 @@
+---
+title: Estados de la elección
+description: "Pase de Borrador a Preparado, inicie la votación y cierre la elección."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Cambiar el estado de la elección, iniciar la votación y cerrarla. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. Cómo avanza una elección
+
+Una elección pasa por **Borrador**, **Preparado**, **En Proceso** y **Terminado**. Los cambios se hacen con los botones de estado de cada elección: en la tarjeta de la elección (pestañas **Año Actual** y **Años Anteriores**) o en la columna **Cambios de estado** de la pestaña **Todas**.
+
+**Elecciones → Procesos**
+
+Antes de pasar a **Preparado** y antes de iniciar la votación, el sistema revisa que la elección esté completa. Si falta algo, muestra un mensaje con lo que falta y la elección se queda en su estado.
+
+<GuideImagePending>
+  Pantalla `/ProcesosElectorales`, pestaña **Todas**: columna **Cambios de estado** con los botones **Preparado →**, **← Borrador**, **Iniciar →** y **Cerrar esta elección**. Archivo previsto: `web/public/images/guides/sistema-electoral/estados-de-la-eleccion/cambios-de-estado.webp`.
+</GuideImagePending>
+
+#### 2. Pase la elección a Preparado
+
+1. Ubique la elección en **Borrador**.
+2. Haga clic en **Preparado →**. Este paso no pide confirmación.
+
+El sistema verifica:
+
+- Que haya al menos un cargo.
+- Que haya al menos un candidato (sin contar el voto en blanco) y que ningún cargo quede sin candidatos.
+- Que haya al menos un elector y que cada cargo tenga electores asignados.
+- Si la elección es por mesas: al menos un puesto, al menos una mesa, una mesa en cada puesto, al menos un elector en cada mesa y todos los electores con mesa.
+
+Si todo está completo, aparece “El cambio de estado ha sido exitoso”. Desde este momento cargos, candidatos, electores, puestos y mesas quedan bloqueados. El nombre y las fechas de la elección todavía se pueden editar mientras esté en **Borrador** o **Preparado**.
+
+<GuideCallout type="info">
+  En las elecciones por mesas, el sistema no revisa que cada mesa tenga un administrador de mesa asignado. Verifíquelo antes de iniciar: sin administrador, nadie puede abrir esa mesa el día de la votación.
+</GuideCallout>
+
+#### 3. Vuelva a Borrador si necesita corregir
+
+1. Ubique la elección en **Preparado**.
+2. Haga clic en **← Borrador**.
+
+Haga los ajustes y vuelva a pasar la elección a **Preparado**.
+
+#### 4. Inicie la votación
+
+1. Ubique la elección en **Preparado**.
+2. Haga clic en **Iniciar →**.
+3. Escriba **CONFIRMAR** en mayúsculas. Si lo escribe en minúsculas, aparece “Debe ser en MAYUSCULAS para continuar.”
+4. Haga clic en **Cambiar estado**.
+
+Antes de iniciar, el sistema repite las verificaciones del paso 2.
+
+<GuideCallout type="warning">
+  “Luego de iniciar el proceso no podrá hacer ninguna modificación en este proceso electoral.” La elección pasa a **En Proceso** y ya no puede volver a **Borrador**.
+</GuideCallout>
+
+Los electores pueden votar desde la **Fecha de inicio** hasta la **Fecha de finalización** de la elección. Iniciar la votación no cambia esas fechas: revíselas antes de iniciar. Antes o después de ese rango, el sistema les muestra “La elección no ha iniciado” o “La elección ha terminado”.
+
+<GuideImagePending>
+  Ventana **¿Está seguro?** al hacer clic en **Iniciar →**: aviso “¡No podrá revertir esta acción!”, campo para escribir CONFIRMAR y botones **Cambiar estado** y **Cancelar**. Archivo previsto: `web/public/images/guides/sistema-electoral/estados-de-la-eleccion/confirmar-inicio.webp`.
+</GuideImagePending>
+
+#### 5. Siga la jornada
+
+Mientras la elección está **En Proceso**:
+
+- Haga clic en **Ver progreso** para ver cuántos electores han votado. Vea [Progreso de la votación](/sistema-electoral/resultados/progreso-de-la-votacion).
+- Si usted es responsable de una mesa de esta elección, aparece **ir a la Administracion de Mesas**. Para usar ese panel necesita el rol de administrador de mesa.
+
+#### 6. Cierre la elección
+
+1. Espere a que pase la **Fecha de finalización**.
+2. Haga clic en **Cerrar esta elección**.
+3. Escriba **CONFIRMAR** en mayúsculas y haga clic en **Continuar**.
+
+La elección pasa a **Terminado** con el mensaje “La elección a cerrado correctamente” y aparece el botón **Ver resultados**.
+
+<GuideCallout type="warning">
+  “Una vez cerrado el proceso electoral no se podrá reabrir ni realizar modificaciones.”
+</GuideCallout>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="Al cerrar, el sistema dice que la fecha de cierre no se ha cumplido. ¿Qué hago?">
+    El sistema solo cierra la elección cuando ya pasó la **Fecha de finalización**: “La fecha de cierre establecida en la elección no se ha cumplido, su elección aún se encuentra en proceso.” Espere a esa hora para cerrar.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Puedo corregir un candidato después de iniciar?">
+    No. Después de **Iniciar** la elección no se modifica. Si el caso es grave, comuníquese con el soporte de SIEMPRE.NET.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Qué mensajes puedo ver al pasar a Preparado o al iniciar?">
+    Por ejemplo: “Debe tener por lo menos un cargo para cambiar el estado”, “Debe tener por lo menos un candidatos por cada cargo”, “Debe tener por lo menos un elector para cambiar el estado”, “Debe asignar los electores para votar por un cargo, podras hacerlo en sección cargos y gestionar electores” o, en elecciones por mesas, “Si la eleccción es por mesa, debe tener una mesa por cada puesto” y “Si la eleccción es por mesa, debe tener cada elector asignado a una mesa”.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Al pasar a En Proceso se envían los PIN automáticamente?">
+    No. Envíelos con **Enviar emails** o entregue las tarjetas de votación. Vea [PINs y notificaciones](/sistema-electoral/preparacion/pines-y-notificaciones).
+  </GuideFAQItem>
+  <GuideFAQItem index="05" question="Inicié la votación antes de la fecha de inicio. ¿Los electores ya pueden votar?">
+    No. La elección queda **En Proceso**, pero los electores solo pueden entrar a partir de la **Fecha de inicio**. Antes de esa hora ven “La elección no ha iniciado”.
+  </GuideFAQItem>
+</GuideFAQ>

@@ -1,0 +1,101 @@
+---
+title: PINs y notificaciones
+description: "Tipo de PIN, estado del PIN, envío de correos y tarjetas de votación."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Configurar los PIN, enviarlos por correo y descargar las tarjetas de votación. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. Qué es el PIN del elector
+
+El **PIN** es la clave con la que el elector entra a votar, junto con su número de identificación. Cuando el elector termina de votar por todos los cargos que tiene asignados, la columna **Estado de PIN** pasa de **No usado** a **Usado** y ese PIN ya no le permite entrar.
+
+**Elecciones → Electores**
+
+Desde esta pantalla se define cómo se generan los PIN, se envían por correo y se descargan las tarjetas para entregarlos impresos.
+
+#### 2. Configure el tipo de PIN
+
+1. Haga clic en **Configurar PINs**.
+2. En **Tipo de PIN**, seleccione una opción. La configuración se guarda al seleccionarla y el sistema muestra **Configuración guardada exitosamente**.
+3. Si eligió **PIN Único**, escriba los 8 caracteres y presione Enter o haga clic fuera del campo. La configuración se guarda solo cuando el PIN tiene los 8 caracteres.
+4. Si quiere cambiar el PIN de los electores que ya están cargados, haga clic en **Aplicar a Electores Actuales**, escriba **CONFIRMAR** y haga clic en **Sí, aplicar ahora**.
+5. Haga clic en **Cerrar**.
+
+La ventana muestra la **Configuración actual** y el **Total de electores**. **Aplicar a Electores Actuales** solo aparece cuando la elección tiene electores.
+
+<GuideImagePending>
+  Ventana **Configurar PINs de Electores** en `/Electores`: configuración actual, total de electores, opciones de **Tipo de PIN** y botón **Aplicar a Electores Actuales**. Archivo previsto: `web/public/images/guides/sistema-electoral/pines-y-notificaciones/configurar-pines.webp`.
+</GuideImagePending>
+
+<GuideDataTable>
+
+| Tipo de PIN | Cómo se genera |
+| --- | --- |
+| **PIN Aleatorio** | Un PIN aleatorio de 8 dígitos, generado por separado para cada elector. Es el tipo predeterminado. |
+| **PIN Único** | Todos los electores tienen el mismo PIN, de 8 letras o números, sin caracteres especiales. |
+| **Número de Documento** | El PIN es el número de documento del elector. |
+
+</GuideDataTable>
+
+La configuración se aplica a los electores que cree, importe o sincronice después. **Aplicar a Electores Actuales** reemplaza los PIN existentes en segundo plano, muestra una barra de avance y deja todos los PIN como **No usado**.
+
+<GuideCallout type="warning">
+  Si ya entregó los PIN a los electores, no use **Aplicar a Electores Actuales**: los PIN anteriores dejan de servir y tendrá que entregarlos de nuevo.
+</GuideCallout>
+
+#### 3. Envíe los PIN por correo
+
+- **A todos:** haga clic en **Enviar emails** y luego en **Enviar**. El envío se hace en segundo plano a los electores que tienen un **E-mail** válido.
+- **A un elector:** en la fila del elector, haga clic en el botón azul de enviar. Úselo solo con electores que tengan **E-mail** registrado.
+
+Cada correo llega con el asunto *PIN de acceso para votar* e incluye el nombre de la elección y de la institución, las fechas de inicio y cierre, el número de documento, el PIN y el botón **IR A VOTAR**. En las elecciones por mesas también indica la mesa y el puesto de votación; por eso, asigne la mesa a todos los electores antes de enviar los correos.
+
+Los electores sin **E-mail** no reciben el correo. Para ellos, use las tarjetas de votación.
+
+#### 4. Descargue las tarjetas y listas
+
+Abra **Opciones de descarga** y seleccione el archivo:
+
+- **Tarjetas de votación:** PDF con el nombre, el documento, el PIN, el grupo y la fecha de inicio de cada elector (y su mesa y puesto, si los tiene), para imprimir y recortar.
+- **Lista de electores por grupo Pin[PDF]** y **Lista de electores por grupo Pin [EXCEL]:** listados por grupo con identificación, nombre, mesa, puesto, PIN y estado. La versión Excel se descarga en formato `.xls`.
+- **Lista de electores por grupo:** el mismo listado por grupo, con el correo en lugar del PIN.
+- **Lista de electores por puesto y mesa:** listado para las elecciones por mesas.
+- **Resultados elecciones cargo puesto:** PDF con los votos por candidato en cada cargo, puesto y mesa. Úselo cuando ya haya votos.
+- **Tarjetones de votación:** PDF con los candidatos de cada cargo. Aparece cuando la elección está **En Proceso**.
+
+<GuideCallout type="warning">
+  Las tarjetas y las listas con PIN permiten votar en nombre del elector. Guárdelas y entréguelas con cuidado.
+</GuideCallout>
+
+#### 5. Active o desactive un PIN
+
+1. En la columna **Estado de PIN**, haga clic en el botón del elector. Al pasar el cursor, el botón dice **Desactivar** si el PIN está **No usado**, o **Activar** si está **Usado**.
+2. Escriba **CONFIRMAR** en mayúsculas y haga clic en **Proceder**.
+
+Con el PIN desactivado, el elector no puede entrar a votar: el sistema le muestra *Usted no puede votar, por que su PIN ya ha sido usado.* Al activarlo, vuelve a quedar **No usado**. Este botón está disponible en todos los estados de la elección.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Por qué no puedo cambiar el estado del PIN de un elector?">
+    Porque ese elector ya tiene votos registrados por algún candidato. El sistema responde *Este elector tiene votos validos, por ende no puede cambiar el estado.* Quitar votos solo lo puede hacer el soporte de SIEMPRE.NET.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Por qué no aparece el botón Configurar PINs?">
+    Solo aparece mientras la elección está en **Borrador**.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Puedo reenviar el PIN durante la votación?">
+    Sí. **Enviar emails** y el botón de envío de cada fila de **Electores** siguen disponibles en los demás estados.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Cuándo pasa un PIN a Usado?">
+    Cuando el elector termina de votar por todos los cargos que tiene asignados, o cuando usted lo desactiva desde la columna **Estado de PIN**.
+  </GuideFAQItem>
+</GuideFAQ>

@@ -1,0 +1,9 @@
+{
+  "title": "Jornada electoral",
+  "icon": "Vote",
+  "pages": [
+    "estados-de-la-eleccion",
+    "administrador-de-mesa",
+    "como-votar"
+  ]
+}

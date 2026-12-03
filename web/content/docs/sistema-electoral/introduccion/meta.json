@@ -1,0 +1,9 @@
+{
+  "title": "Conozca el sistema",
+  "icon": "Info",
+  "pages": [
+    "que-es-sistema-electoral",
+    "inicio-de-sesion",
+    "perfil-de-usuario"
+  ]
+}

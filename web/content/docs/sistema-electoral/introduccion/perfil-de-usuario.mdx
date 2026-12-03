@@ -1,0 +1,90 @@
+---
+title: Perfil de usuario
+description: "Datos personales, foto, cambio de contraseña y actividad reciente."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Actualizar el perfil y cambiar la contraseña. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Perfil de usuario
+
+En **Perfil de usuario** cada persona actualiza sus datos, su foto y su contraseña. También consulta sus roles, las instituciones a las que está vinculada y las acciones que ha hecho en el sistema.
+
+**Su nombre (barra superior) → Perfil**
+
+<GuideImagePending>
+  Pantalla `/Usuarios/Perfil`, pestaña **Información**: foto, paneles **Roles** e **Instituciones** y formulario de información personal. Archivo previsto: `web/public/images/guides/sistema-electoral/perfil-de-usuario/perfil-informacion.webp`.
+</GuideImagePending>
+
+#### 2. Actualice sus datos
+
+1. En la pestaña **Información**, corrija los campos que necesite.
+2. Si quiere cambiar la foto, seleccione un archivo en el campo de la foto.
+3. Haga clic en **Guardar cambios**.
+
+El sistema confirma con *Su perfil se ha actualizado correctamente.*
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Tipo de docum** y **Número de identificación** | Tipo y número del documento del usuario. El número debe tener entre 5 y 20 caracteres. |
+| **Nombres** y **Apellidos** | Nombre que se muestra en la barra superior y en las listas. Cada uno debe tener al menos 3 caracteres. |
+| **Email** | Correo con el que inicia sesión. No puede estar en uso por otro usuario. |
+| **Telefono** | Teléfono de contacto. Es opcional; si lo escribe, debe tener entre 8 y 20 caracteres. |
+
+</GuideDataTable>
+
+<GuideCallout>
+  Si cambia el **Email**, a partir de ese momento debe iniciar sesión con el correo nuevo. Cierre la sesión y vuelva a entrar con él antes de cambiar su contraseña.
+</GuideCallout>
+
+#### 3. Cambie su contraseña
+
+1. Haga clic en **Cambiar contraseña**.
+2. Escriba la **Contraseña actual**.
+3. Escriba la **Contraseña nueva** y repítala en **Confirme la contraseña**.
+4. Haga clic en **Cambiar contraseña** dentro de la ventana.
+
+La contraseña nueva debe tener al menos 8 caracteres y como máximo 50. Si el cambio es correcto, el sistema muestra *Se ha cambiado la contraseña correctamente.* Use **Cancelar** para cerrar la ventana sin cambiarla.
+
+<GuideImagePending>
+  Ventana **Cambiar contraseña** abierta desde `/Usuarios/Perfil`: campos **Contraseña actual**, **Contraseña nueva** y **Confirme la contraseña**, y botones **Cancelar** y **Cambiar contraseña**. Archivo previsto: `web/public/images/guides/sistema-electoral/perfil-de-usuario/cambiar-contrasena.webp`.
+</GuideImagePending>
+
+#### 4. Consulte sus roles e instituciones
+
+- **Roles:** despliegue el panel para ver los roles que tiene en la institución actual.
+- **Instituciones:** lista las instituciones a las que está vinculado, con su código DANE. Para cambiar de institución, use **Cambio de Institución**. Vea [Perfil de la institución](/sistema-electoral/usuarios/perfil-de-institucion).
+
+#### 5. Revise su actividad reciente
+
+1. Abra la pestaña **Actividad reciente**.
+2. Revise la tabla: **Descripción**, **Etiqueta**, **Ip** y **Fecha de la acción**.
+
+Allí quedan registradas acciones como la creación y modificación de elecciones, cargos, electores y usuarios, y los cambios de estado de la elección. La tabla muestra sus 200 acciones más recientes, 10 por página.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="Al cambiar la contraseña aparece un error. ¿Qué significa?">
+    *Las contraseñas no coinciden.* indica que la nueva y su confirmación son distintas. *La contraseña debe contener mas de 8 carácteres.* indica que la contraseña nueva es muy corta. *La contraseña no coincide con la actual* indica que la contraseña actual está mal escrita. *Por favor, utilice una contraseña que no sea la contraseña actual.* aparece si repite la misma contraseña.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Puedo cambiar mi propio rol desde el perfil?">
+    No. El perfil solo muestra los roles. Los asigna un administrador desde **Administracion → Usuarios**, al editar el usuario.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="El administrador de mesa, ¿tiene perfil?">
+    Sí. Desde el panel de mesa, haga clic en su nombre y seleccione **Perfil**. Se abre una versión del perfil para el administrador de mesa.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="Al guardar el perfil aparece “Hubo un fallo al actualizar el usuario.”. ¿Qué reviso?">
+    Revise el **Email**: no puede ser el correo de otro usuario del sistema. Si el problema continúa, comuníquese con el administrador de su institución.
+  </GuideFAQItem>
+</GuideFAQ>

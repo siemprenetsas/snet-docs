@@ -1,0 +1,93 @@
+---
+title: Cómo votar
+description: "Ingreso con documento y PIN, elección de candidatos y cierre del voto."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Votar paso a paso como elector. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Entrar a votar
+
+El elector vota con su **número de identificación** y su **PIN**. No necesita usuario ni contraseña. Comparta esta guía con los estudiantes antes de la jornada.
+
+Para llegar a la pantalla **Entrar a votar**:
+
+- **Elección sin mesas:** en la pantalla **Iniciar Sesión**, haga clic en **Soy un elector**. La pantalla se abre en otra pestaña. El administrador también puede abrirla con **Ir a votar** en **Elecciones → Procesos**.
+- **Elección por mesas:** el administrador de mesa abre la pantalla con **Entrada para electores** en el equipo de la mesa.
+
+<GuideImagePending>
+  Pantalla `/AutenticacionLogin/LoginVotacion`: mensaje **Bienvenido**, título **Entrar a votar**, campos de identificación y PIN y botón **Continuar**. Archivo previsto: `web/public/images/guides/sistema-electoral/como-votar/entrar-a-votar.webp`.
+</GuideImagePending>
+
+#### 2. Ingrese con su documento y PIN
+
+1. Escriba su número de identificación.
+2. Escriba su PIN. Haga clic en el ícono del ojo si quiere ver lo que escribió.
+3. Haga clic en **Continuar**.
+
+#### 3. Seleccione el cargo
+
+La pantalla muestra el nombre del establecimiento, **Bienvenido,** con su nombre y el mensaje “Selecciona el cargo por el cual deseas votar.” Debajo aparece la lista de **Cargos** por los que puede votar.
+
+1. Haga clic en un cargo.
+
+<GuideImagePending>
+  Pantalla `/Votacion`: saludo con el nombre del elector, establecimiento, lista de **Cargos** con su descripción y enlace **No deseo votar (Opcional).** Archivo previsto: `web/public/images/guides/sistema-electoral/como-votar/seleccionar-cargo.webp`.
+</GuideImagePending>
+
+#### 4. Vote por un candidato
+
+La pantalla **Candidatos del cargo** muestra el nombre del cargo y el mensaje “Selecciona el candidato de tu preferencia”. Cada tarjeta tiene el número de tarjetón, la foto, el nombre, el grado y el eslogan del candidato. Si el cargo tiene voto en blanco, aparece en su propia tarjeta.
+
+1. Si quiere leer la propuesta, haga clic en **Ver propuesta**. El botón solo aparece si el candidato registró una propuesta.
+2. Haga clic en el candidato de su preferencia.
+3. En la ventana **¿Estas seguro?**, haga clic en **Si, estoy seguro**. Si se arrepiente, haga clic en **No, no estoy seguro**.
+
+El sistema muestra **¡Voto confirmado!** y lo devuelve a la lista de cargos. El cargo por el que ya votó desaparece de la lista.
+
+Si quiere volver a la lista de cargos sin votar, haga clic en **Regresar**.
+
+<GuideImagePending>
+  Pantalla `/Votacion/CandidatosVotacion`: tarjetas de candidatos con número, foto, nombre y botón **Ver propuesta**, tarjeta de voto en blanco y botón **Regresar**. Archivo previsto: `web/public/images/guides/sistema-electoral/como-votar/candidatos-del-cargo.webp`.
+</GuideImagePending>
+
+#### 5. Termine la votación
+
+Repita el paso anterior con cada cargo. Cuando vota por el último, aparece la pantalla **Has terminado** con el mensaje “Su participación en el proceso electoral ha terminado satisfactoriamente.” Desde ese momento su PIN queda como usado.
+
+- Haga clic en **Volver al inicio** para dejar la pantalla lista para el siguiente elector.
+
+<GuideCallout type="warning">
+  Si hace clic en **No deseo votar (Opcional).**, la aplicación advierte: “Si realizas esta acción tus votos no contaran para esta elección.” Al hacer clic en **Aceptar**, aparece la pantalla **Has terminado**. Los cargos que no votó quedan sin marcar y los votos que ya confirmó se conservan.
+</GuideCallout>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="Aparece “Número de identificación y PIN no coinciden.”">
+    Revise el número y el PIN, y escríbalo tal como aparece en el correo o en la tarjeta de votación.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="Aparece “Usted no puede votar, por que su PIN ya ha sido usado.”">
+    Ese PIN ya votó por todos sus cargos o el administrador lo marcó como usado. Si el elector no alcanzó a votar, el administrador puede reactivarlo en **Electores**, en la columna **Estado de PIN**, siempre que no tenga votos registrados.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="Aparece “La elección no ha iniciado”, “La elección ha terminado” o “La elección ha cerrado”.">
+    Solo se puede votar mientras la elección está **En Proceso** y entre la fecha de inicio y la fecha de finalización. “La elección ha cerrado” aparece cuando la elección todavía no está **En Proceso**. Si la elección ya está **Terminado**, aparece “No puedes acceder, por que la elección está cerrada”.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="Aparece “Usted no puede votar, no ha sido asignado a un cargo para votar.”">
+    El elector no tiene cargos asignados en esta elección. Comuníquelo al administrador de la elección.
+  </GuideFAQItem>
+  <GuideFAQItem index="05" question="¿Puedo cambiar mi voto?">
+    No. Cada cargo se vota una sola vez y, al confirmar, el cargo sale de la lista.
+  </GuideFAQItem>
+  <GuideFAQItem index="06" question="Me salí antes de votar por todos los cargos. ¿Pierdo los que faltan?">
+    No, mientras el PIN siga como **No usado**. Vuelva a entrar con el mismo documento y PIN: solo verá los cargos que le faltan.
+  </GuideFAQItem>
+</GuideFAQ>

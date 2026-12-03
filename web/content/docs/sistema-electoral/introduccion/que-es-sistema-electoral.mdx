@@ -1,0 +1,93 @@
+---
+title: ¿Qué es el Sistema Electoral?
+description: "Roles, estados de la elección y los pasos de un proceso electoral completo."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideos compact>
+<YouTube id="X7p8PhLUL7c" title="Vídeo introductorio del Sistema Electoral" />
+</GuideVideos>
+
+## Guía paso a paso
+
+### 1. Qué es el Sistema Electoral
+
+El **Sistema Electoral** (en pantalla, **SINAI SISTEMA ELECTORAL**) es la plataforma de SIEMPRE.NET para organizar las elecciones del gobierno escolar: personero, contralor, representantes y cualquier otro cargo que la institución defina. Desde un solo lugar se crean los cargos y candidatos, se cargan los estudiantes que votan, se reparten los PIN de acceso y, al cierre, se consultan los resultados.
+
+Al entrar, la **Página de inicio** muestra el mensaje **Bienvenidos a SINAI SISTEMA ELECTORAL** y cuatro pestañas con el recorrido completo: **Vídeos**, **Preparación**, **Ejecución** y **Resultados**. La pestaña **Vídeos** muestra el vídeo introductorio. Las otras tres muestran un diagrama de pasos: cada recuadro abre la pantalla correspondiente en una pestaña nueva del navegador.
+
+<GuideImagePending>
+  Página de inicio (`/Home`), pestaña **Preparación**: diagrama de pasos con los recuadros que abren cada pantalla. Archivo previsto: `web/public/images/guides/sistema-electoral/que-es-sistema-electoral/pagina-de-inicio.webp`.
+</GuideImagePending>
+
+#### 2. Conozca los roles
+
+Cada usuario entra con su correo y contraseña, y lo que ve depende de su rol en la institución:
+
+- **Administrador:** prepara y controla la elección, crea usuarios y define los menús de cada rol.
+- **Operador:** trabaja en la preparación de la elección (procesos, cargos, candidatos, electores, puestos y mesas), pero no crea usuarios ni modifica roles.
+- **Administrador de mesa** (en pantalla, **AdministradorMesa**): solo entra al panel de su mesa el día de la votación, cuando la elección es por mesas.
+- **Elector:** no tiene usuario. Vota con su **número de identificación** y su **PIN** desde la opción **Soy un elector**.
+
+<GuideCallout>
+  El rol **Super** está reservado al equipo de SIEMPRE.NET. Desde él se crean las instituciones y se atienden casos especiales, como forzar un cambio de estado o quitar los votos de un elector.
+</GuideCallout>
+
+#### 3. Entienda los estados de la elección
+
+Toda elección avanza por cuatro estados. El estado define qué se puede modificar:
+
+<GuideDataTable>
+
+| Estado | Qué permite |
+| --- | --- |
+| **Borrador** | Crear y modificar cargos, candidatos, electores, puestos, mesas y asignaciones. Es el único estado en el que se puede eliminar la elección. |
+| **Preparado** | La configuración queda bloqueada para revisión. Puede volver a **Borrador** si necesita corregir algo. |
+| **En Proceso** | Los electores pueden votar entre la fecha de inicio y la fecha de finalización. Ya no se puede volver atrás. |
+| **Terminado** | La votación está cerrada y se pueden consultar los resultados finales. |
+
+</GuideDataTable>
+
+Vea el detalle de cada cambio en [Estados de la elección](/sistema-electoral/jornada/estados-de-la-eleccion).
+
+#### 4. Siga el orden de un proceso completo
+
+1. Cree la elección en **Elecciones → Procesos** y decida si será **Votacion por mesas**.
+2. Registre los cargos en **Elecciones → Cargos**.
+3. Registre los candidatos de cada cargo en **Elecciones → Candidatos**.
+4. Cargue los electores en **Elecciones → Electores**.
+5. Asigne los electores a cada cargo con **Asignar electores**.
+6. Si la elección es por mesas, cree los puestos, los administradores de mesa y las mesas, y asigne cada elector a una mesa.
+7. Pase la elección a **Preparado** y luego a **En Proceso** con **Iniciar**.
+8. Entregue los PIN a los electores por correo o con las tarjetas de votación.
+9. Siga la participación con **Ver progreso**.
+10. Cuando pase la fecha de finalización, cierre la elección y consulte **Ver resultados**.
+
+#### 5. Ubique la elección con la que trabaja
+
+En la barra superior, la lista **Elecciones:** muestra la elección activa. La lista incluye todas las elecciones de la institución, de la más reciente a la más antigua. Cargos, candidatos, electores, puestos y mesas siempre se muestran para la elección seleccionada en esa lista. Si cambia la selección, el sistema lo lleva a la página de inicio con la nueva elección activa.
+
+<GuideImagePending>
+  Barra superior de cualquier pantalla administrativa: lista **Elecciones:** desplegada y nombre del usuario con su rol. Archivo previsto: `web/public/images/guides/sistema-electoral/que-es-sistema-electoral/selector-de-elecciones.webp`.
+</GuideImagePending>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Los estudiantes necesitan un usuario y contraseña?">
+    No. El elector vota con su número de identificación y el PIN que le asigna el sistema. El PIN se entrega por correo o en las tarjetas de votación que se descargan desde **Electores**.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Es obligatorio votar por mesas?">
+    No. La opción **Votacion por mesas** se marca al crear la elección. Si no la marca, los electores votan desde cualquier equipo con **Soy un elector** y los menús **Puestos** y **Mesas** no se usan.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Puedo tener varias elecciones en la misma institución?">
+    Sí. Todas aparecen en **Elecciones → Procesos**, organizadas por año. Use la lista **Elecciones:** de la barra superior para elegir con cuál trabajar.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Por qué un menú me devuelve a la pantalla de elecciones?">
+    Porque no hay una elección seleccionada o porque la elección no está en **Borrador**. El sistema lo lleva a **Elecciones → Procesos** y muestra *Necesitas seleccionar o crear una elección antes de acceder a este menú* o *Para poder realizar este proceso su elección debe estar en estado borrador*.
+  </GuideFAQItem>
+</GuideFAQ>

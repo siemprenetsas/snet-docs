@@ -1,0 +1,103 @@
+---
+title: Administrador de mesa
+description: "Panel de mesa, entrada para electores y lista de electores de la mesa."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Abrir la mesa y habilitar el ingreso de los electores. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. El panel del administrador de mesa
+
+En las elecciones por mesas, el **administrador de mesa** es la persona que atiende el equipo donde votan los electores. El elector solo puede entrar a votar en un navegador donde el administrador de mesa ya inició sesión.
+
+El administrador de mesa entra por la misma pantalla **Iniciar Sesión** con su correo y contraseña. El sistema lo lleva directo a su panel cuando:
+
+- Su único rol en la institución es el de administrador de mesa.
+- Es responsable de al menos una mesa.
+- La elección de esa mesa está **En Proceso**.
+- La elección tiene activa la **Votacion por mesas**.
+
+Si alguna condición no se cumple, el sistema cierra la sesión y muestra el motivo. Vea las preguntas frecuentes.
+
+<GuideCallout type="info">
+  Si además tiene otros roles, entra a la aplicación normal. En **Elecciones → Procesos**, use **ir a la Administracion de Mesas** en la elección que está **En Proceso**.
+</GuideCallout>
+
+#### 2. Elija la mesa
+
+Si atiende una sola mesa, entra directo al panel de esa mesa. Si atiende varias, verá la pantalla **Bienvenido** con el nombre del establecimiento y el mensaje “Desde aqui puedes controlar todas las mesas de las que estés a cargo”.
+
+1. Ubique el bloque **Puesto: … - Eleccion: …**.
+2. Haga clic en la tarjeta de la mesa que va a abrir. Cada tarjeta muestra el número de la mesa y el puesto de votación.
+
+Al abrir la mesa aparece “Se ha abierto la mesa.”
+
+<GuideImagePending>
+  Pantalla `/Mesas/MesasAdministrador`: mensaje de bienvenida con el establecimiento y tarjetas de mesas agrupadas por puesto y elección. Archivo previsto: `web/public/images/guides/sistema-electoral/administrador-de-mesa/mis-mesas.webp`.
+</GuideImagePending>
+
+<GuideCallout type="warning">
+  La pantalla puede mostrar todas las mesas del puesto. Abra solo las mesas que tiene a su cargo: si abre otra, el sistema muestra “La elección no se ha iniciado.”
+</GuideCallout>
+
+#### 3. Abra la entrada para electores
+
+El panel muestra el título **Mesa número: … del puesto: …** y dos opciones:
+
+- **Entrada para electores:** abre en otra pestaña la pantalla **Entrar a votar**.
+- **Lista de electores:** muestra los electores inscritos en la mesa.
+
+1. Haga clic en **Entrada para electores**.
+2. Deje la pestaña abierta para que cada elector escriba su número de identificación y su PIN.
+
+<GuideImagePending>
+  Pantalla `/Mesas/InicioVotacionPorMesaUnaMesa`: título con el número de mesa y el puesto, tarjetas **Entrada para electores** y **Lista de electores** y botón **Regresar**. Archivo previsto: `web/public/images/guides/sistema-electoral/administrador-de-mesa/panel-de-mesa.webp`.
+</GuideImagePending>
+
+Cuando el elector termina, la pantalla **Has terminado** ofrece **Volver al inicio**, que deja lista la entrada para el siguiente elector. Vea [Cómo votar](/sistema-electoral/jornada/como-votar).
+
+Con **Regresar** vuelve a la lista de sus mesas.
+
+#### 4. Consulte la lista de electores
+
+1. Haga clic en **Lista de electores**.
+2. Si quiere, filtre por **Grupos**.
+3. Revise la columna **Estado de PIN**: **No usado** indica que el elector aún no ha terminado de votar; **Usado**, que ya terminó.
+4. Si necesita abrir otra pestaña de **Entrar a votar**, haga clic en el botón de la columna **Votar**. El elector debe escribir su número de identificación y su PIN.
+
+<GuideImagePending>
+  Pantalla `/Electores/AdministrarElectores`: tabla **Lista de electores** con mesa, grupo, nombre, tipo de documento, documento, estado de PIN, correo, teléfono y botón **Votar**. Archivo previsto: `web/public/images/guides/sistema-electoral/administrador-de-mesa/lista-de-electores.webp`.
+</GuideImagePending>
+
+#### 5. Cierre la sesión de la mesa
+
+1. Haga clic en su nombre en la barra superior.
+2. Seleccione **Salir**.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="El elector ve “El administrador de mesa debe autenticarse para inicar la votacion de los electores.” ¿Qué pasó?">
+    El elector intentó entrar en un navegador donde no hay un administrador de mesa con sesión abierta, y el sistema lo lleva a **Iniciar Sesión**. Inicie sesión como administrador de mesa en ese equipo y use **Entrada para electores**.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="No puedo entrar a mi panel. ¿Qué significan los mensajes?">
+    “Usted no se encuentra asignado como administrador de mesa en una elección”: no es responsable de ninguna mesa. “La elección a la que se encuentra asignado no ha iniciado o ya terminó. Por favor verifique”: la elección no está **En Proceso**. “Su elección no se encuentra habilitada para votar por mesa”: la elección no tiene activa la votación por mesas. En todos los casos, pida ayuda al administrador de la elección.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Cómo sé si un elector pertenece a mi mesa?">
+    Búsquelo en la **Lista de electores** del panel: allí solo aparecen los inscritos en su mesa. El voto siempre queda registrado en la mesa que el elector tiene asignada. La lista de electores por puesto y mesa, que se descarga desde **Electores**, sirve para orientar a quien llegue a la mesa equivocada.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="Un elector ve “Señor elector, usted no se encuentra inscrito en esta mesa de votación, por favor verifique”.">
+    El elector está inscrito en otra mesa. Búsquelo en la lista de electores por puesto y mesa e indíquele a qué mesa debe ir.
+  </GuideFAQItem>
+  <GuideFAQItem index="05" question="¿El administrador de mesa ve el PIN de los electores?">
+    No. La **Lista de electores** del panel de mesa no muestra la columna del PIN, solo su estado.
+  </GuideFAQItem>
+</GuideFAQ>

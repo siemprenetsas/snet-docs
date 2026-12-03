@@ -1,0 +1,110 @@
+---
+title: Puestos y mesas
+description: "Puestos de votación, mesas y administradores de mesa."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Crear puestos de votación, mesas y administradores de mesa. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. Qué son los puestos y las mesas
+
+Cuando la elección tiene activa la **Votacion por mesas**, los electores votan en una mesa atendida por un **administrador de mesa**. El **puesto de votación** es el lugar (por ejemplo, una sede o un bloque) y cada puesto tiene una o varias **mesas**.
+
+Prepare los puestos y las mesas en este orden, con la elección en **Borrador**:
+
+1. Cree los puestos de votación.
+2. Cree los usuarios administradores de mesa.
+3. Cree las mesas y asigne a cada una su administrador.
+4. Asigne los electores a las mesas. Vea [Asignación de mesas](/sistema-electoral/preparacion/asignacion-de-mesas).
+
+<GuideCallout>
+  Los menús **Puestos** y **Mesas** solo funcionan si la elección activa es por mesas. Si no lo es, el sistema muestra *Su elección no se encuentra habilitada para votar por mesas, por ende no puedes utilizar este menú*.
+</GuideCallout>
+
+#### 2. Cree un puesto de votación
+
+**Elecciones → Puestos**
+
+1. Haga clic en **Nuevo puesto de votación**.
+2. Escriba el **Nombre del puesto de votación**, entre 3 y 50 caracteres.
+3. Revise el **Número**. El sistema propone el número siguiente al del último puesto de la elección.
+4. Si quiere, escriba la **Dirección**, entre 3 y 100 caracteres.
+5. Haga clic en **Guardar**.
+
+El sistema confirma con *El puesto … ha sido creado correctamente.* Si el número ya existe en la elección, responde *Un puesto con el numero ….*
+
+La tabla **Puestos de votación** muestra **Número**, **Puesto de votación**, **Mesas en el puesto de votación**, **Dirección** y, mientras la elección está en **Borrador**, **Opciones** (editar y eliminar). Los botones **Electores** y **Mesas** llevan a esas pantallas.
+
+<GuideImagePending>
+  Pantalla `/Puestos`: botones **Electores**, **Nuevo puesto de votación** y **Mesas**, y tabla de puestos con número, nombre, mesas y dirección. Archivo previsto: `web/public/images/guides/sistema-electoral/puestos-y-mesas/puestos-de-votacion.webp`.
+</GuideImagePending>
+
+#### 3. Cree los administradores de mesa
+
+**Elecciones → Mesas**
+
+1. En el bloque **Administradores de mesa**, haga clic en **Nuevo administrador de mesa**.
+2. Diligencie el formulario del usuario: **Tipo de documento**, **Número de documento**, **Nombres**, **Apellidos**, **E-mail** y **Contraseña**. El **Teléfono** es opcional.
+3. Haga clic en **Crear cuenta**.
+
+El sistema crea el usuario con el rol de administrador de mesa, le envía sus credenciales al correo y abre la ficha del usuario. Vuelva a **Elecciones → Mesas** para asignarlo a una mesa. Vea [Usuarios](/sistema-electoral/usuarios/usuarios).
+
+El bloque **Administradores de mesa** lista a los administradores de la institución con **Foto**, **Administrador de mesa** y **Documento**.
+
+<GuideCallout>
+  Solo los usuarios con rol **Super** o **Administrador** pueden crear administradores de mesa.
+</GuideCallout>
+
+#### 4. Cree una mesa
+
+1. En **Elecciones → Mesas**, haga clic en **Nueva mesa**.
+2. Seleccione el **Puesto de votación**.
+3. Revise el **Número de mesa**. El sistema propone el número siguiente al de la última mesa creada en la elección.
+4. Seleccione el **Administrador de la mesa**. El botón **+** junto a la lista abre el formulario para crear un usuario nuevo.
+5. Haga clic en **Guardar**.
+
+El sistema confirma con *La mesa … ha sido creada correctamente.*
+
+<GuideImagePending>
+  Ventana **Nueva mesa** en `/Mesas`: listas **Puesto de votación** y **Administrador de la mesa** y campo **Número de mesa**. Archivo previsto: `web/public/images/guides/sistema-electoral/puestos-y-mesas/nueva-mesa.webp`.
+</GuideImagePending>
+
+La tabla de mesas muestra **Puesto de votación**, **Mesa numero**, **Administrador de la mesa**, **Electores en la mesa** y **Opciones**. En **Electores en la mesa**, el botón del ojo (**Ver electores en la mesa**) abre la lista de electores de la mesa, junto al número de electores. El botón **Asignar mesas** abre la asignación de electores a mesas.
+
+<GuideImagePending>
+  Pantalla `/Mesas`: botones **Puestos**, **Nueva mesa** y **Asignar mesas**, tabla de mesas con su administrador y número de electores, y bloque **Administradores de mesa**. Archivo previsto: `web/public/images/guides/sistema-electoral/puestos-y-mesas/lista-de-mesas.webp`.
+</GuideImagePending>
+
+#### 5. Edite o elimine puestos y mesas
+
+- **Editar:** use el ícono de lápiz de la fila. Se abre **Actualizar puesto de votación** o **Actualizar mesa**; corrija los datos y haga clic en **Guardar cambios**.
+- **Eliminar:** use el ícono de papelera y confirme con **Eliminar** en la ventana **¿Estás seguro?**.
+
+Al editar un puesto, el sistema conserva su número: si lo cambia, responde *Un puesto con el numero ….* Al editar una mesa puede cambiar el puesto, el número o el administrador; si el número ya existe en ese puesto, responde *Una mesa con el numero … en el puesto ….*
+
+Un puesto con mesas no se puede eliminar: *El puesto se encuentta asociado a una mesa por ende no se puede eliminar.* Una mesa con electores tampoco: *Hay electores asosiados a la mesa por ende no se puede eliminar.* Solo los usuarios con rol **Super** o **Administrador** pueden eliminar mesas.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Qué exige el sistema a una elección por mesas para cambiar de estado?">
+    Al menos un puesto, al menos un administrador de mesa, al menos una mesa por cada puesto, al menos un elector en cada mesa y que todos los electores tengan mesa asignada. Si falta algo, muestra un aviso como *Si la eleccción es por mesa, debe tener cada elector asignado a una mesa*.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Puedo repetir el número de un puesto o de una mesa?">
+    No. El número de puesto no se repite en la elección y el número de mesa no se repite dentro del mismo puesto.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Por qué no veo Nueva mesa, Asignar mesas ni los botones de editar?">
+    Porque la elección ya no está en **Borrador**. Las tablas quedan solo de consulta y tampoco aparecen **Nuevo puesto de votación** ni **Nuevo administrador de mesa**.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Un administrador de mesa puede atender varias mesas?">
+    Sí. Si tiene varias mesas asignadas en elecciones **En Proceso**, al entrar verá la lista de sus mesas para elegir cuál abrir.
+  </GuideFAQItem>
+</GuideFAQ>

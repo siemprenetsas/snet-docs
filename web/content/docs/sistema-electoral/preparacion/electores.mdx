@@ -1,0 +1,133 @@
+---
+title: Electores
+description: "Registro manual, importación con plantilla, sincronización con SINAI y grupos."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Registrar, importar y sincronizar electores. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Electores
+
+Los **electores** son los estudiantes (u otros miembros de la comunidad) que votan en la elección. Cada elector tiene un documento, un **Grupo** (por ejemplo, el curso) y un **PIN** con el que entra a votar. Los electores pertenecen solo a la elección seleccionada en la lista **Elecciones:** de la barra superior.
+
+**Elecciones → Electores**
+
+La pantalla tiene tres zonas:
+
+- **Barra de botones:** **Enviar emails**, **Candidatos**, **Nuevo Elector**, **Asignar mesas** (solo si la elección es por mesas), **Eliminar electores**, **Asignar electores**, **Eliminar grupo** y **Configurar PINs**. Salvo **Enviar emails** y **Candidatos**, estos botones solo aparecen con la elección en **Borrador**.
+- **Carga de electores:** **Opciones de descarga**, **Importar electores** (solo en **Borrador**) y, si la institución está enlazada con SINAI, **Calendario** con el botón **Sincronizar con Sinai**.
+- **Tabla de electores:** **Mesa** (si aplica), **Grupo**, **Nombre**, **Tipo de documento**, **Documento**, **PIN**, **Estado de PIN**, **E-mail**, **Telefono** y **Opciones**. Muestra 50 electores por página. Cuando hay más de un elector, use las listas **Grupos** y **Mesas** (esta última solo en elecciones por mesas) para filtrar.
+
+<GuideImagePending>
+  Pantalla `/Electores`: barra de botones, bloque **Importar electores** con **Opciones de descarga** y tabla de electores filtrada por grupo. Archivo previsto: `web/public/images/guides/sistema-electoral/electores/lista-de-electores.webp`.
+</GuideImagePending>
+
+#### 2. Registre un elector manualmente
+
+1. Haga clic en **Nuevo Elector**.
+2. Diligencie los datos del elector. Los campos marcados con asterisco son obligatorios.
+3. Si la elección es por mesas, seleccione la **Mesa**.
+4. Haga clic en **Guardar**.
+
+Si todo está bien, el sistema muestra *Elector registrado correctamente.* y le asigna un PIN según el tipo configurado en **Configurar PINs**. Si no se ha configurado, el PIN es aleatorio de 8 dígitos.
+
+<GuideImagePending>
+  Pantalla `/Electores/CrearElector`: formulario **Nuevo elector.** con tipo y número de documento, nombres, apellidos, teléfono, e-mail, grupo y mesa. Archivo previsto: `web/public/images/guides/sistema-electoral/electores/nuevo-elector.webp`.
+</GuideImagePending>
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Tipo de documento** y **Número de documento** | Identificación con la que el elector entra a votar. En este formulario el número debe tener entre 8 y 15 caracteres. No se puede repetir en la misma elección. |
+| **Nombres** y **Apellidos** | Nombre que se muestra en el tarjetón y en los reportes. Mínimo 3 y máximo 50 caracteres cada uno. |
+| **Teléfono** y **E-mail** | Datos de contacto, opcionales. Si escribe un teléfono, debe tener entre 8 y 20 caracteres. El correo se usa para enviar el PIN. |
+| **Grupo** | Agrupación del elector, por ejemplo el curso. Máximo 30 caracteres. Sirve para filtrar, asignar cargos y mesas, y para los reportes. |
+| **Mesa** | Mesa donde vota. Solo aparece si la elección es por mesas. |
+
+</GuideDataTable>
+
+#### 3. Importe electores con la plantilla
+
+1. Abra **Opciones de descarga** y seleccione **Descargar plantilla para electores**.
+2. En la hoja **Electores**, diligencie una fila por elector dentro de la tabla, con las columnas **Nombres**, **Apellidos**, **Tipo de Documento**, **Numero de Documento**, **Correo**, **Telefono** y **Grupo**. No cambie los encabezados ni el orden de las columnas.
+3. En **Tipo de Documento**, elija la abreviatura de la lista: **TI**, **CC**, **CE**, **RC**, **NIT**, **PST** u **OTD**. Las filas con **SD** no se cargan.
+4. Guarde el archivo.
+5. En **Importar electores**, seleccione el archivo.
+6. Haga clic en **Importar**.
+
+Use el archivo de la plantilla en formato `.xlsx`: el sistema solo procesa archivos que conservan la hoja **Electores** con su tabla. El archivo debe pesar entre 3 KB y 10 MB. Si el archivo es válido, el sistema muestra *Electores procesados correctamente.* Los documentos que ya existen en la elección, o que se repiten en el archivo, no se vuelven a crear.
+
+<GuideCallout>
+  Las filas con errores (por ejemplo, sin nombres, sin grupo o con un tipo de documento no válido) no se cargan, aunque el sistema muestre *Electores procesados correctamente.* Para revisarlas, abra **Opciones de descarga** y seleccione **Resultados de la importación**: es el archivo de la última importación, con el resultado de cada fila en la columna que sigue a **Grupo** (*Registro válido* o la cantidad de errores y su descripción). Corrija esas filas e importe de nuevo.
+</GuideCallout>
+
+Si el archivo no corresponde a la plantilla, el sistema muestra *Archivo inválido. Por favor descargue la plantilla indicada para importar los electores* o *Plantilla con formato inválido. Por favor generé una plantilla con las colunmas y encabezados correcto*. Si falla el guardado, muestra *El procesamiento de Electores falló. Por favor verique los errores en el archivo y corrijalos y vuelva ingresarlos.* y no carga los electores de ese archivo.
+
+<GuideImagePending>
+  Pantalla `/Electores`, menú **Opciones de descarga** abierto: plantilla, resultados de la importación, listas de electores, resultados por cargo y puesto, y tarjetas de votación. Archivo previsto: `web/public/images/guides/sistema-electoral/electores/opciones-de-descarga.webp`.
+</GuideImagePending>
+
+#### 4. Sincronice los electores desde SINAI
+
+Si la institución está enlazada con SINAI, puede traer los estudiantes sin digitarlos.
+
+1. En **Calendario**, seleccione el año.
+2. Haga clic en **Sincronizar con Sinai**.
+3. Escriba **CONFIRMAR** en mayúsculas y haga clic en **Proceder**.
+
+El proceso consulta los grupos de la institución en SINAI para el calendario seleccionado y registra sus estudiantes como electores de la elección actual. Cada elector queda con el grupo de SINAI, sus nombres en mayúsculas, el correo y el teléfono registrados en SINAI y un PIN según **Configurar PINs**. Los documentos que ya existen en la elección no se vuelven a crear.
+
+La sincronización corre en segundo plano y muestra una barra de avance con los grupos procesados; mientras termina, los demás controles de la pantalla quedan bloqueados. Al terminar, el sistema muestra *Sincronización completada. … electores sincronizados.* y recarga la pantalla. Revise después la tabla y elimine a quien no deba votar.
+
+<GuideCallout>
+  **Sincronizar con Sinai** solo aparece si la institución tiene configurado su identificador de SINAI y mientras la elección no ha iniciado. La sincronización solo se ejecuta con la elección en **Borrador**.
+</GuideCallout>
+
+#### 5. Edite o elimine un elector
+
+1. En la columna **Opciones**, haga clic en **Editar** (ícono de lápiz), corrija los datos en **Actualizar elector.** y haga clic en **Guardar**. Si el documento ya pertenece a otro elector, el sistema muestra *El numero de documento … ya se encuentra registrado*.
+2. Para quitarlo, haga clic en el botón rojo de eliminar y confirme con **Eliminar** en la ventana **¿Está seguro?**.
+
+#### 6. Elimine un grupo o todos los electores
+
+- **Eliminar grupo:** en la ventana **Eliminar grupo**, seleccione el grupo y haga clic en **Eliminar**. El grupo se borra de inmediato, sin otra confirmación. *Al borrar un grupo este no formara parte de su elección.*
+- **Eliminar electores:** borra todos los electores de la elección. Escriba **CONFIRMAR** y haga clic en **Sí, eliminar**. Los electores que ya votaron no se eliminan. El proceso corre en segundo plano y muestra su avance.
+
+<GuideCallout type="warning">
+  Eliminar un grupo o todos los electores no se puede deshacer. Si ya los había asignado a cargos o mesas, tendrá que cargarlos y asignarlos de nuevo.
+</GuideCallout>
+
+#### 7. Continúe con PINs y asignaciones
+
+- [PINs y notificaciones](/sistema-electoral/preparacion/pines-y-notificaciones): tipo de PIN, envío de correos y tarjetas de votación.
+- [Asignar electores a cargos](/sistema-electoral/preparacion/asignar-electores-a-cargos): defina por qué cargos vota cada elector.
+- [Asignación de mesas](/sistema-electoral/preparacion/asignacion-de-mesas): ubique a cada elector en una mesa.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="El sistema dice “Plantilla con formato inválido”. ¿Qué hago?">
+    Los encabezados del archivo no coinciden con la plantilla. Descargue de nuevo **Descargar plantilla para electores** y copie los datos sin cambiar los títulos ni el orden de las columnas.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Por qué no aparecen Nuevo Elector, Importar ni los botones de editar?">
+    Porque la elección ya no está en **Borrador**. Desde **Preparado** los electores solo se consultan; todavía puede enviar los PIN, cambiar el estado de un PIN y descargar reportes.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Por qué no veo Eliminar electores ni Eliminar grupo?">
+    Ambos botones requieren la elección en **Borrador**. Además, **Eliminar electores** aparece cuando la elección tiene al menos cuatro electores, y **Eliminar grupo** cuando hay grupos cargados.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Un mismo estudiante puede estar dos veces?">
+    No en la misma elección. Al crearlo a mano, el sistema rechaza un documento repetido con el mensaje *Un elector con el numero de identificacion … para esta elección*. La importación y la sincronización omiten los documentos que ya existen.
+  </GuideFAQItem>
+  <GuideFAQItem index="05" question="Importé el archivo, pero faltan electores. ¿Por qué?">
+    Las filas con errores no se cargan. Descargue **Resultados de la importación** desde **Opciones de descarga** y revise el mensaje de cada fila. Los errores más comunes son un tipo de documento fuera de la lista, un grupo vacío o un documento de más de 15 caracteres.
+  </GuideFAQItem>
+</GuideFAQ>

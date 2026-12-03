@@ -1,0 +1,99 @@
+---
+title: Candidatos
+description: "Foto, número de tarjetón, propuesta y voto en blanco por cargo."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Registrar candidatos y crear el voto en blanco de cada cargo. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Candidatos
+
+En **Candidatos** se registran las personas que aspiran a cada cargo. Lo que escriba aquí es lo que el elector ve en el tarjetón: número, foto, color, nombre, cargo, grado, eslogan y, si la tiene, el botón **Ver propuesta**.
+
+**Elecciones → Candidatos**
+
+Use la lista **Cargos** para ver los candidatos de un cargo; el botón **+** junto a la lista lleva a la pantalla **Cargos**. Cada candidato aparece en una tarjeta con su número de tarjetón, foto (con un borde del color elegido), nombre, cargo, eslogan, correo, documento, teléfono y grado. Los botones **Cargos** y **Electores** llevan a esas pantallas.
+
+<GuideImagePending>
+  Pantalla `/Candidatos`: lista **Cargos**, botones **Cargos**, **Nuevo Candidato**, **Crear voto en blanco** y **Electores**, y tarjetas de candidatos con número, foto y botones **Ver propuesta**, **Modificar** y **Eliminar**. Archivo previsto: `web/public/images/guides/sistema-electoral/candidatos/lista-de-candidatos.webp`.
+</GuideImagePending>
+
+#### 2. Registre un candidato
+
+1. En la lista **Cargos**, seleccione el cargo.
+2. Haga clic en **Nuevo Candidato**.
+3. En **Foto del candidato**, seleccione la imagen en formato JPG, JPEG o PNG. Se recomienda una imagen de 800x800. Si no elige foto, el candidato queda con una silueta genérica.
+4. Si quiere, cambie el **Color** y escriba el **Grado**.
+5. Diligencie la información personal, el **Cargo** y el **Número de tarjetón**. El sistema propone el número siguiente al del último candidato del cargo.
+6. Si quiere, escriba la **Propuesta** y el **Eslogan**.
+7. Haga clic en **Guardar**.
+
+El sistema confirma con *Candidato creado correctamente* y vuelve a la lista del cargo. Si algo falla, la pantalla se mantiene con los datos y muestra el aviso; por ejemplo, con una foto en otro formato: *Archivo no válido. Debe ser un archivo del tipo: jpeg, jpg, png*.
+
+<GuideImagePending>
+  Pantalla `/Candidatos/CrearCandidato`: bloque **Foto del candidato** con color y grado, y bloque **Información personal del candidato** con los botones **Guardar** y **Regresar**. Archivo previsto: `web/public/images/guides/sistema-electoral/candidatos/crear-candidato.webp`.
+</GuideImagePending>
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Tipo de documento** y **Documento** | Identificación del candidato, entre 5 y 20 caracteres. No se puede repetir en la misma elección. |
+| **Nombres** y **Apellidos** | Nombre que aparece en el tarjetón. Cada uno entre 3 y 50 caracteres. |
+| **Teléfono** y **E-mail** | Datos de contacto. Son opcionales. Si escribe el teléfono, debe tener al menos 8 caracteres. |
+| **Cargo** | Cargo al que aspira. |
+| **Número de tarjetón** | Número que identifica al candidato en el tarjetón. No se puede repetir dentro del mismo cargo. |
+| **Color** | Color que identifica al candidato: en el tarjetón aparece como una franja debajo de la foto. Si deja el gris que aparece por defecto, el candidato queda sin color. |
+| **Grado** | Grado del candidato, hasta 50 caracteres. Aparece en el tarjetón. |
+| **Propuesta** | Texto que el elector puede leer con **Ver propuesta**. |
+| **Eslogan** | Frase que aparece en la parte inferior de la tarjeta del candidato en el tarjetón, entre 3 y 100 caracteres. |
+
+</GuideDataTable>
+
+#### 3. Cree el voto en blanco
+
+El voto en blanco aparece en el tarjetón como una opción más del cargo, con el nombre **Voto en blanco**.
+
+1. En la lista **Cargos**, seleccione el cargo.
+2. Haga clic en **Crear voto en blanco**.
+
+La lista del cargo se actualiza con la tarjeta del voto en blanco. Cada cargo admite un solo voto en blanco. Si ya existe, el sistema responde *Ya existe el voto en blanco para este cargo.*
+
+#### 4. Modifique o elimine un candidato
+
+1. En la tarjeta del candidato, haga clic en **Modificar**, corrija los datos y haga clic en **Guardar cambios**. El sistema confirma con *Candidato actualizado correctamente correctamente*.
+2. Para quitarlo, haga clic en **Eliminar** y confirme con **Eliminar** en la ventana **¿Está seguro?**. El sistema muestra *Candidato eliminado*.
+
+El voto en blanco no se modifica; solo se quita con **Eliminar**.
+
+<GuideCallout type="warning">
+  Eliminar un candidato no se puede deshacer.
+</GuideCallout>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="El sistema dice “Se debe crear un cargo antes de crear un candidato”.">
+    Cree primero el cargo en **Elecciones → Cargos**. Vea [Cargos](/sistema-electoral/preparacion/cargos).
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Por qué no puedo guardar el número de tarjetón?">
+    Porque otro candidato del mismo cargo ya lo usa. Al crear, el sistema muestra *Ya existe un candidato con el número … en la elección …*; al modificar, *El número de tarjetón … ya se encuentra en uso*.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Por qué no puedo guardar el documento del candidato?">
+    Porque ya hay un candidato con ese documento. Al crear, el sistema muestra *Ya existe un candidato con este número de documento … en esta elección*; al modificar, *El numero de documento … ya se encuentra registrado*.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿El voto en blanco cuenta como candidato para cambiar el estado?">
+    No. Para pasar a **Preparado**, la elección necesita al menos un candidato real además del voto en blanco.
+  </GuideFAQItem>
+  <GuideFAQItem index="05" question="¿Por qué no veo Nuevo Candidato, Crear voto en blanco, Modificar ni Eliminar?">
+    Porque la elección ya no está en **Borrador**. En los demás estados las tarjetas son solo de consulta.
+  </GuideFAQItem>
+</GuideFAQ>

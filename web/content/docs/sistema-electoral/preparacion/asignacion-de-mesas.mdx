@@ -1,0 +1,71 @@
+---
+title: Asignación de mesas
+description: "Ubique a cada elector en la mesa donde va a votar."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Asignar los electores a las mesas de votación. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Asignación de electores a mesas
+
+En una elección por mesas, cada elector debe tener una mesa. Allí lo recibe el administrador de mesa el día de la votación. Esta pantalla reparte los electores entre las mesas, grupo por grupo.
+
+**Elecciones → Electores → Asignar mesas**
+
+También se abre con **Asignar mesas** en la pantalla **Mesas**. Ambos botones solo aparecen con la elección en **Borrador**; en **Electores**, además, solo si la elección es por mesas.
+
+- **Electores sin mesa para votar:** electores del grupo seleccionado que todavía no tienen mesa.
+- **Electores con mesa para votar:** electores que ya están en la mesa seleccionada. Al cambiar de grupo o de mesa, muestra solo los del grupo seleccionado.
+
+Cada elector aparece como *Grupo: … - nombre*, y debajo de cada lista aparece el **Total de electores**.
+
+<GuideImagePending>
+  Pantalla `/Electores/AsignacionDeMesas`: listas **Grupos**, **Puestos** y **Mesas**, las dos columnas de electores y los botones **Añadir todos** y **Remover todos**. Archivo previsto: `web/public/images/guides/sistema-electoral/asignacion-de-mesas/asignacion-de-mesas.webp`.
+</GuideImagePending>
+
+#### 2. Asigne electores a una mesa
+
+1. En **Grupos**, seleccione el grupo de electores.
+2. En **Puestos**, seleccione el puesto de votación. El sistema carga sus mesas y selecciona la primera. Si no hay un grupo seleccionado, avisa *No hay un grupo seleccionado*.
+3. En **Mesas**, seleccione el número de la mesa.
+4. Pase los electores a la derecha:
+   - Para algunos, selecciónelos y haga clic en la flecha a la derecha.
+   - Para todo el grupo, haga clic en **Añadir todos**. Solo se asignan los electores del grupo que aún no tienen mesa.
+5. Repita con las demás mesas hasta que **Electores sin mesa para votar** quede vacío en todos los grupos.
+
+Los cambios se guardan al momento; no hay un botón para guardar.
+
+#### 3. Quite electores de una mesa
+
+- Para algunos, selecciónelos en **Electores con mesa para votar** y haga clic en la flecha a la izquierda.
+- Para vaciar la mesa, haga clic en **Remover todos** y confirme con **Remover**. El sistema avisa *Todos los electores serán removidos del cargo* y luego *Todos los electores se removieron correctamente.* Se quitan de la mesa seleccionada los electores de todos los grupos, no solo los del grupo seleccionado.
+
+Haga clic en **Regresar** para volver a **Electores**.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Qué necesito antes de asignar mesas?">
+    La elección en **Borrador**, electores, al menos un puesto y al menos una mesa en el primer puesto de la lista. Si falta alguno, el sistema muestra *Para poder realizar este proceso su elección debe estar en estado borrador*, *No puedes acceder, si no tienes un elector creado.*, *Para poder acceder, si no posees un puesto creado.* o *No puedes acceder, si no tienes una mesa creada.*
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Puedo cambiar la mesa de un solo elector?">
+    Sí. También puede hacerlo desde **Editar** en la tabla de electores, con la lista **Mesa**.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Qué pasa si un elector queda sin mesa?">
+    No podrá cambiar el estado de la elección. El sistema muestra *Si la eleccción es por mesa, debe tener cada elector asignado a una mesa*.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Puede quedar una mesa vacía?">
+    No. Para cambiar el estado, cada mesa debe tener al menos un elector. Si alguna está vacía, el sistema muestra *Si la eleccción es por mesa, debe tener por lo menos un elector asignado por cada mesa*.
+  </GuideFAQItem>
+  <GuideFAQItem index="05" question="¿Dónde ve el administrador de mesa a sus electores?">
+    En la **Lista de electores** de su panel de mesa, que muestra solo los electores asignados a esa mesa. Vea [Administrador de mesa](/sistema-electoral/jornada/administrador-de-mesa).
+  </GuideFAQItem>
+</GuideFAQ>

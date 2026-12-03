@@ -1,0 +1,67 @@
+---
+title: Cargos
+description: "Cargos a elegir: personero, contralor, representantes y otros."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Crear, editar y eliminar cargos de la elección. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Cargos
+
+Un **cargo** es cada posición por la que se vota: personero, contralor, representante de grado u otra que defina la institución. Cada cargo tiene sus propios candidatos y sus propios electores, y en el tarjetón el elector vota una vez por cada cargo que tenga asignado.
+
+**Elecciones → Cargos**
+
+La tabla muestra **Cargo**, **Descripción**, **Candidatos**, **Electores** y **Opciones**, siempre para la elección seleccionada en la lista **Elecciones:** de la barra superior. La columna **Candidatos** cuenta también el voto en blanco del cargo, si existe.
+
+<GuideImagePending>
+  Pantalla `/Cargos`: botones **Procesos**, **Nuevo Cargo**, **Candidatos** y **Gestionar Electores**, y tabla de cargos con conteo de candidatos y electores. Archivo previsto: `web/public/images/guides/sistema-electoral/cargos/lista-de-cargos.webp`.
+</GuideImagePending>
+
+#### 2. Cree un cargo
+
+1. Haga clic en **Nuevo Cargo**.
+2. Escriba el **Nombre** del cargo, entre 3 y 50 caracteres.
+3. Si quiere, escriba una **Descripción**. El elector la ve debajo del nombre del cargo en la lista de cargos al votar.
+4. Haga clic en **Guardar**.
+
+El sistema confirma con *El cargo … ha sido creado correctamente.*
+
+<GuideImagePending>
+  Ventana **Crea un cargo** en `/Cargos`: campos **Nombre** y **Descripción**. Archivo previsto: `web/public/images/guides/sistema-electoral/cargos/crear-cargo.webp`.
+</GuideImagePending>
+
+#### 3. Edite o elimine un cargo
+
+1. En la fila del cargo, haga clic en **Editar** (ícono de lápiz) para abrir **Actualizar cargo**, corrija los datos y haga clic en **Guardar cambios**. El sistema confirma con *El cargo … ha sido actualizado correctamente.*
+2. Para quitarlo, haga clic en **Eliminar** (ícono de papelera) y confirme con **Eliminar** en la ventana **¿Está seguro?**.
+
+Antes de eliminar un cargo, elimine sus candidatos y su voto en blanco en **Candidatos**. Un cargo que todavía tiene candidatos no se elimina y aparece el aviso *Algo falló.* Después de eliminar, revise que el cargo ya no esté en la tabla.
+
+<GuideCallout type="warning">
+  Eliminar un cargo no se puede deshacer. Revise antes las columnas **Candidatos** y **Electores** de ese cargo.
+</GuideCallout>
+
+#### 4. Continúe con candidatos y electores
+
+- **Candidatos:** abre la pantalla para registrar los candidatos de cada cargo.
+- **Gestionar Electores:** abre la asignación de electores a cargos. Aparece mientras la elección está en **Borrador**. Vea [Asignar electores a cargos](/sistema-electoral/preparacion/asignar-electores-a-cargos).
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Por qué no veo los botones Nuevo Cargo, Editar, Eliminar y Gestionar Electores?">
+    Porque la elección ya no está en **Borrador**. Desde **Preparado** la tabla queda solo de consulta. Si necesita corregir, devuelva la elección a **Borrador** mientras siga en **Preparado**.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Cuántos cargos necesita una elección?">
+    Al menos uno. Registre además al menos un candidato en cada cargo y asigne electores a cada cargo. Para cambiar el estado, el sistema exige al menos un candidato en la elección sin contar el voto en blanco (*Debe tener por lo menos un candidatos por cada cargo*) y al menos un elector asignado a cada cargo (*Debe asignar los electores para votar por un cargo, podras hacerlo en sección cargos y gestionar electores*).
+  </GuideFAQItem>
+</GuideFAQ>

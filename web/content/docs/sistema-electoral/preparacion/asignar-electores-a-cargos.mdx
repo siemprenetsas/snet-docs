@@ -1,0 +1,76 @@
+---
+title: Asignar electores a cargos
+description: "Defina qué electores votan por cada cargo."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Asignar electores a los cargos de la elección. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Asignación de electores a cargos
+
+Un elector solo ve en el tarjetón los cargos que tiene asignados. Por ejemplo, todos los estudiantes votan por personero, pero solo los de un grado votan por su representante. En **Asignación de electores a cargos** se define esa relación.
+
+**Elecciones → Electores → Asignar electores**
+
+También se abre con **Gestionar Electores** en la pantalla **Cargos**. Ambos botones solo aparecen con la elección en **Borrador**. Desde la pantalla puede volver con **Cargos** o **Electores**.
+
+La pantalla tiene dos listas. Cada elector aparece como *Grupo: … - nombre*.
+
+- **Electores sin cargo para votar:** electores del grupo seleccionado que todavía no votan por el cargo.
+- **Electores con cargo para votar:** electores que ya votan por el cargo seleccionado. Al cambiar de grupo o de cargo, muestra solo los del grupo seleccionado.
+
+Debajo de cada lista aparece el **Total de electores**.
+
+<GuideImagePending>
+  Pantalla `/Electores/GestionElectores`: listas **Grupos** y **Cargos**, las dos columnas de electores y los botones **Añadir todos**, flechas, **Asignar todos** y **Remover todos**. Archivo previsto: `web/public/images/guides/sistema-electoral/asignar-electores-a-cargos/asignacion-de-cargos.webp`.
+</GuideImagePending>
+
+#### 2. Asigne electores a un cargo
+
+1. En **Cargos**, seleccione el cargo.
+2. En **Grupos**, seleccione el grupo de electores.
+3. Pase los electores a la derecha:
+   - Para algunos, selecciónelos en la lista de la izquierda y haga clic en la flecha a la derecha. Si no selecciona ninguno, el sistema avisa *Selecciona un elector para agregar*.
+   - Para todo el grupo, haga clic en **Añadir todos**.
+4. Repita con los demás grupos que votan por ese cargo.
+
+Los cambios se guardan al momento; no hay un botón para guardar.
+
+#### 3. Asigne todos los electores de la elección
+
+Para cargos en los que vota toda la institución, como personero:
+
+1. En **Cargos**, seleccione el cargo.
+2. Haga clic en **Asignar todos**.
+
+Este botón asigna al cargo todos los electores de la elección, sin importar el grupo, y no pide confirmación.
+
+#### 4. Quite electores de un cargo
+
+- Para algunos, selecciónelos en **Electores con cargo para votar** y haga clic en la flecha a la izquierda.
+- Para todos, haga clic en **Remover todos** y confirme con **Remover**. El sistema avisa *Todos los electores serán removidos del cargo*: se quitan del cargo los electores de todos los grupos, no solo los del grupo seleccionado.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Qué pasa si un cargo queda sin electores?">
+    No podrá cambiar el estado de la elección. El sistema muestra *Debe asignar los electores para votar por un cargo, podras hacerlo en sección cargos y gestionar electores*.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Por qué no puedo entrar a la asignación?">
+    La pantalla exige al menos un elector y un cargo. Si faltan, el sistema lo lleva a **Cargos** y muestra *No puedes acceder, si no tienes un elector creado* o *No puedes acceder, si no tienes un cargo creado*.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Por qué no aparecen los botones para asignar o quitar?">
+    Porque la elección ya no está en **Borrador**. Arriba de las listas aparece **El proceso está:** con el estado actual, y los botones se ocultan. Las listas solo se pueden consultar.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="Un elector dice que no puede votar porque no tiene cargo. ¿Qué pasó?">
+    Ese elector no quedó asignado a ningún cargo. Al entrar a votar, el sistema le muestra *Usted no puede votar, no ha sido asignado a un cargo para votar.* Antes de pasar la elección a **Preparado**, revise en cada grupo que **Electores sin cargo para votar** quede vacío en los cargos que correspondan: el cambio de estado solo verifica que cada cargo tenga electores, no que cada elector tenga un cargo.
+  </GuideFAQItem>
+</GuideFAQ>

@@ -1,0 +1,87 @@
+---
+title: Resultados y reportes
+description: "Votos por candidato, filtros por puesto y mesa, y descargas en PDF y Excel."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Consultar los resultados finales y descargar los reportes de la elección. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Resultados
+
+**Resultados** muestra el conteo final de votos por candidato en cada cargo. Solo se abre cuando la elección está **Terminado**.
+
+**Elecciones → Procesos → Ver resultados**
+
+La pantalla tiene:
+
+- La lista **Cargos** y, si la elección es por mesas, las listas **Puestos** y **Mesas**.
+- Un **Gráfico** de torta con la distribución de votos.
+- Una tabla con **Foto**, **Numero de tarjetón**, **Candidato**, **Votos** y **%**, las filas **VOTOS EN BLANCO** y **TARJETAS NO MARCADAS**, y la fila **TOTAL DE VOTOS**.
+- El botón **Descargar resultados generales de la votación**.
+- El botón **Regresar**, que vuelve a **Elecciones**.
+
+<GuideImagePending>
+  Pantalla `/Resultados/Resultados`: filtros de cargo, puesto y mesa, gráfico de torta y tabla de votos por candidato con el total. Archivo previsto: `web/public/images/guides/sistema-electoral/resultados-y-reportes/resultados.webp`.
+</GuideImagePending>
+
+#### 2. Consulte los resultados de un cargo
+
+1. En **Cargos**, seleccione el cargo.
+2. Revise el gráfico y la tabla.
+
+Al abrir la pantalla, el gráfico y la tabla muestran el resultado general del cargo. En las elecciones por mesas también puede ver un lugar específico:
+
+1. En **Puestos**, seleccione el puesto. El gráfico y la tabla muestran el resultado de ese puesto y la lista **Mesas** se actualiza con las mesas del puesto.
+2. Si quiere el resultado de una mesa, selecciónela en **Mesas**.
+
+Para volver al resultado general, deje **Seleccione un puesto** en la lista **Puestos**.
+
+#### 3. Descargue los resultados generales
+
+1. Haga clic en **Descargar resultados generales de la votación**.
+2. Guarde el PDF que descarga el navegador.
+
+El PDF se titula **RESULTADO DE PROCESO ELECTORAL**. Incluye el nombre de la elección, las fechas, los datos de la institución y, por cada cargo, los votos y el porcentaje de cada candidato, el voto en blanco, las tarjetas no marcadas y el total.
+
+#### 4. Descargue otros reportes
+
+En **Elecciones → Electores**, abra **Opciones de descarga**:
+
+- **Resultados elecciones cargo puesto:** resultados por cargo, puesto y mesa, en PDF.
+- **Lista de electores por puesto y mesa:** electores organizados por puesto y mesa, en PDF.
+- **Lista de electores por grupo:** electores organizados por grupo, en PDF.
+- **Lista de electores por grupo Pin[PDF]** y **Lista de electores por grupo Pin [EXCEL]:** electores con su PIN, por grupo, en PDF o en Excel (.xls).
+
+<GuideCallout type="info">
+  Descargue **Resultados elecciones cargo puesto** después de cerrar la elección, para que refleje el resultado final.
+</GuideCallout>
+
+<GuideCallout type="warning">
+  Las listas con PIN permiten entrar a votar. Guárdelas en un lugar seguro y no las comparta.
+</GuideCallout>
+
+<GuideImagePending>
+  Pantalla `/Electores`, menú **Opciones de descarga** abierto con los reportes de resultados y listas. Archivo previsto: `web/public/images/guides/sistema-electoral/resultados-y-reportes/opciones-de-descarga.webp`.
+</GuideImagePending>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Por qué no aparece Ver resultados?">
+    Porque la elección no está **Terminado**. Ciérrela con **Cerrar esta elección** después de la fecha de finalización. Vea [Estados de la elección](/sistema-electoral/jornada/estados-de-la-eleccion).
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Qué son las filas VOTOS EN BLANCO y TARJETAS NO MARCADAS?">
+    **VOTOS EN BLANCO** suma a quienes eligieron el voto en blanco del cargo. **TARJETAS NO MARCADAS** suma a los electores que entraron a votar pero no marcaron ningún candidato en ese cargo, por ejemplo porque eligieron **No deseo votar (Opcional).** Ambas filas cuentan en el **TOTAL DE VOTOS** y, en el resultado general, en los porcentajes.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Puedo ver resultados por mesa en una elección sin mesas?">
+    No. Las listas **Puestos** y **Mesas** solo aparecen en las elecciones por mesas.
+  </GuideFAQItem>
+</GuideFAQ>

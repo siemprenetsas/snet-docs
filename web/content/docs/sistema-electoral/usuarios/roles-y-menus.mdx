@@ -1,0 +1,61 @@
+---
+title: Roles y menús
+description: "Elija qué menús ve cada rol de la institución."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Configurar los menús de cada rol. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. La pantalla Roles
+
+En **Roles** se marcan las opciones de menú asignadas a cada rol de la institución. Los roles los crea SIEMPRE.NET con la institución; aquí solo se ajustan sus menús. Solo los usuarios con rol **Administrador** pueden abrir esta pantalla.
+
+**Administracion → Roles**
+
+A la izquierda está la tabla **Roles**, con las columnas **Nombre** y **Opciones** y el botón **Seleccionar** en cada fila. A la derecha, el panel **Menús y permisos** muestra el **Rol seleccionado** y, en la pestaña **Menús**, cada menú principal como un bloque desplegable. Al desplegarlo verá la tabla **Asignado**, **Menú** y **Descripción** con sus opciones. Al abrir la pantalla, el primer rol de la tabla ya aparece seleccionado.
+
+<GuideImagePending>
+  Pantalla `/Roles`: tabla **Roles** con el botón **Seleccionar** y panel **Menús y permisos** con las opciones del menú **Elecciones** desplegadas. Archivo previsto: `web/public/images/guides/sistema-electoral/roles-y-menus/roles-y-menus.webp`.
+</GuideImagePending>
+
+#### 2. Asigne o quite menús a un rol
+
+1. En la tabla **Roles**, haga clic en **Seleccionar** en el rol.
+2. En **Menús**, despliegue el menú principal, por ejemplo **Elecciones**.
+3. En la columna **Asignado**, marque las opciones que quiere asignar al rol y desmarque las demás.
+
+Cada cambio se guarda al momento con el aviso *El Menu ha sido asignado correctamente* o *El Menu ha sido desasignado correctamente*. Si no aparece el aviso, el cambio no quedó guardado.
+
+<GuideCallout type="warning">
+  La asignación es del rol: aplica a todos los usuarios que tienen ese rol en la institución. Marcar o desmarcar una opción no da ni quita el acceso a una pantalla, porque cada pantalla verifica el rol del usuario.
+</GuideCallout>
+
+#### 3. Conozca los roles de la institución
+
+Al crear la institución, el sistema crea estos roles, además del rol **Super**, reservado a SIEMPRE.NET, que no aparece en esta pantalla. Los de administración arrancan con todos los menús asignados; el de mesa, sin menús, porque trabaja desde su propio panel.
+
+- **Administrador:** acceso completo a la preparación, la jornada, los usuarios y los roles.
+- **Operador:** apoya la preparación de la elección; no crea usuarios ni modifica roles.
+- **AdministradorMesa:** el administrador de mesa. Atiende el panel de su mesa el día de la votación.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Puedo crear un rol nuevo?">
+    No desde esta pantalla. Si la institución necesita otro rol, comuníquese con el soporte de SIEMPRE.NET.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="Asigné un menú pero el usuario no puede entrar a la pantalla. ¿Por qué?">
+    Asignar un menú no da acceso a la pantalla. Cada pantalla verifica el rol del usuario: por ejemplo, **Usuarios** permite crear y editar solo a los administradores, y **Roles** solo se abre para administradores.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Dónde le asigno un rol a una persona?">
+    En **Administracion → Usuarios**, al editar el usuario, en el panel **Asignar Rol**. Vea [Usuarios](/sistema-electoral/usuarios/usuarios).
+  </GuideFAQItem>
+</GuideFAQ>
