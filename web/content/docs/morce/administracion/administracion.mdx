@@ -1,39 +1,91 @@
 ---
 title: Administración
-description: "Procesos básicos de administración de la plataforma MORCE."
+description: "Defina qué puede hacer y qué menús ve cada rol en su institución, y conozca las demás pantallas de configuración."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/morce/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Tutorial
+## Video tutorial
 
 <GuideVideos compact>
-  <YouTube id="VEXgIIgAx_8" title="Administración de MORCE" />
+<YouTube id="VEXgIIgAx_8" title="Administración de MORCE" />
 </GuideVideos>
 
-## Qué cubre Administración
+## Guía paso a paso
 
-El video (8:27) muestra los procesos básicos para dejar MORCE listo: usuarios y permisos, parámetros institucionales, categorías de casos y elementos de apoyo como el **directorio de entidades**.
+### 1. ¿Qué se configura en Administración?
 
-La plataforma admite **categorías personalizadas** de convivencia, para adaptar tipologías al manual de convivencia de la sede. También concentra un **repositorio** de evidencias y un flujo de trabajo para que el equipo colabore sobre el mismo expediente.
+En MORCE cada usuario tiene un **rol**. Para cada institución, el rol define dos cosas:
 
-## Paso a paso
+- **Permisos:** qué acciones puede hacer el usuario, por ejemplo registrar casos, eliminar seguimientos o restablecer contraseñas.
+- **Menús:** qué opciones ve en el menú lateral y en las tarjetas de cada módulo.
 
-1. Entre con un perfil de administración (no use un usuario docente para cambiar reglas globales).
-2. Revise usuarios y roles: comité, orientadores y docentes deben ver solo lo que les corresponde.
-3. Ajuste las **categorías** de casos según el manual institucional, sin romper la tipología I, II y III de la norma.
-4. Complete el **directorio de entidades** (ICBF, policía de infancia, salud u otras que use la ruta).
-5. Confirme que se puedan adjuntar evidencias (hasta **10 MB** por archivo) y que el correo de notificaciones esté activo.
+Estas dos configuraciones se hacen en **Gestión de Permisos** y **Gestión de menúes**. El rol de cada usuario se asigna en [Gestión de usuarios](/morce/institucion/gestion-de-usuarios).
 
-> **Nota:** un cambio de categoría o de permiso afecta casos futuros y, a veces, listados ya filtrados. Documente internamente quién puede editar Administración.
+<GuideCallout type="warning">
+  Los cambios de permisos y menús se aplican a todos los usuarios del rol en la institución. Quitar un permiso puede impedir que alguien termine un proceso en curso.
+</GuideCallout>
+
+#### 2. Asignar permisos a un rol
+
+Ingrese a **Administración → Gestión de Permisos**.
+
+<GuideImagePending>
+  Pantalla **Gestión de Permisos** (`/PermisosInstitucion/PermisosInstitucion`) con la lista **Roles** a la izquierda y los grupos de permisos desplegables con las columnas **Asignado**, **Permiso** y **Descripción**. Archivo previsto: `web/public/images/guides/morce/administracion/gestion-de-permisos.webp`.
+</GuideImagePending>
+
+Al abrir la pantalla aparece seleccionado el rol administrativo.
+
+1. En **Roles**, haga clic en el rol que va a configurar. El rol seleccionado queda resaltado.
+2. Despliegue el grupo de permisos.
+3. Marque la casilla **Asignado** de cada permiso que el rol debe tener, o desmárquela para quitarlo.
+
+El cambio se guarda al marcar o desmarcar la casilla, sin mensaje de confirmación. Los permisos se agrupan por tipo de permiso y cada uno trae su **Descripción**.
+
+#### 3. Asignar menús a un rol
+
+Ingrese a **Administración → Gestión de menúes**.
+
+<GuideImagePending>
+  Pantalla **Gestión de menúes** (`/Menus/MenusInstitucion`) con la lista **Roles** y los menús principales desplegables con las opciones marcadas para el rol, y la nota **Este menú es personalizado por la institución educativa para cada rol.** Archivo previsto: `web/public/images/guides/morce/administracion/gestion-de-menus.webp`.
+</GuideImagePending>
+
+Al abrir la pantalla aparece seleccionado el rol administrativo.
+
+1. En **Roles**, haga clic en el rol.
+2. Despliegue el menú principal.
+3. Marque las opciones que el rol debe ver y desmarque las que no.
+
+El cambio se guarda al marcar o desmarcar, sin mensaje de confirmación.
+
+Si la institución no ha personalizado el menú de un rol, el rol ve el menú que trae MORCE por defecto. En ese caso todas las casillas del rol aparecen desmarcadas, aunque el rol sí vea esas opciones.
+
+<GuideCallout type="warning">
+  Al marcar la primera casilla de un rol sin menú personalizado, el rol deja de ver el menú por defecto y pasa a ver solo las opciones marcadas. Antes de empezar, marque todas las opciones que el rol necesita, no solo la que quiere agregar. Si desmarca todas las casillas, el rol vuelve a ver el menú por defecto.
+</GuideCallout>
+
+#### 4. Otras pantallas de configuración
+
+Además de permisos y menús, la institución configura:
+
+- [Directorio de entidades](/morce/administracion/entidades): entidades de apoyo de la ruta de atención.
+- [Archivos institucionales](/morce/administracion/archivos-institucionales): documentos de la institución y espacio de almacenamiento.
+- [Pasos protocolos](/morce/convivencia/pasos-protocolos): pasos del protocolo por tipo de caso.
+- [Categorías de orientación](/morce/orientacion/categorias-de-orientacion): clasificación de las intervenciones.
+- [Tipos de anotaciones](/morce/hoja-de-vida/tipos-de-anotaciones): tipos e información complementaria de la hoja de vida.
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿El docente debe entrar a Administración?">
-    En general, no. Administración es para quien configura la plataforma. El docente reporta en Convivencia u Orientación.
+  <GuideFAQItem index="01" question="Un usuario ve el menú pero le sale que no tiene permiso">
+    Menús y permisos se configuran por separado. Ver una opción no da permiso para guardar en ella. Revise en **Gestión de Permisos** que el rol tenga el permiso de la acción que intenta hacer.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿Puedo crear cualquier tipo de caso?">
-    Puede personalizar categorías, pero la atención debe seguir la ruta integral (tipos I, II y III) prevista en la norma.
+  <GuideFAQItem index="02" question="Marqué una casilla, pero al volver a la pantalla aparece como antes">
+    El cambio no se guardó. Asignar menús y permisos también son permisos del rol, y la pantalla no muestra un aviso cuando su rol no los tiene. Solicite el permiso al administrador de MORCE de su institución o a soporte de SIEMPRE.NET.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Puedo crear roles o permisos nuevos?">
+    No desde **Gestión de Permisos** ni **Gestión de menúes**. Estas pantallas solo asignan a cada rol los permisos y menús que ya existen. Si necesita un rol, permiso o menú nuevo, solicítelo a soporte de SIEMPRE.NET.
   </GuideFAQItem>
 </GuideFAQ>

@@ -1,0 +1,72 @@
+---
+title: Seguimiento de intervenciones
+description: "Registre los seguimientos de cada intervención de orientación, adjunte documentos y cambie su estado."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Registrar seguimientos a una intervención de orientación escolar. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué es el seguimiento de una intervención?
+
+Cada sesión o acción de orientación sobre una intervención se registra como un **seguimiento**, con su descripción, fecha, documento de soporte y el estado en que queda la intervención. Los seguimientos se registran en la pantalla **Seguimientos Intervención**.
+
+Ingrese desde la lista de intervenciones con el botón **Seguimiento**, o desde la intervención con el botón **Seguimientos**. Vea [Orientación escolar](/morce/orientacion/orientacion-escolar).
+
+<GuideImagePending>
+  Pantalla **Seguimientos Intervención** (`/SeguimientoIntervencion/SeguimientoIntervencion?idIntervencionSe=...`) con el panel **Lista Intervenciones**, el encabezado de la intervención con **Opciones**, el formulario (descripción, Fecha, Dejar la intervención en estado, Documentos) y las pestañas **Participantes** y **Soportes**. Archivo previsto: `web/public/images/guides/morce/seguimiento-de-intervenciones/pantalla-seguimientos.webp`.
+</GuideImagePending>
+
+#### 2. Seleccionar la intervención
+
+El panel **Lista Intervenciones** muestra las intervenciones de la institución. Use **Buscar Intervenciones** y haga clic en la flecha para cargar los seguimientos de la intervención.
+
+El encabezado muestra el número y el asunto de la intervención. El botón **Opciones** ofrece **Informe** e **Informe seguimientos** en PDF. El botón con la flecha de regreso (su descripción emergente dice **Detalles de la Intervención**) abre el formulario de la intervención.
+
+#### 3. Registrar un seguimiento
+
+1. Escriba la descripción del seguimiento.
+2. Revise la **Fecha**.
+3. En **Dejar la intervención en estado**, elija el estado en que queda la intervención.
+4. Si tiene un soporte, selecciónelo en **Documentos**.
+5. Haga clic en **Registrar Seguimiento**.
+
+Debe aparecer **Seguimiento agregado correctame**. Si la descripción está vacía aparece *La descripción del seguimiento es obligatoria*.
+
+#### 4. Editar o eliminar un seguimiento
+
+En la lista de seguimientos de la intervención:
+
+- **Editar seguimiento:** carga el seguimiento en el formulario. Haga los cambios y haga clic en **Actualizar Seguimiento**. Debe aparecer **Seguimiento actualizado correctame**.
+- **Eliminar seguimiento:** pide confirmar *Esta seguro que desea eliminar el seguimiento?* y muestra **Seguimiento eliminado correctamente**.
+- El botón con el borrador limpia el formulario.
+
+#### 5. Consultar participantes y soportes
+
+- **Participantes:** las personas vinculadas a la intervención. Use **Buscar Participante** para filtrar.
+- **Soportes:** los archivos de la intervención y de sus seguimientos.
+
+<GuideCallout type="warning">
+  Si la intervención está terminada, el formulario de seguimiento queda deshabilitado.
+</GuideCallout>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Puedo cerrar la intervención desde el seguimiento?">
+    Sí, con **Dejar la intervención en estado**. Antes de dejarla terminada, verifique que tenga al menos un participante vinculado. MORCE exige participantes y seguimientos cuando el estado se cambia a terminado desde el formulario de la intervención. Vea [Orientación escolar](/morce/orientacion/orientacion-escolar).
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="Guardé el seguimiento pero el archivo no quedó">
+    Si el seguimiento se guardó pero el archivo falló, aparece *Seguimiento actualizado correctamente, pero hubo error al cargar archivo*. Revise que el archivo sea de un tipo admitido (imágenes, PDF, Office, ZIP, RAR, texto, CSV o XML) e intente de nuevo editando el seguimiento.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Quién puede registrar seguimientos?">
+    Los usuarios cuyo rol tenga el permiso. Si no lo tiene, aparece un mensaje de que el usuario no tiene permiso para registrar seguimientos.
+  </GuideFAQItem>
+</GuideFAQ>

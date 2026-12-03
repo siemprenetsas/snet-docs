@@ -1,0 +1,68 @@
+---
+title: Gestión de usuarios
+description: "Genere el usuario de acceso de cada funcionario, asígnele un rol y restablezca o recuerde su contraseña."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Generar usuarios y gestionar contraseñas en MORCE. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué es Gestión de Usuarios?
+
+Para entrar a MORCE, cada funcionario necesita un **usuario** con un **rol**. El rol define qué menús ve y qué puede hacer (vea [Administración](/morce/administracion/administracion)). En esta pantalla se generan los usuarios a partir de las personas registradas en la [comunidad educativa](/morce/institucion/comunidad-educativa) y se gestionan sus contraseñas.
+
+Ingrese a **Institución → Gestión de Usuarios**.
+
+<GuideImagePending>
+  Pantalla **Gestión de Usuarios** (`/GestionUsuarios/GestionUsuarios`) con el panel **Comunidad Educativa** (buscador y botón de usuario por persona) y la **Lista Usuarios** con las columnas Nombre, Usuario y Opciones. Archivo previsto: `web/public/images/guides/morce/gestion-de-usuarios/pantalla-gestion-usuarios.webp`.
+</GuideImagePending>
+
+#### 2. Generar un usuario
+
+1. En **Comunidad Educativa**, busque al funcionario con **Buscar persona**.
+2. Haga clic en el botón de usuario junto a su nombre. Si la persona no tiene usuario, el botón dice **Sin usuario** al pasar el mouse.
+3. En la ventana **Gestión de Usuarios**, revise el **Funcionario**. El **Nombre de usuario** viene diligenciado con el número de documento de la persona; puede cambiarlo.
+4. Elija el rol en **Seleccionar rol**.
+5. Haga clic en **Generar Usuario**.
+
+Debe aparecer *Usuario registrado correctamente* y la persona pasa a **Lista Usuarios**. MORCE crea una contraseña aleatoria y envía al correo de la persona el mensaje **Creación de usuario para ingresar a MORCE**.
+
+Si ya existe una cuenta de MORCE cuyo usuario es el número de documento de la persona, por ejemplo porque trabaja en otra institución, MORCE le asigna esa misma cuenta con el rol elegido. En ese caso la persona conserva su contraseña y no recibe correo.
+
+#### 3. Opciones de cada usuario
+
+En **Lista Usuarios**, use **Buscar Usuario** para filtrar. Cada fila muestra el nombre, el correo, el usuario y el **Rol:**. El botón **Opciones** ofrece:
+
+- **Editar Usuario:** abre la ventana **Gestión de Usuarios** con el nombre de usuario y el rol actuales. Haga los cambios y haga clic en **Generar Usuario**. Debe aparecer *Usuario actualizado correctamente*. Si el nombre ya está en uso aparece *Ya existe una persona registrada con el nombre de usuario que esta intentando actualizar*.
+- **Editar Funcionario:** abre la ficha de la persona en otra pestaña.
+- **Actividad/Auditoria:** muestra el registro de acciones del usuario en MORCE.
+- **Restablecer Contraseña:** genera una contraseña nueva y la envía al correo de la persona. Al entrar, la persona debe cambiarla. Si la persona no tiene correo registrado, la contraseña se cambia igual, pero no le llega por correo.
+- **Recordar Contraseña:** envía la contraseña actual al correo de la persona. Si la persona no tiene correo, aparece *El usuario no tiene correo electronico*.
+- **Borrar Usuario:** quita el rol del usuario en esta institución, después de confirmar *Seguro que desea liminar este usuario?*. Debe aparecer *Usuario eliminado correctamente* y la persona sale de **Lista Usuarios**.
+
+Si el envío de la contraseña funciona aparece *Se ha enviado la contraseña al email: ...*.
+
+<GuideCallout type="warning">
+  **Borrar Usuario** retira el rol de la persona en esta institución. La persona sigue en la comunidad educativa. Para devolverle el acceso, genere de nuevo su usuario y asígnele un rol.
+</GuideCallout>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Quién puede restablecer contraseñas?">
+    Los usuarios cuyo rol tenga ese permiso. Si no lo tiene, aparece *El usuario no tiene permiso para restablecer contraseñas a los usuarios*. La pantalla de recuperación de contraseña también indica que solo el rector o los usuarios administrativos autorizados por este pueden restablecerla.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="La persona no aparece en Comunidad Educativa">
+    El panel muestra a los funcionarios registrados en la institución. Registre primero a la persona en [Comunidad educativa](/morce/institucion/comunidad-educativa).
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿La persona recibe su contraseña al generar el usuario?">
+    Sí, cuando MORCE le crea una cuenta nueva le envía un correo de creación de usuario. Para recibirlo, su ficha debe tener un correo válido. Si no lo tiene, actualícelo en **Editar Funcionario** y use **Restablecer Contraseña**.
+  </GuideFAQItem>
+</GuideFAQ>

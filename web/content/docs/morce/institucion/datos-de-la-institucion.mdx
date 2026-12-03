@@ -1,0 +1,65 @@
+---
+title: Datos de la institución
+description: "Actualice el nombre, NIT, DANE, contacto, ubicación y escudo de la institución, y consulte sus documentos institucionales."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Actualizar los datos de la institución en MORCE. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué es la pantalla Información?
+
+La pantalla **Información** guarda los datos de la institución con la que inició sesión: nombre, NIT, código DANE, teléfono, correo, departamento, municipio, dirección y escudo. El escudo y el nombre aparecen en la barra superior y en los informes PDF de casos, intervenciones y proyectos. El municipio y el departamento definen qué entidades muestra el [Directorio de entidades](/morce/administracion/entidades).
+
+Ingrese a **Institución → Información**. También puede hacer clic en el nombre de la institución, en la barra superior.
+
+<GuideImagePending>
+  Pantalla **Información** (`/Institucion/Institucion`) con el escudo, el formulario (Nombre, Nit, Dane, Télefono, Email, Departamento, Municipio, Dirección, Escudo), el botón **Actualizar** y el panel **Anexos** con **Documentos Institucionales**. Archivo previsto: `web/public/images/guides/morce/datos-de-la-institucion/pantalla-informacion.webp`.
+</GuideImagePending>
+
+#### 2. Actualizar los datos
+
+1. Revise y corrija los campos. Verifique que **Departamento** y **Municipio** sean los de la institución antes de guardar.
+2. Si va a cambiar el escudo, selecciónelo en **Escudo** (imagen JPG, PNG o BMP).
+3. Haga clic en **Actualizar**.
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Nombre** | Nombre de la institución. Es obligatorio, de 5 a 150 caracteres. |
+| **Nit** | NIT de la institución, de 9 a 12 caracteres. Es obligatorio y no puede repetirse con otra institución. |
+| **Dane** | Código DANE de 12 dígitos. Es obligatorio y no puede repetirse. |
+| **Télefono** | Teléfono de contacto. Es obligatorio. |
+| **Email** | Correo de la institución. Es obligatorio y no puede repetirse. |
+| **Departamento** y **Municipio** | Ubicación. Al cambiar el departamento se recarga la lista de municipios. |
+| **Dirección** | Dirección de la sede. |
+| **Escudo** | Imagen del escudo. |
+
+</GuideDataTable>
+
+Debe aparecer **Institución actualizada correctamente**. Si el NIT, el DANE o el correo ya existen en otra institución, aparece *El nit que esta intentando actualizar ya existe*, *El codigo DANE que esta intendando actualizar ya existe* o *El email que esta intendando actualizar ya existe*.
+
+#### 3. Consultar los documentos institucionales
+
+El panel **Anexos** muestra los **Documentos Institucionales**. Haga clic en el nombre para abrir un documento. Para eliminarlo haga clic en la x y confirme *Esta seguro que desea eliminar el archivo de la institución?*. El escudo actual no se puede eliminar: aparece *El archivo que intenta eliminar es el logo de la institución por favor asigne otro logo he intente nuevamente*.
+
+Los documentos se cargan en [Archivos institucionales](/morce/administracion/archivos-institucionales).
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Quién puede cambiar los datos de la institución?">
+    Los usuarios cuyo rol tenga el permiso de actualizar instituciones. Si no lo tiene, aparece *El usuario no tiene permiso para actualizar instituciones*.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="Trabajo en dos instituciones, ¿cuál estoy editando?">
+    La institución con la que inició sesión, cuyo nombre aparece en la barra superior. Para cambiarla, haga clic en el ícono de flechas de la barra superior, cuya descripción emergente es **Cambiar Institución**. Vea [Ingreso a MORCE](/morce/interfaz/ingreso-a-morce).
+  </GuideFAQItem>
+</GuideFAQ>

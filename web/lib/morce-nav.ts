@@ -6,6 +6,7 @@ export const morceSectionHrefs = [
   '/docs/morce/proyectos',
   '/docs/morce/orientacion',
   '/docs/morce/convivencia',
+  '/docs/morce/hoja-de-vida',
   '/docs/morce/capacitacion',
 ];
 
@@ -17,5 +18,6 @@ export const morceSectionByName: Record<string, string> = {
   Proyectos: '/docs/morce/proyectos',
   Orientación: '/docs/morce/orientacion',
   Convivencia: '/docs/morce/convivencia',
+  'Hoja de vida': '/docs/morce/hoja-de-vida',
   'Capacitación virtual': '/docs/morce/capacitacion',
 };

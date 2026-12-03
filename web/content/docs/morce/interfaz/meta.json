@@ -2,6 +2,8 @@
   "title": "Interfaz",
   "icon": "LayoutDashboard",
   "pages": [
-    "interfaz-de-usuario"
+    "ingreso-a-morce",
+    "interfaz-de-usuario",
+    "escritorio"
   ]
 }

@@ -1,45 +1,109 @@
 ---
 title: Interfaz de usuario
-description: "Menús, tablero de control, perfil del usuario y cambio de contraseña."
+description: "Menú lateral, barra superior, búsqueda de personas, panel de opciones, perfil y cambio de contraseña."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/morce/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Tutorial
+## Video tutorial
 
 <GuideVideos compact>
-  <YouTube id="pDfP2ySr4Ew" title="Interfaz de usuario de MORCE" />
+<YouTube id="pDfP2ySr4Ew" title="Interfaz de usuario de MORCE" />
 </GuideVideos>
 
-## Qué verá al entrar
+## Guía paso a paso
 
-La interfaz concentra el trabajo diario. El video (11:05) recorre los **menús**, el **tablero de control (Dashboard)**, el **perfil** y el **cambio de contraseña**.
+### 1. ¿Cómo está organizada la pantalla?
 
-El tablero muestra indicadores gráficos del estado de los procesos: avances de orientación, proyectos y convivencia. Sirve para evaluar de un vistazo, no para reemplazar el detalle de cada caso.
+Después de iniciar sesión, MORCE muestra tres zonas:
 
-## Paso a paso
+- **Menú lateral:** su foto y nombre, y los módulos que su rol puede usar (por ejemplo **Institución**, **Administración**, **Proyectos**, **Orientación** y **Convivencia**). Al final está el logo de MORCE, que lleva al [Escritorio](/morce/interfaz/escritorio).
+- **Barra superior:** búsqueda de personas, institución actual, cambio de institución, panel de opciones y **Salir**.
+- **Área de trabajo:** la pantalla que abrió. Los mensajes de confirmación y de error aparecen arriba del área de trabajo.
 
-### Orientarse en el tablero
+<GuideImagePending>
+  Pantalla principal de MORCE con el menú lateral (foto, nombre y módulos), la barra superior (buscador **Buscas personas...**, escudo y nombre de la institución, botón **Cambiar Institución**, botón de opciones y **Salir**) y las tarjetas de un módulo en el área de trabajo. Archivo previsto: `web/public/images/guides/morce/interfaz-de-usuario/pantalla-principal.webp`.
+</GuideImagePending>
 
-1. Ingrese con el usuario institucional.
-2. Localice el menú principal y el tablero: allí aparecen resúmenes y gráficas.
-3. Abra el módulo que corresponda a su rol (institución, administración, proyectos, orientación o convivencia).
+#### 2. Usar el menú
 
-### Perfil y contraseña
+1. Haga clic en un módulo del menú lateral.
+2. El área de trabajo muestra las **tarjetas** del módulo, cada una con su nombre y descripción.
+3. Haga clic en la tarjeta de la pantalla que necesita.
 
-1. Abra el **perfil** para verificar nombre, correo y datos de contacto.
-2. Use **cambio de contraseña** cuando la institución se lo solicite o si sospecha que alguien más conoce la clave.
-3. Cierre sesión al terminar, sobre todo en equipos compartidos.
+El botón con las tres rayas, en la barra superior, contrae o expande el menú lateral.
 
-> **Nota:** conserve una contraseña que solo usted conozca. Si no puede entrar, solicite restablecimiento a quien administra MORCE en la institución o a soporte de SIEMPRE.NET.
+<GuideCallout>
+  Los módulos y las tarjetas que ve dependen de su rol y de la configuración de su institución en [Administración](/morce/administracion/administracion). Por eso dos usuarios pueden ver menús distintos.
+</GuideCallout>
+
+#### 3. Buscar personas
+
+1. Escriba el nombre o el apellido de la persona en **Buscas personas...**, en la barra superior.
+2. Presione Enter.
+
+La pantalla **Busqueda General** muestra las personas de su institución encontradas, con la cantidad de **Casos:** e **Intervenciones:** en que participan. Para cada persona lista:
+
+- **Casos de convivencia escolar:** fecha y rol de la persona en cada caso.
+- **Intervenciones de orientación escolar:** fecha y asunto de cada intervención.
+
+Junto a cada resultado hay un botón con flecha. Al pasar el mouse muestra **Ir a la información de la persona**, **Ir a los detalles del caso** o **Ir a los detalles de la intervención**, y abre esa pantalla en una pestaña nueva del navegador.
+
+#### 4. Panel de opciones
+
+El botón **Opciones(Medios,Entidades,Etc)**, en la barra superior, abre un panel a la derecha con dos pestañas:
+
+- **Documentos:** los **Archivos institucionales** cargados por la institución. Vea [Archivos institucionales](/morce/administracion/archivos-institucionales).
+- **Entidades:** el directorio de entidades. Vea [Directorio de entidades](/morce/administracion/entidades).
+
+El nombre y el escudo de la institución, en la barra superior, abren [Datos de la institución](/morce/institucion/datos-de-la-institucion).
+
+#### 5. Actualizar su perfil
+
+Haga clic en su foto, en el menú lateral. También puede hacer clic en su nombre y elegir **Perfil**.
+
+<GuideImagePending>
+  Pantalla **Perfil de Usuario** (`/User/Index`) con los paneles **Información Personal**, **Foto** y **Auditorias**. Archivo previsto: `web/public/images/guides/morce/interfaz-de-usuario/perfil-de-usuario.webp`.
+</GuideImagePending>
+
+- **Información Personal:** nombres, apellidos, número y tipo de documento, fecha de nacimiento, teléfono, email y sexo. La casilla **Recibir notificaciones (Activar notificaciones al email y télefono)** activa los avisos. Haga clic en **Guardar**. Debe aparecer *Datos actualizados correctamente*.
+- **Foto:** seleccione una imagen con extensión `.jpg` o `.png`, escrita en minúsculas, y haga clic en **Cargar**. Debe aparecer *Perfil cargado correctamente*.
+- **Auditorias:** registro de las acciones que usted ha hecho en MORCE.
+
+#### 6. Cambiar la contraseña
+
+1. Haga clic en su nombre, en el menú lateral, y elija **Cambiar contraseña**.
+2. En **Contraseña**, escriba la contraseña actual.
+3. En **Nueva Contraseña**, escriba la nueva y, debajo, repítala en el campo de confirmación.
+4. Haga clic en **Guardar**.
+
+MORCE exige que la nueva contraseña tenga mínimo 5 caracteres, sea distinta de la actual y de su nombre de usuario, y coincida con la confirmación. La pantalla recomienda además un máximo de 20 caracteres. Si todo está bien, MORCE vuelve al Escritorio con el mensaje *Contraseña actualizada correctamente*. Para salir sin cambiarla, use la **X** de la esquina, que también lleva al Escritorio.
+
+Los mensajes de error más comunes son:
+
+- *Contraseña actual incorrecta, por favor verifique*
+- *La nueva contraseña debe tener mínimo 5 caracteres, por favor verifique*
+- *La nueva contraseña no debe ser igual a la contraseña actual, por favor verifique*
+- *La nueva contraseña no debe ser igual a la asignada por el sistema, por favor verifique*
+- *La nueva contraseña no debe ser igual al nombre del usuario, por favor verifique*
+- *La nueva contraseña no coincide con la confirmación, por favor verifique*
+- *Debe escribir la confirmación de la nueva contraseña, por favor verifique*
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿El tablero muestra los casos uno a uno?">
-    El tablero resume indicadores. El detalle de cada atención o caso se consulta en Orientación o Convivencia.
+  <GuideFAQItem index="01" question="¿Todos los usuarios ven el mismo menú?">
+    No. El menú depende del rol y de lo que la institución configuró en **Gestión de menúes**.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿Todos los usuarios ven el mismo menú?">
-    No. El menú depende del rol. Un docente que reporta un caso no ve las mismas opciones de administración que el comité.
+  <GuideFAQItem index="02" question="¿Dónde veo los casos o intervenciones de una persona?">
+    Use **Buscas personas...** en la barra superior, o abra la ficha de la persona en [Comunidad educativa](/morce/institucion/comunidad-educativa), pestañas **Casos** e **Intervenciones**.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="Olvidé mi contraseña">
+    Use el enlace **Si olvidó su contraseña haga clic AQUÍ** del inicio de sesión. Vea [Ingreso a MORCE](/morce/interfaz/ingreso-a-morce).
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Cómo pido ayuda sin salir de MORCE?">
+    Después de iniciar sesión, use el chat **Chatea con un asesor**, en la esquina inferior derecha de la pantalla, para escribirle a asistencia de SIEMPRE.NET.
   </GuideFAQItem>
 </GuideFAQ>

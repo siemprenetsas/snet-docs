@@ -1,0 +1,95 @@
+---
+title: Actividades
+description: "Registre las actividades de cada objetivo y sus seguimientos con impacto, meta y evidencia."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Registrar actividades y seguimientos de un proyecto. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué es la pantalla Actividades?
+
+En **Actividades** se ejecuta lo planeado en cada [proyecto](/morce/proyectos/proyectos): se registran las actividades de cada objetivo y sus **seguimientos**. Cada seguimiento suma un **Impacto** a una meta del objetivo, y con eso MORCE calcula el avance del proyecto.
+
+Ingrese a **Proyectos → Actividades**.
+
+<GuideImagePending>
+  Pantalla **Actividades** (`/Actividades/Actividades`) con los paneles **Lista proyectos** y **Objetivos** a la izquierda, el objetivo seleccionado con el botón **Nueva Actividad**, la **Lista de Actividades** con sus seguimientos y el panel **Gestión de archivos del proyecto**. Archivo previsto: `web/public/images/guides/morce/actividades/pantalla-actividades.webp`.
+</GuideImagePending>
+
+#### 2. Seleccionar el proyecto y el objetivo
+
+1. En **Lista proyectos**, busque el proyecto con **Buscar proyecto** y haga clic en la flecha para cargar sus objetivos.
+2. En **Objetivos**, busque con **Buscar objetivo** y haga clic en la flecha del objetivo.
+
+La pantalla muestra **Objetivo:** con su nombre y la **Lista de Actividades** del objetivo. Si el proyecto no tiene objetivos, aparece **El proyecto no tiene objetivos registrados** y un botón para registrarlos en la pantalla de proyectos.
+
+#### 3. Crear o editar una actividad
+
+1. Haga clic en **Nueva Actividad**, o en **Editar actividad** sobre una existente.
+2. Diligencie **Actividad**, **Fecha Inicio**, **Fecha Fin**, **Estado**, **Responsable** y **Descripción**.
+3. Haga clic en **Agregar** si es una actividad nueva, o en **Actualizar** si la está editando.
+
+La actividad, las fechas y la descripción son obligatorias. Debe aparecer **Actividad registrada correctamente** o **Actividad actualizada correctamente**.
+
+<GuideCallout type="warning">
+  Al eliminar una actividad se eliminan todos sus seguimientos y archivos adjuntos. MORCE pide confirmar antes de borrar.
+</GuideCallout>
+
+#### 4. Registrar seguimientos de la actividad
+
+1. En la actividad, haga clic en **Agregar Seguimiento**.
+2. Diligencie el seguimiento.
+3. Haga clic en **Guardar**.
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Fecha** | Fecha del seguimiento. Es obligatoria. |
+| **Descripción** | Lo que se hizo. Es obligatoria, con máximo 200 caracteres. |
+| **Meta** | Meta del objetivo a la que aporta el seguimiento. |
+| **Impacto** | Valor cuantitativo que suma a la meta. Es obligatorio. |
+| **Estado** | Estado en que queda la actividad. |
+| **Archivo** | Evidencia opcional. Aparece como **Archivo Evidencia** en el seguimiento. |
+
+</GuideDataTable>
+
+Debe aparecer **seguimiento registrado correctamente**. Cuando el seguimiento cambia el estado de la actividad aparece **Seguimiento registrado correctamente. El estado de la actividad ha sido actualizado correctamente**. Si adjuntó un archivo, aparece **Seguimiento guardado correctamente**.
+
+Cada seguimiento muestra el estado de la actividad, el impacto, el valor y el nombre de la meta. Puede editarlo o eliminarlo; al eliminar, MORCE pregunta *Esta seguro que desea eliminar el seguimiento*.
+
+#### 5. Archivos del proyecto
+
+El panel **Gestión de archivos del proyecto** muestra los archivos del proyecto seleccionado. Si el proyecto no está terminado, también puede adjuntar archivos:
+
+1. Seleccione el archivo.
+2. Escriba el **Nombre del archivo**.
+3. Haga clic en **+**.
+
+Para borrar un archivo haga clic en la x y confirme *Esta seguro que desea eliminar el archivo?*.
+
+<GuideCallout>
+  Una actividad terminada muestra **Actividad Terminada** y ya no permite editarla, eliminarla ni agregarle seguimientos. Para pasarla a terminada debe tener al menos un seguimiento.
+</GuideCallout>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Por qué no puedo terminar la actividad?">
+    MORCE no deja pasar una actividad a terminada si no tiene seguimientos. Aparece *No se puede cambiar la actividad a estado 'Terminada' por que no tiene seguimientos registrados*.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Por qué no puedo agregar actividades a un proyecto?">
+    Si el proyecto está terminado aparece *El proyecto esta en estado terminado* y no se pueden crear ni editar actividades.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Cómo se ve el avance de las metas?">
+    En la pantalla del [proyecto](/morce/proyectos/proyectos), cada meta muestra una barra con la suma del **Impacto** de sus seguimientos frente al **Valor** de la meta.
+  </GuideFAQItem>
+</GuideFAQ>

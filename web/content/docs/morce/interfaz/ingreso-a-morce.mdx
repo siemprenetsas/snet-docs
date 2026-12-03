@@ -1,0 +1,88 @@
+---
+title: Ingreso a MORCE
+description: "Inicie sesión, recupere su contraseña, elija la institución con la que trabaja y cierre la sesión."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Iniciar sesión y recuperar la contraseña en MORCE. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Cómo se ingresa a MORCE?
+
+MORCE se usa desde el navegador. Para entrar necesita el **usuario** y la **contraseña** que le generó el administrador de su institución en [Gestión de usuarios](/morce/institucion/gestion-de-usuarios). Si tiene acceso a varias instituciones, al entrar elige con cuál va a trabajar.
+
+<GuideImagePending>
+  Pantalla de inicio de sesión (`/Home/Login`) con el texto **¿QUÉ ES MORCE?**, el enlace **Más Información**, el recuadro **Iniciar Sesión** con los campos Usuario y Contraseña, el enlace **Si olvidó su contraseña haga clic AQUÍ** y los botones **Iniciar** e **Iniciar con SNET CORE**. Archivo previsto: `web/public/images/guides/morce/ingreso-a-morce/inicio-de-sesion.webp`.
+</GuideImagePending>
+
+#### 2. Iniciar sesión
+
+1. Escriba su **Usuario**.
+2. Escriba su **Contraseña**.
+3. Haga clic en **Iniciar**.
+
+Si los datos son correctos, MORCE abre el [Escritorio](/morce/interfaz/escritorio). Si no, aparece uno de estos mensajes:
+
+- *Usuario no valido*: el usuario no existe.
+- *Clave incorrecta*: la contraseña no coincide.
+- *El usuario no tiene instituciones asociadas*: su usuario no está vinculado a ninguna institución.
+- *La institución asociada está inactiva*: alguna de las instituciones asociadas a su usuario no tiene el servicio activo.
+- *Señor usuario, usted no se encuentra asociado a una persona. Por favor solicite la asociación al administrador del sistema.*: su usuario no está vinculado a una persona de la comunidad educativa.
+
+El botón **Iniciar con SNET CORE** permite entrar con la cuenta de SNET Core. Si es la primera vez, MORCE le pide iniciar sesión con sus credenciales de MORCE para terminar el registro.
+
+#### 3. Recuperar la contraseña
+
+1. En el inicio de sesión, haga clic en **Si olvidó su contraseña haga clic AQUÍ**.
+2. En **Usuario o Correo electrónico**, escriba su usuario o el correo registrado en sus datos personales.
+3. Haga clic en **Recordar Contraseña**.
+
+Si los datos existen, MORCE envía la contraseña al correo registrado y aparece un mensaje que empieza por *Se ha enviado la contraseña al email: ...* Si en sus datos personales tiene registrado un número de celular, también recibe la contraseña por mensaje de texto.
+
+Los otros mensajes posibles son:
+
+- *El usuario o correo electrónico solicitado no se encuentra registrado. Por favor comuníquese con el personal administrativo de su Institución Educativa.*
+- *El usuario no tiene un correo electrónico registrado. Por favor comuníquese con el personal administrativo de su Institución Educativa.*
+- *Existe mas de un usuario con el email: ... Por favor intente con el Usuario.*
+- *Error al enviar contraseña*: no se pudo enviar el correo. Intente de nuevo más tarde.
+
+Si no tiene correo registrado, solicite a un usuario administrativo de su institución (rector, coordinador o secretaria) que restablezca su contraseña. Use **Volver** para regresar al inicio de sesión.
+
+#### 4. Elegir la institución
+
+Si su usuario está asignado a varias instituciones, después de iniciar sesión aparece **Acceso a Múltiples Instituciones**. Si su usuario está asociado a un municipio, la lista muestra las instituciones de ese municipio.
+
+1. Haga clic en la institución con la que va a ingresar.
+
+Si solo tiene una institución, MORCE entra directamente al Escritorio.
+
+Para cambiar de institución durante la sesión, haga clic en **Cambiar Institución** (las flechas de la barra superior).
+
+<GuideImagePending>
+  Pantalla **Acceso a Múltiples Instituciones** (`/Home/Enrutador`) con el aviso **Información Importante** y la lista **Seleccionar la Institución**. Archivo previsto: `web/public/images/guides/morce/ingreso-a-morce/seleccionar-institucion.webp`.
+</GuideImagePending>
+
+#### 5. Cerrar la sesión
+
+Haga clic en **Salir** en la barra superior, o en el menú de su nombre, en el menú lateral. Cierre la sesión siempre que use un equipo compartido.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿A qué correo llega la contraseña?">
+    Al correo registrado en sus datos personales y, si tiene un celular registrado, también por mensaje de texto. Por eso es importante mantener esos datos actualizados en su [perfil](/morce/interfaz/interfaz-de-usuario).
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Quién puede restablecer mi contraseña?">
+    Según la pantalla de recuperación, solo el rector o los usuarios administrativos autorizados por este. Lo hacen en [Gestión de usuarios](/morce/institucion/gestion-de-usuarios).
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿El personal de soporte me pedirá mi contraseña?">
+    No. La pantalla de recuperación recuerda que el personal de servicio al cliente no debe solicitar su contraseña.
+  </GuideFAQItem>
+</GuideFAQ>

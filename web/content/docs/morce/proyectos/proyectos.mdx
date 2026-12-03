@@ -1,39 +1,118 @@
 ---
 title: Proyectos
-description: "Formule proyectos de promoción y prevención de la ruta de atención integral."
+description: "Formule proyectos de promoción y prevención con sus acciones, objetivos, metas, actividades y soportes."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/morce/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Tutorial
+## Video tutorial
 
 <GuideVideos compact>
-  <YouTube id="Cv2JjlWsIBg" title="Proyectos en MORCE" />
+<YouTube id="Cv2JjlWsIBg" title="Proyectos en MORCE" />
 </GuideVideos>
 
-## Para qué sirven los proyectos
+## Guía paso a paso
 
-El módulo **Proyectos** (26:04) documenta las acciones de **promoción** y **prevención** de la ruta de atención integral. No es el expediente de un caso puntual: es la planeación institucional (proyectos pedagógicos transversales) con objetivos, metas, actividades, evidencias y resultados.
+### 1. ¿Qué es un proyecto en MORCE?
 
-Así el comité puede medir alcance, ajustar estrategias y demostrar lo ejecutado durante el año lectivo.
+Un **proyecto** documenta la planeación institucional de convivencia: qué se va a hacer, en qué fechas, con qué objetivos y metas, y con qué actividades. No es el expediente de un caso puntual; los casos se registran en [Convivencia](/morce/convivencia/ruta-de-atencion).
 
-## Paso a paso
+Cada proyecto tiene **acciones** (tomadas del catálogo de procesos de convivencia), **objetivos**, **metas** por objetivo, **actividades** y archivos. El avance se calcula con los seguimientos de las actividades, que se registran en [Actividades](/morce/proyectos/actividades).
 
-1. Abra **Proyectos** y cree (o actualice) el proyecto con nombre, objetivos y metas.
-2. Asocie las acciones a promoción, prevención o atención, según la norma de convivencia.
-3. Cargue actividades, responsables y fechas. Adjunte evidencias al repositorio cuando existan.
-4. Registre la implementación y los resultados para evaluar si la estrategia funcionó.
-5. Consulte las métricas o reportes del tablero para ver el alcance del proyecto.
+Ingrese a **Proyectos → Proyectos**.
 
-> **Nota:** un proyecto no reemplaza el registro de un caso tipo I, II o III. Si ya hay una situación concreta, documente el expediente en [Convivencia](/morce/convivencia/ruta-de-atencion).
+<GuideImagePending>
+  Pantalla de proyectos (`/Planes/Planes`) con los paneles **Lista proyectos** y **Acciones** a la izquierda, el formulario **Nuevo Proyecto** al centro y los paneles **Lista de objetivos** y **Gestión de archivos**. Archivo previsto: `web/public/images/guides/morce/proyectos/pantalla-proyectos.webp`.
+</GuideImagePending>
+
+#### 2. Registrar un proyecto
+
+1. Diligencie el formulario **Nuevo Proyecto**.
+2. Haga clic en **Registrar**.
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Número** | Consecutivo de la institución. MORCE lo asigna al registrar; después puede cambiarlo. |
+| **Fecha** | Fecha de formulación del proyecto. |
+| **Proyecto** | Nombre del proyecto. Es obligatorio. |
+| **Fecha Inicio** y **Fecha Fin** | Periodo de ejecución. |
+| **Estado** | Se habilita después de registrar el proyecto. |
+| **Descripción** | Justificación y detalle del proyecto. |
+
+</GuideDataTable>
+
+Debe aparecer **Proyecto registrado correctamente**. Si falta el nombre aparece *El nombre del proyecto es un campo obligatorio*.
+
+Para abrir un proyecto existente, búsquelo en **Lista proyectos** con **Buscar Proyecto** y haga clic en la flecha. Cada proyecto de la lista muestra su barra de avance general con el porcentaje. Con un proyecto abierto, el botón **Nuevo** deja el formulario listo para un proyecto nuevo.
+
+#### 3. Asignar acciones
+
+El panel **Acciones** muestra las acciones asignadas al proyecto.
+
+1. Abra la pestaña **Asignar Acciones**.
+2. Elija el proceso de convivencia en la lista.
+3. Use **Buscar Acciones** y haga clic en la acción que quiere asignar.
+
+Debe aparecer **Acción asignada correctamente al proyecto**. Para quitar una acción haga clic en la x y confirme *Esta seguro que desea eliminar la acción?*. La acción solo se desasigna del proyecto; no se borra del catálogo.
+
+Si la acción que necesita no está en la lista, el botón **+** junto a la lista de procesos (su descripción emergente dice **Crear una nueva acción de un proceso**) abre la pantalla de acciones del proceso elegido para crearla. Crear acciones es un permiso del rol; si no lo tiene aparece *El usuario no tiene permiso para registrar acciones de un procesos*.
+
+#### 4. Registrar objetivos y metas
+
+Con el proyecto abierto, debajo del formulario aparece el panel **Objetivos**. Haga clic en el nombre de un objetivo para desplegarlo.
+
+1. Haga clic en **Agregar objetivos**, escriba el **Objetivo** y haga clic en **Agregar**. Debe aparecer **Objetivo registrado correctamente**. Si el objetivo está vacío aparece *La descripción del objetivo es un campo obligatorio*.
+2. En el objetivo desplegado, pestaña **Metas**, haga clic en **Agregar Metas**.
+3. En la ventana **Metas**, escriba el **Nombre** de la meta, el **Valor** (cantidad esperada) y el **Indicador**, y haga clic en **Registrar**. Debe aparecer **Meta registrada correctamente**. Al editar una meta, el botón dice **Actualizar**.
+
+Cada meta muestra una barra de avance: la suma del **Impacto** registrado en los seguimientos de actividades frente al **Valor** de la meta. Cuando el objetivo tiene metas, muestra además su **Progreso general**, que es el avance del objetivo. El avance del proyecto completo se ve en la barra de cada proyecto en **Lista proyectos**.
+
+<GuideImagePending>
+  Panel **Objetivos** de un proyecto con un objetivo desplegado: su **Progreso general**, la pestaña **Metas** (barra de avance, Valor e Indicador) y la pestaña **Actividades** (Responsable, Inicia, Termina). Archivo previsto: `web/public/images/guides/morce/proyectos/objetivos-y-metas.webp`.
+</GuideImagePending>
+
+#### 5. Registrar actividades
+
+1. En el objetivo desplegado, haga clic en **Agregar Actividad**, en la pestaña **Actividades**.
+2. Escriba la **Actividad**, la **Fecha Inicio**, la **Fecha Fin**, el **Estado**, el **Responsable** y la **Descripción**.
+3. Haga clic en **Agregar**.
+
+La actividad, las fechas y la descripción son obligatorias. Debe aparecer **Actividad registrada correctamente**. No se puede crear una actividad en estado terminada. Para editar una actividad, haga clic en el lápiz (**Editar actividad**); el botón de la ventana dice **Actualizar**.
+
+Los seguimientos de cada actividad se registran en [Actividades](/morce/proyectos/actividades).
+
+<GuideCallout type="warning">
+  Al eliminar un objetivo se elimina toda la información relacionada con él, y al eliminar una meta se elimina la información relacionada con ella. MORCE pide confirmar antes de borrar.
+</GuideCallout>
+
+#### 6. Adjuntar archivos, cambiar el estado y descargar informes
+
+- **Gestión de archivos:** seleccione el archivo, escriba el **Nombre del archivo** y haga clic en **+**.
+- **Estado:** cambie el estado y haga clic en **Actualizar**. Debe aparecer **Proyecto actualizado correctamente**.
+- **Número:** puede corregirlo y hacer clic en **Actualizar**. Si el número ya lo tiene otro proyecto aparece *El numero del proyecto que esta intentando actualizar ya esta asignado.*
+- **Opciones:** **Informe** descarga los detalles del proyecto en PDF e **Informe seguimientos** los detalles con los seguimientos.
+
+<GuideCallout type="warning">
+  Un proyecto terminado ya no se puede modificar ni recibir acciones o actividades. Para terminarlo debe tener objetivos registrados; si no, aparece *No se puede cambiar el estado del proyecto a terminado por que no tiene objetivos o seguimientos registrados*.
+</GuideCallout>
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿Quién formula los proyectos en MORCE?">
-    El comité de convivencia y quienes lideran orientación o proyectos transversales. Los docentes pueden participar como responsables de actividades, según el permiso que les den.
+  <GuideFAQItem index="01" question="¿Debo crear un proyecto por cada caso?">
+    No. Los proyectos son estrategias colectivas de la institución. Los casos individuales se registran en [Convivencia](/morce/convivencia/ruta-de-atencion) y las intervenciones en [Orientación](/morce/orientacion/orientacion-escolar).
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿Debo crear un proyecto por cada caso?">
-    No. Los proyectos cubren estrategias colectivas. Los casos individuales van en Convivencia u Orientación.
+  <GuideFAQItem index="02" question="¿Cómo se calcula el avance del proyecto?">
+    Con el **Impacto** que se registra en cada seguimiento de actividad frente al **Valor** de la meta asociada. Cada meta muestra su barra, cada objetivo su **Progreso general** y cada proyecto su barra en **Lista proyectos**. Vea [Actividades](/morce/proyectos/actividades).
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Puedo crear acciones nuevas?">
+    Sí, si su rol tiene el permiso. Las acciones se organizan por proceso de convivencia. En la pestaña **Asignar Acciones**, elija el proceso y haga clic en **+** para abrir la pantalla de acciones de ese proceso. Si no tiene el permiso, pida al administrador que revise los [permisos de su rol](/morce/administracion/administracion).
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Dónde veo el avance de todos los proyectos?">
+    En el [Escritorio](/morce/interfaz/escritorio), con las gráficas **Cantidad de Proyectos por Estado**, **Cantidad de Proyectos por Proceso** y **Progreso Proyectos**.
   </GuideFAQItem>
 </GuideFAQ>

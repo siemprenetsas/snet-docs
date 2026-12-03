@@ -2,6 +2,10 @@
   "title": "Institución",
   "icon": "Building2",
   "pages": [
-    "comunidad-educativa"
+    "datos-de-la-institucion",
+    "comunidad-educativa",
+    "gestion-de-usuarios",
+    "grupos",
+    "comites"
   ]
 }

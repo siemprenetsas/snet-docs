@@ -1,39 +1,131 @@
 ---
 title: Orientación escolar
-description: "Registre atenciones de orientación y haga seguimiento a cada caso."
+description: "Registre intervenciones de orientación escolar, asigne categorías, vincule participantes y adjunte soportes."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/morce/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Tutorial
+## Video tutorial
 
 <GuideVideos compact>
-  <YouTube id="oUnk1BObCCU" title="Orientación escolar en MORCE" />
+<YouTube id="oUnk1BObCCU" title="Orientación escolar en MORCE" />
 </GuideVideos>
 
-## Qué cubre Orientación
+## Guía paso a paso
 
-El módulo **Orientación** (7:50) está pensado para docentes de apoyo, docentes orientadores, psicólogos o psico-orientadores. Permite planificar, ejecutar y evaluar acciones con estudiantes y familias, y llevar el seguimiento de problemáticas **individuales o grupales** (factores psicológicos, sociales o familiares).
+### 1. ¿Qué es una intervención de orientación escolar?
 
-También apoya el registro de estudiantes con necesidades educativas especiales, para que la atención quede documentada y no solo en notas sueltas.
+En MORCE, el trabajo de orientación con estudiantes, familias o grupos se registra como una **intervención**. La intervención guarda el número, la fecha, el asunto, la descripción, el remitente, el estado, las categorías, los participantes y los archivos de soporte. Sobre ella se registran los [seguimientos](/morce/orientacion/seguimiento-de-intervenciones).
 
-## Paso a paso
+Ingrese a **Orientación → Intervenciones**. La pantalla abre la lista de intervenciones de la institución. Al entrar, la lista muestra las intervenciones registradas desde el 1 de enero del año en curso que no están terminadas.
 
-1. Identifique al estudiante (o al grupo) en [Institución](/morce/institucion/comunidad-educativa).
-2. Abra **Orientación** y cree la atención: motivo, tipo de intervención y responsables.
-3. Registre cada sesión o seguimiento: fecha, lo actuado y acuerdos con la familia.
-4. Adjunte evidencias pertinentes (informes, consentimientos, apoyos) respetando reserva y tamaño máximo de archivo.
-5. Revise el avance en reportes o en el tablero para evaluar si la estrategia está funcionando.
+<GuideImagePending>
+  Lista de intervenciones (`/Orientacion/ListaIntervenciones`) con el botón **Nueva**, el buscador, el filtro **Estado**, las fechas **Desde:** y **Hasta:**, el botón **GALERIA** y las tarjetas con **Editar**, **Seguimiento** y **X**. Archivo previsto: `web/public/images/guides/morce/orientacion-escolar/lista-de-intervenciones.webp`.
+</GuideImagePending>
 
-> **Nota:** la información de orientación es sensible. Use MORCE con el perfil asignado y no descargue ni reenvíe expedientes por canales no institucionales.
+#### 2. Buscar y filtrar intervenciones
+
+- **Buscar intervención:** escriba parte del asunto o de la descripción, el número o la fecha, y presione Enter. Si no hay coincidencias aparece *No se encontró ningún resultado con la búsqueda '...'*.
+- **Estado:** al cambiarlo, la lista se filtra de inmediato. Para ver también las intervenciones terminadas, elija **Todos** o el estado correspondiente.
+- **Desde:** y **Hasta:** elija el rango de fechas en que se registraron las intervenciones y haga clic en **Filtrar**.
+- **GALERIA** / **LISTA:** cambia entre la vista en tarjetas y la vista en tabla, con las columnas **Codigo**, **Asunto**, **Descripción**, **Personas Asignandas**, **Registrado por**, **Fecha** y **Opciones**.
+
+En cada intervención:
+
+- **Editar:** abre la intervención.
+- **Seguimiento:** abre los [seguimientos de la intervención](/morce/orientacion/seguimiento-de-intervenciones).
+- **X:** elimina la intervención después de confirmar *Esta seguro que desea eliminar la Intervención?*. Aparece **Intervención eliminada correctamente**.
+
+#### 3. Registrar una intervención
+
+1. Haga clic en **Nueva**.
+2. Diligencie los datos.
+3. Haga clic en **Registrar**.
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Número** | Consecutivo de la institución. MORCE lo asigna al registrar; después puede cambiarlo. |
+| **Fecha** | Fecha de la intervención. |
+| **Asunto** | Título corto. Es obligatorio. |
+| **Descripción** | Motivo y detalle de la intervención. Es obligatoria. |
+| **Remitente** | Quién remite al estudiante o solicita la intervención. |
+| **Estado** | Se habilita después de registrar la intervención. |
+
+</GuideDataTable>
+
+Debe aparecer **Intervención registrada correctamente**. Si falta el asunto aparece *El asunto de la intervención es obligatorio*; si falta la descripción, *La descripción de la intervención es un campo obligatorio*.
+
+<GuideImagePending>
+  Formulario de la intervención (`/Orientacion/Intervenciones?idIntervencion=...`) con los paneles **Categorías**, **Gestión de archivos** y **Comunidad** a la izquierda, el panel **Intervención** con **Opciones**, **Nueva** e **Ir a la lista**, y la **Lista Participantes** debajo. Archivo previsto: `web/public/images/guides/morce/orientacion-escolar/formulario-intervencion.webp`.
+</GuideImagePending>
+
+#### 4. Asignar categorías
+
+El panel **Categorías** se habilita cuando la intervención ya está registrada. Las categorías disponibles son las que la institución creó en [Categorías de orientación](/morce/orientacion/categorias-de-orientacion).
+
+1. Haga clic en **Asignar**.
+2. En la ventana **Categorías**, use **Buscar Categorías** para encontrar la categoría.
+3. Haga clic en la flecha de la categoría.
+
+Debe aparecer **Categoría asignada correctamente**. Si ya estaba asignada aparece *La categoría '...' ya esta asignada a la intervención*. Para quitarla, haga clic en la x y confirme *Esta seguro que desea eliminar la categoría de la intervención?*.
+
+#### 5. Vincular participantes
+
+El panel **Comunidad** se habilita cuando la intervención ya está registrada y no está terminada.
+
+1. Busque a la persona con **Buscar**.
+2. Marque la casilla **Seleccionar** de cada persona.
+3. Haga clic en el botón con el ícono de flecha junto al buscador (su descripción emergente dice **Vincular personas selecionadas**).
+
+Aparece *Participantes asociados correctamente a l aintervención de orientación escolar*. Si una persona ya estaba vinculada aparece *El participante '...' ya está asignado a la intervención*. Cada persona vinculada que tenga un correo válido recibe un aviso de vinculación por correo, y si tiene registrado un número de celular, también un SMS.
+
+En la **Lista Participantes**, debajo del formulario, puede dar **Punto positivo** o **Punto negativo** a cada persona, o eliminarla de la intervención confirmando *Esta seguro que desea eliminar el participante de la intervención?*. Cada usuario califica una vez a cada persona: puede cambiar su calificación de positiva a negativa o al revés, pero si repite la misma aparece *Usted ya califico al participante ...*.
+
+#### 6. Adjuntar archivos
+
+1. En **Gestión de archivos**, seleccione el archivo.
+2. Escriba el **Nombre del archivo**.
+3. Haga clic en **+**.
+
+Para borrar un archivo haga clic en la x y confirme *Esta seguro que desea eliminar el archivo?*.
+
+#### 7. Cambiar el estado, descargar informes y compartir
+
+Cambie el **Estado** y haga clic en **Actualizar**. Debe aparecer **Intervención actualizada correctamente**.
+
+Desde este formulario también puede corregir el **Número**. Si el número ya lo tiene otra intervención aparece *El numero de la intervención que está intentando actualizar ya está asignado.*
+
+Antes de pasar la intervención a terminada, verifique que tenga al menos un participante vinculado y al menos un seguimiento registrado. Al hacer el cambio con **Actualizar**, MORCE lo exige y, si falta alguno, aparece *No se puede cambiar el estado de la intervención a terminado por que no tiene participantes o seguimientos agregados*.
+
+El botón **Opciones** ofrece:
+
+- **Informe:** PDF con los detalles de la intervención.
+- **Informe seguimientos:** PDF con la intervención y sus seguimientos.
+- **Compartir:** abre **Compartir Intervención**. Seleccione las personas o escriba **Otro correo** y haga clic en **Compartir**. Debe aparecer **Intervención compartida exitosamente**. Las personas reciben un correo con un enlace a los detalles de la intervención, que se abre sin iniciar sesión en MORCE; compártala solo con personas autorizadas.
+
+El botón **Seguimientos** abre la intervención en la pantalla de [seguimientos](/morce/orientacion/seguimiento-de-intervenciones).
+
+<GuideCallout type="warning">
+  Una intervención terminada ya no se puede modificar: el estado y **Actualizar** se deshabilitan, ya no se pueden asignar ni quitar categorías ni adjuntar archivos, y el panel **Comunidad** muestra **Esta intervención esta en estado terminada**.
+</GuideCallout>
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿Un caso de bullying se registra aquí o en Convivencia?">
-    La situación de convivencia y el protocolo de la ruta se documentan en Convivencia. Orientación complementa cuando hay atención psico-social o de apoyo.
+  <GuideFAQItem index="01" question="¿Un caso de acoso escolar se registra aquí o en Convivencia?">
+    La situación de convivencia y su protocolo se registran como caso en [Convivencia](/morce/convivencia/ruta-de-atencion). La intervención de orientación se usa para el acompañamiento del estudiante, la familia o el grupo.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿Puedo notificar al acudiente desde orientación?">
-    MORCE puede enviar correo al tutor cuando el proceso institucional lo activa. Confirme con Administración si esa notificación está habilitada para su rol.
+  <GuideFAQItem index="02" question="¿Por qué no puedo pasar la intervención a terminada?">
+    Al cambiar el estado con **Actualizar** en el formulario de la intervención, MORCE exige que tenga al menos un participante y un seguimiento; si falta alguno aparece *No se puede cambiar el estado de la intervención a terminado por que no tiene participantes o seguimientos agregados*. Vincule al menos a un participante y registre al menos un seguimiento antes de cerrarla.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Las categorías de la intervención son las mismas de los casos?">
+    No. Las categorías de orientación las crea su institución en [Categorías de orientación](/morce/orientacion/categorias-de-orientacion). Las de los casos de convivencia vienen de una lista fija.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="¿Dónde veo las intervenciones de un estudiante?">
+    En la ficha de la persona, pestaña **Intervenciones**. Vea [Comunidad educativa](/morce/institucion/comunidad-educativa).
   </GuideFAQItem>
 </GuideFAQ>

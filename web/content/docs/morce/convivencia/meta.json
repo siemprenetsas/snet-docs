@@ -2,6 +2,8 @@
   "title": "Convivencia",
   "icon": "Shield",
   "pages": [
-    "ruta-de-atencion"
+    "ruta-de-atencion",
+    "seguimiento-de-casos",
+    "pasos-protocolos"
   ]
 }

@@ -1,39 +1,172 @@
 ---
 title: Ruta de atención
-description: "Registre casos tipo I, II y III y haga seguimiento al protocolo de convivencia."
+description: "Registre casos de convivencia escolar tipo I, II y III, vincule a los participantes, sus descargos y los soportes del caso."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/morce/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Tutorial
+## Video tutorial
 
 <GuideVideos compact>
-  <YouTube id="rEOeJmKmZOA" title="Convivencia escolar en MORCE" />
+<YouTube id="rEOeJmKmZOA" title="Convivencia escolar en MORCE" />
 </GuideVideos>
 
-## Qué cubre Convivencia
+## Guía paso a paso
 
-El módulo **Convivencia** (6:09) registra las alteraciones de la convivencia y el seguimiento de cada paso del protocolo de la **ruta integral**, con fundamento en la Ley 1620 y el Decreto 1965 de 2013.
+### 1. ¿Qué es un caso de convivencia escolar?
 
-Sirve para situaciones como conflictos, agresiones físicas o verbales y acoso escolar (bullying), clasificadas como **tipo I, II o III**. MORCE guarda participantes, reincidencia, evidencias y el historial de lo actuado, y puede notificar al acudiente por correo.
+En MORCE cada situación que afecta la convivencia se registra como un **caso**. El caso guarda el número, la fecha, el tipo (**Tipo I**, **Tipo II** o **Tipo III**), el asunto, el remitente, la descripción, el estado, las categorías, los participantes con sus descargos y los archivos de soporte. Sobre el caso se registran después los [seguimientos](/morce/convivencia/seguimiento-de-casos).
 
-## Paso a paso
+Ingrese a **Convivencia → Casos**. La pantalla abre la lista de casos de la institución.
 
-1. Confirme que el estudiante y el acudiente existan en [Institución](/morce/institucion/comunidad-educativa).
-2. Abra **Convivencia** y cree el caso: descripción, involucrados y clasificación **tipo I, II o III**.
-3. Siga el protocolo que corresponda: no salte pasos ni cierre el expediente sin el seguimiento exigido.
-4. Adjunte evidencias (actas, relatos, soportes) al repositorio del caso.
-5. Actualice el seguimiento hasta el cierre y, si aplica, active la notificación a la familia.
+<GuideImagePending>
+  Lista de casos (`/Atenciones/ListaAtenciones`) con el botón **Nuevo**, el buscador, el filtro **Estado**, las fechas **Desde:** y **Hasta:** y las tarjetas de casos con los botones **Editar**, **Seguimiento** y **X**. Archivo previsto: `web/public/images/guides/morce/ruta-de-atencion/lista-de-casos.webp`.
+</GuideImagePending>
 
-> **Nota:** la tipología la define la norma y el manual de convivencia, no la urgencia percibida. Si hay duda entre tipo II y III, consulte al comité antes de registrar.
+#### 2. Buscar y filtrar casos
+
+Al abrir la lista, MORCE muestra los casos registrados desde el 1 de enero del año en curso hasta hoy, en todos los estados.
+
+- **Buscar Casos:** escriba parte del asunto, de la descripción, el número del caso o la fecha y presione Enter. La búsqueda no tiene en cuenta el **Estado** ni las fechas: busca en todos los casos de la institución. Si no encuentra nada aparece *No se encontró ningún resultado con la búsqueda '...'*.
+- **Estado:** al cambiarlo, la lista se filtra de inmediato. **Todos** muestra los casos en cualquier estado.
+- **Desde:** y **Hasta:** elija el rango de fechas y haga clic en **Filtrar**.
+
+Cada tarjeta muestra el número, el asunto, el tipo de caso (**Tipo l**, **Tipo ll** o **Tipo lll**), la descripción, las fotos de hasta seis participantes, la fecha y **Registrado por**.
+
+- **Editar:** abre el caso.
+- **Seguimiento:** abre los [seguimientos del caso](/morce/convivencia/seguimiento-de-casos).
+- **X:** elimina el caso.
+
+<GuideCallout type="warning">
+  Al hacer clic en **X**, MORCE pregunta *Esta seguro que desea eliminar el caso?*. Si acepta, se borran el caso y los descargos de sus participantes, y aparece **Caso eliminado correctamente**. No se puede deshacer.
+</GuideCallout>
+
+#### 3. Registrar un caso
+
+1. Haga clic en **Nuevo**.
+2. Diligencie los datos del caso.
+3. Haga clic en **Registrar**.
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Número** | Consecutivo de la institución. MORCE lo asigna al registrar; no se edita al crear el caso. Después de registrado, el número se puede modificar. |
+| **Fecha** | Fecha del caso. Por defecto, la de hoy. |
+| **Tipo Caso** | **Tipo I**, **Tipo II** o **Tipo III**. El botón junto a la lista abre **Detalles del tipo de atención** con la definición de cada tipo según el Decreto 1965 de 2013; haga clic en un tipo para asignarlo al caso. |
+| **Asunto** | Título corto del caso. Es obligatorio. |
+| **Remitente** | Quién reporta la situación. |
+| **Estado** | Al registrar, el caso queda en estado borrador. El campo se habilita después de registrarlo. |
+| **Descripción** | Relato de la situación, con editor de texto enriquecido. |
+
+</GuideDataTable>
+
+Si el registro es correcto aparece **Caso registrado correctamente** y la pantalla queda en el caso guardado. Si falta el asunto aparece *El asunto del caso es obligatorio*.
+
+Al registrar el caso, MORCE crea su primer seguimiento: *Creación del caso N#... - ... en estado borrador*. Lo verá en la pantalla de [seguimientos](/morce/convivencia/seguimiento-de-casos).
+
+El botón **?** y la opción **Ayuda** abren la explicación de qué es la atención en el marco de la Ley 1620 de 2013, con el enlace **Ir a la guia** del Ministerio de Educación.
+
+<GuideImagePending>
+  Formulario del caso (`/Atenciones/Atenciones?idAtencion=...`) con el panel **Caso**, el botón **Opciones**, los campos Número, Fecha, Tipo Caso, Asunto, Remitente, Estado y Descripción, y los botones **Actualizar** y **Seguimientos**. Archivo previsto: `web/public/images/guides/morce/ruta-de-atencion/formulario-del-caso.webp`.
+</GuideImagePending>
+
+#### 4. Asignar categorías al caso
+
+El panel **Tags (Categorias)** se habilita cuando el caso ya está registrado.
+
+1. Haga clic en el campo y elija una o varias categorías de la lista.
+2. Para quitar una, haga clic en la x de la etiqueta.
+
+Las categorías se guardan al agregarlas o quitarlas. Solo puede elegir las categorías de la lista; no se pueden escribir categorías nuevas.
+
+#### 5. Vincular participantes
+
+El panel **Comunidad Educativa** muestra las personas de la institución. Aparece cuando el caso ya está registrado y no está terminado.
+
+1. Busque a la persona con el campo **Buscar**.
+2. Marque la casilla **Seleccionar** de cada persona que va a vincular.
+3. Elija el **Tipo de Involucrado**: **Víctima**, **Agresor**, **Testigo**, **Mediador**, **Incitador**, **Cómplice**, **Denunciante** u **Otro**.
+4. Haga clic en el botón de vincular, junto al tipo.
+
+MORCE muestra *Participantes asociados correctamente al caso de convivencia escolar*. Las personas que ya están en el caso no se vinculan dos veces. Cada persona vinculada que tenga un correo válido recibe el mensaje **Vinculación a caso de convivencia escolar** con los datos del caso. Si tiene registrado un número de celular (10 dígitos que empiezan por 3), también recibe un mensaje de texto con el número del caso.
+
+En la lista aparece un ícono de alerta junto a quien ya está implicado en más de un caso.
+
+<GuideImagePending>
+  Panel **Comunidad Educativa** del caso con el buscador, las casillas **Seleccionar** y la lista **Tipo de Involucrado** abierta. Archivo previsto: `web/public/images/guides/morce/ruta-de-atencion/vincular-participantes.webp`.
+</GuideImagePending>
+
+#### 6. Gestionar participantes y descargos
+
+Debajo del formulario está la pestaña **Participantes**, con la **Lista Participantes** del caso. En cada persona tiene estas opciones:
+
+- **Punto positivo** y **Punto negativo:** suman o restan un punto a la persona. Cada usuario tiene un solo voto por participante: puede cambiarlo de positivo a negativo o al revés, pero si repite el mismo voto aparece *Usted ya califico al participante ...*. Estos puntos alimentan **Destacados** y **Reincidentes** en el [Escritorio](/morce/interfaz/escritorio).
+- **Ícono de la persona:** tiene el color de su rol. Al hacer clic se abre **Rol de la persona involucrada**; elija el **Tipo de involucrado** y haga clic en **Actualizar**. La persona vuelve a recibir el correo de vinculación.
+- En el menú **⋮** de cada persona:
+  - **Desvincular:** retira a la persona del caso.
+  - **Agregar descargos y declaraciones:** en la ventana **Descargos**, registre la **Fecha** y el **Descargo** y haga clic en **Agregar**. La fecha no puede ser mayor a la actual y los dos campos son obligatorios.
+  - **Ver descargos y declaraciones:** abre la pestaña **Declaraciones y Descargos** con lo que la persona ha declarado, con opciones para editar o eliminar cada descargo.
+
+La pestaña **Declaraciones y Descargos** reúne los descargos de todos los participantes, con los más recientes primero. Use la lista de la parte superior para ver los de un participante o los de **Todos los Involucrados**.
+
+Con el caso terminado, estas opciones ya no aparecen.
+
+<GuideCallout type="warning">
+  **Desvincular** quita a la persona del caso junto con los puntos que le asignaron. Antes de continuar, MORCE pide confirmar.
+</GuideCallout>
+
+#### 7. Adjuntar archivos
+
+El panel **Gestión de archivos** se habilita cuando el caso ya está registrado.
+
+1. Seleccione el archivo.
+2. Escriba el **Nombre del archivo**. Debe tener mínimo 5 caracteres; si lo deja vacío, MORCE le asigna un nombre.
+3. Haga clic en **+**.
+
+Debe aparecer **Archivo cargado correctamente**. Si el nombre es muy corto aparece *El nombre del archivo debe contener mínimo 5 caracteres*. Con el caso terminado no se pueden adjuntar archivos.
+
+Se aceptan imágenes, PDF, documentos de Word, Excel y PowerPoint, archivos comprimidos ZIP o RAR, texto, CSV, XML y algunos formatos de audio y video. Para borrar un archivo haga clic en la x y confirme *Esta seguro que desea eliminar el archivo?*.
+
+#### 8. Cambiar el estado, descargar informes y compartir
+
+Con el caso registrado, el campo **Estado** se habilita. Cambie el estado y haga clic en **Actualizar**. Debe aparecer **Caso actualizado correctamente**.
+
+El botón **Opciones** ofrece:
+
+- **Informe:** PDF con los detalles del caso.
+- **Informe seguimientos:** PDF con el caso y sus seguimientos.
+- **Informe Completo:** PDF con el caso, los seguimientos y los descargos.
+- **Compartir:** abre **Compartir Caso**. Seleccione las personas o escriba **Otro correo** y haga clic en **Compartir**. Los destinatarios reciben la **Notificación de Caso de convivencia escolar** con el enlace **Ver mas detalles del caso**. Debe aparecer **Caso compartido exitosamente**.
+
+<GuideCallout type="warning">
+  El enlace **Ver mas detalles del caso** abre una página con los detalles del caso que se puede consultar sin iniciar sesión en MORCE. Compártalo solo con las personas que deben conocer el caso.
+</GuideCallout>
+
+El botón **Seguimientos** abre el caso en la pantalla de [seguimientos](/morce/convivencia/seguimiento-de-casos).
+
+<GuideCallout type="warning">
+  Cuando el caso queda en estado terminado ya no se puede modificar: el estado y **Actualizar** se deshabilitan, el panel **Comunidad Educativa** muestra **Caso en estado terminado** y no se pueden registrar seguimientos.
+</GuideCallout>
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿Qué diferencia hay entre tipo I, II y III?">
-    Tipo I cubre conflictos esporádicos y agresiones que no revisten las características de los tipos II y III. Tipo II y III exigen protocolos más estrictos, incluida la activación de otras entidades cuando corresponde. El video y el manual institucional precisan los criterios.
+  <GuideFAQItem index="01" question="¿Qué diferencia hay entre Tipo I, II y III?">
+    La pantalla **Detalles del tipo de atención** trae la definición del Decreto 1965 de 2013. Tipo I: conflictos manejados inadecuadamente y situaciones esporádicas que no generan daños al cuerpo o a la salud. Tipo II: agresión escolar, acoso escolar y ciberacoso repetidos o sistemáticos, o que causen daños sin generar incapacidad. Tipo III: agresiones que constituyen presuntos delitos y requieren atención de entidades externas.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿El docente puede abrir el caso?">
-    Sí, cuando su rol lo permite: notificar a tiempo es parte del diseño de MORCE. El comité y orientación continúan el protocolo.
+  <GuideFAQItem index="02" question="¿Por qué no puedo pasar el caso a terminado?">
+    Antes de terminar el caso, verifique que tenga vinculados a sus participantes y registrados los seguimientos de la atención. Al cambiar el estado desde el formulario del caso, MORCE no deja terminar un caso que no tiene participantes y tiene menos de dos seguimientos (el seguimiento de creación cuenta como uno). En ese caso la pantalla muestra *Error al actualizar Caso*.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Por qué no veo la Comunidad Educativa ni las categorías?">
+    Esos paneles se habilitan cuando el caso ya está registrado. Mientras tanto muestran *Esta lista será visible una vez haya registrado el caso*.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="Me aparece que no tengo permiso para registrar el caso">
+    Registrar, actualizar y eliminar casos son permisos del rol. Si aparece *El usuario no tiene permiso para registrar casos de convencia escolar* o un mensaje parecido, pida al administrador que revise los [permisos de su rol](/morce/administracion/administracion).
+  </GuideFAQItem>
+  <GuideFAQItem index="05" question="¿Puedo enviar una anotación de la hoja de vida a un caso?">
+    Sí. Al agregar un comentario a una anotación, marque **Enviar esta anotación a un caso de convivencia escolar en la institución**. Vea [Anotaciones](/morce/hoja-de-vida/anotaciones).
   </GuideFAQItem>
 </GuideFAQ>

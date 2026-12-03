@@ -1,0 +1,78 @@
+---
+title: Seguimiento de casos
+description: "Registre los seguimientos de cada caso de convivencia, marque los pasos del protocolo y cambie el estado del caso."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Registrar seguimientos a un caso de convivencia escolar. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué es el seguimiento de un caso?
+
+Cada actuación sobre un caso de convivencia se registra como un **seguimiento**: qué se hizo, en qué fecha, en qué estado queda el caso, qué **pasos del protocolo** se cumplieron y qué documentos lo soportan. Los seguimientos se registran en la pantalla de seguimientos; mientras no haya un caso seleccionado, su panel se titula **Seguimientos de los casos**.
+
+Ingrese desde la lista de casos con el botón **Seguimiento**, o desde el caso con el botón **Seguimientos**. Vea [Ruta de atención](/morce/convivencia/ruta-de-atencion).
+
+<GuideImagePending>
+  Pantalla de seguimientos (`/SeguimientosAtencion/SeguimientosAtencion?idAtencionSe=...`) con el panel **Lista Casos** a la izquierda, el encabezado con el número y asunto del caso, el formulario (descripción, Fecha, Dejar en el estado, Documentos, Pasos a seguir) y las pestañas **Lista Participantes** y **Soportes**. Archivo previsto: `web/public/images/guides/morce/seguimiento-de-casos/pantalla-seguimientos.webp`.
+</GuideImagePending>
+
+#### 2. Seleccionar el caso
+
+El panel **Lista Casos** muestra los casos de la institución con su número y asunto. Use **Buscar Caso** para filtrarlos y haga clic en la flecha del caso para cargar sus seguimientos.
+
+El encabezado muestra el número y el asunto del caso, con su color según el tipo. El botón **Opciones** ofrece **Informe**, **Informe seguimientos** e **Informe Completo**, y la flecha de regreso abre los **Detalles del caso**.
+
+#### 3. Registrar un seguimiento
+
+1. Escriba la descripción del seguimiento en el editor.
+2. Revise la **Fecha**.
+3. En **Dejar en el estado**, elija el estado en que queda el caso.
+4. Si tiene un soporte, selecciónelo en **Documentos**.
+5. En **Pasos a seguir**, elija los pasos del protocolo que cumplió con este seguimiento.
+6. Haga clic en **Registrar**.
+
+Debe aparecer **Seguimiento agregado correctame**. Si la descripción está vacía aparece *La descripción del seguimiento es obligatoria*.
+
+**Pasos a seguir** lista los pasos que la institución configuró para el tipo del caso en [Pasos protocolos](/morce/convivencia/pasos-protocolos). Si no hay pasos configurados para ese tipo, la lista queda vacía.
+
+<GuideCallout>
+  Encima del formulario se ve la descripción del caso, para que tenga el contexto mientras escribe el seguimiento.
+</GuideCallout>
+
+#### 4. Editar o eliminar un seguimiento
+
+Debajo del formulario aparece la lista de seguimientos del caso, con el usuario que lo registró, la descripción, los **Pasos Protocolos** y la fecha en que se registró el seguimiento. El primero es el que MORCE crea al registrar el caso: *Creación del caso N#... - ... en estado borrador*.
+
+- **Editar seguimiento:** carga el seguimiento en el formulario. Haga los cambios y haga clic en **Actualizar**. Debe aparecer **Seguimiento actualizado correctame**. Use **Limpiar** para volver a un formulario vacío.
+- **Eliminar seguimiento:** pide confirmar *Esta seguro que desea eliminar el seguimiento?* y muestra **Seguimiento eliminado correctamente**.
+
+#### 5. Consultar participantes y soportes
+
+- **Lista Participantes:** las personas vinculadas al caso. Use **Buscar Participante** para filtrar.
+- **Soportes:** los archivos del caso, incluidos los que se cargaron en los seguimientos.
+
+<GuideCallout type="warning">
+  Si el caso está en estado terminado, la **Fecha**, **Dejar en el estado** y **Documentos** se deshabilitan, **Pasos a seguir** no aparece y el botón **Registrar** no se muestra. Tampoco aparecen las opciones para editar o eliminar seguimientos.
+</GuideCallout>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Por qué la lista Pasos a seguir está vacía?">
+    Los pasos dependen del tipo del caso y de lo que su institución configuró en [Pasos protocolos](/morce/convivencia/pasos-protocolos). Si no hay pasos para ese tipo, la lista no tiene opciones.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Puedo cambiar el estado del caso desde el seguimiento?">
+    Sí. **Dejar en el estado** cambia el estado del caso al guardar el seguimiento. Si el estado no se pudo actualizar, aparece *Seguimiento actualizado correctamente, pero hubo error al actualizar el estado del caso*.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Quién puede registrar seguimientos?">
+    Los usuarios cuyo rol tenga el permiso. Si no lo tiene, aparece *El usuario no tiene permiso para registrar seguimientos*.
+  </GuideFAQItem>
+</GuideFAQ>

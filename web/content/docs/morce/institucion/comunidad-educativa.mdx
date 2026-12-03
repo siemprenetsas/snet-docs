@@ -1,38 +1,101 @@
 ---
 title: Comunidad educativa
-description: "Gestione la información institucional y las personas de la comunidad educativa."
+description: "Consulte y registre las personas de la institución, una a una o con carga masiva, y revise la ficha de cada persona."
 guide: true
 legacyUrl: "https://ayuda.siempre.net.co/morce/"
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
 ---
 
-## Tutorial
+## Video tutorial
 
 <GuideVideos compact>
-  <YouTube id="BzHd0YHqOA0" title="Institución en MORCE" />
+<YouTube id="BzHd0YHqOA0" title="Institución en MORCE" />
 </GuideVideos>
 
-## Para qué sirve Institución
+## Guía paso a paso
 
-El módulo **Institución** (18:17) concentra la información de la sede y de las personas que integran la comunidad educativa: **directivos**, **docentes**, **estudiantes** y **acudientes**.
+### 1. ¿Qué es la comunidad educativa en MORCE?
 
-Sin este directorio al día no es posible asociar un caso, una atención de orientación o una notificación a la familia. MORCE trabaja sobre personas ya identificadas, no sobre registros anónimos sueltos.
+La **comunidad educativa** es el directorio de personas de la institución: estudiantes, docentes, directivos, acudientes y demás funcionarios. Los casos, intervenciones, anotaciones, grupos y comités trabajan sobre estas personas; por eso deben existir aquí antes de vincularlas.
 
-## Paso a paso
+Ingrese a **Institución → Comunidad Educativa**.
 
-1. Abra **Institución** y verifique los datos generales de la sede (nombre, códigos y contactos que use su institución).
-2. Revise el listado de **directivos** y **docentes**: quien reporta o hace seguimiento debe existir como usuario o como persona vinculada.
-3. Confirme **estudiantes** y sus **acudientes**. El correo del tutor es el que recibe las notificaciones de convivencia cuando el proceso lo activa.
-4. Actualice un registro cuando cambie el acudiente, el grado o el estado del estudiante, para que los casos posteriores queden bien asociados.
+<GuideImagePending>
+  Pantalla **Comunidad Educativa** (`/Comunidad/Index`) con el botón **Registrar personas**, el buscador con el botón **Buscar**, las tarjetas de personas con el botón **Editar** y la paginación. Archivo previsto: `web/public/images/guides/morce/comunidad-educativa/pantalla-comunidad.webp`.
+</GuideImagePending>
 
-> **Nota:** la carga masiva o la sincronización con SINAI, si su institución la tiene, la define el administrador. No duplique personas a mano si ya existen en el directorio.
+#### 2. Buscar personas
+
+Escriba nombres, apellidos o número de identificación y haga clic en **Buscar**. Cada tarjeta muestra el nombre, el tipo y número de documento, la foto, el sexo, el email y el teléfono. Use los botones de paginación para recorrer la lista.
+
+Haga clic en **Editar** para abrir la ficha de la persona.
+
+#### 3. Registrar una persona
+
+1. Haga clic en **Registrar personas**.
+2. En **Registro individual de personas**, haga clic en **Registrar nueva persona**. La ficha se abre en otra pestaña.
+3. Diligencie los **Datos de la persona** y haga clic en **Registrar**.
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Nombres** y **Apellidos** | Nombre completo. Son obligatorios. |
+| **Documento** y **Tipo de Documento** | Identificación. Son obligatorios. |
+| **Id Externo** | Código de la persona en otro sistema, como SINAI. Complételo o revíselo al actualizar la ficha. |
+| **F. de Nacimiento** | Fecha de nacimiento. |
+| **Sexo** | Sexo de la persona. |
+| **Teléfono** y **Email** | Datos de contacto. El correo recibe los avisos de MORCE, como la vinculación a un caso. |
+| **Tipo persona** | Rol de la persona en la comunidad, por ejemplo estudiante o funcionario. |
+
+</GuideDataTable>
+
+Debe aparecer **Datos de la persona registrados correctamente**. MORCE no registra dos personas con el mismo número de documento en la institución. Si registró un correo, la persona recibe un aviso de registro.
+
+#### 4. Cargar personas de forma masiva
+
+1. Haga clic en **Registrar personas**.
+2. En **Carga masiva de personas**, haga clic en **Descargar plantilla**.
+3. Diligencie la plantilla de Excel. El tipo de documento y el sexo se eligen de una lista.
+4. Seleccione el archivo y haga clic en **Registro Masivo**.
+5. Espere el mensaje final. La pantalla indica *Este proceso puede tardar vario minutos porfavor espere....*
+
+Debe aparecer **Proceso de carga masiva a finalizado correctamente**. El archivo queda en **Lista de bases de datos cargadas**; ábralo para revisar las columnas **Guardado** y **Resultados de registro**, que indican qué pasó con cada fila. Revíselas también si la persona ya estaba registrada en la institución.
+
+La plantilla es la misma para todas las instituciones y no trae las personas de su institución: diligencie usted los datos de cada persona.
+
+<GuideCallout type="warning">
+  La plantilla tiene un formato definido. Si cambia sus columnas, MORCE muestra *La carga masiva de personas tiene un formato de excel definido por favor descarguelo e intente nuevamente*. Solo se aceptan archivos XLS o XLSX.
+</GuideCallout>
+
+#### 5. Revisar la ficha de la persona
+
+La ficha (**Datos de la persona**) tiene a la izquierda el panel **Comunidad educativa**, con las pestañas **Funcionarios**, **Grupos** y **Comunidad**, para pasar de una persona a otra.
+
+Debajo de los datos aparecen las pestañas:
+
+- **Intervenciones:** intervenciones de orientación en las que participa la persona.
+- **Casos:** casos de convivencia escolar en los que está vinculada.
+- **Anotaciones SINAI** y **Ficha Observador SINAI:** solo para estudiantes, cuando la institución tiene activo SINAI ONLINE. Muestran las anotaciones y la ficha del observador registradas en SINAI.
+
+Para cambiar los datos, edítelos y haga clic en **Actualizar**. Debe aparecer **Datos actualizados correctamente**.
+
+Para cambiar la foto, selecciónela en el campo que está debajo de la foto actual (imagen JPG, PNG o BMP) y haga clic en **Actualizar**. Debe aparecer **Foto cargada correctamente**. Cuando hay una foto seleccionada, MORCE guarda solo la foto: haga los demás cambios de datos por separado.
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿Puedo registrar un caso sin el estudiante en Institución?">
-    No es el flujo previsto. Primero identifique al estudiante y al acudiente; después abra el caso o la atención.
+  <GuideFAQItem index="01" question="¿Puedo registrar un caso sin la persona en la comunidad?">
+    No. El panel **Comunidad Educativa** del caso solo muestra personas registradas. Regístrela primero aquí.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿Quién mantiene este directorio?">
-    Suele hacerlo quien administra MORCE en la institución (rectoría, coordinación o el perfil que asignen). Los docentes consultan; no todos editan.
+  <GuideFAQItem index="02" question="¿Registrar una persona le crea usuario para entrar a MORCE?">
+    No. El usuario de acceso se genera aparte, en [Gestión de usuarios](/morce/institucion/gestion-de-usuarios).
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Por qué no veo las pestañas de SINAI?">
+    Solo aparecen en la ficha de estudiantes y cuando la institución tiene activo SINAI ONLINE.
+  </GuideFAQItem>
+  <GuideFAQItem index="04" question="Me aparece que no tengo permiso para registrar personas">
+    Registrar y actualizar personas son permisos del rol. Pida al administrador que revise los [permisos de su rol](/morce/administracion/administracion).
   </GuideFAQItem>
 </GuideFAQ>

@@ -2,6 +2,8 @@
   "title": "Orientación",
   "icon": "HeartHandshake",
   "pages": [
-    "orientacion-escolar"
+    "orientacion-escolar",
+    "seguimiento-de-intervenciones",
+    "categorias-de-orientacion"
   ]
 }

@@ -1,0 +1,78 @@
+---
+title: Tipos de anotaciones
+description: "Configure los tipos de anotación y la información complementaria de cada categoría de la hoja de vida."
+guide: true
+lastModified: 2026-12-02
+lastReviewed: 2026-12-02
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Configurar tipos de anotaciones e información complementaria. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué se configura para la hoja de vida?
+
+Antes de registrar [anotaciones](/morce/hoja-de-vida/anotaciones), cada institución define dos listas por categoría:
+
+- **Tipos anotaciones:** los tipos que el usuario elige en **Tipo Anotación**.
+- **Información complementaria de las anotaciones:** los campos adicionales que aparecen en la pestaña **Información complementaria** de cada anotación.
+
+Las dos pantallas tienen el botón **Implementar**, que carga los tipos o los elementos genéricos que trae MORCE.
+
+Ingrese a **Hoja de vida → Tipos anotaciones** o **Hoja de vida → Información complementaria**.
+
+<GuideImagePending>
+  Pantalla **Tipos anotaciones** (`/TiposAnotaciones/TiposAnotaciones`) con la **Lista de tipos de anotaciones**, el buscador y los botones **Nuevo** e **Implementar**, y la ventana **Tipo de anotación** abierta. Archivo previsto: `web/public/images/guides/morce/tipos-de-anotaciones/pantalla-tipos-anotaciones.webp`.
+</GuideImagePending>
+
+#### 2. Crear tipos de anotación
+
+1. Haga clic en **Nuevo**.
+2. En la ventana **Tipo de anotación**, escriba el **Tipo**.
+3. Elija la categoría en **Tipo Anotación**.
+4. Escriba la **Descripción**.
+5. Haga clic en **Guardar**.
+
+Debe aparecer **Tipo anotación registrada exitosamente**. Para cargar los tipos genéricos de MORCE haga clic en **Implementar**; debe aparecer **Tipos de anotación genéricos implementados correctamente**. Después, revise la **Categoria:** de cada tipo cargado y, si no corresponde, cámbiela con **Editar tipo anotación**.
+
+En la lista, use **Buscar tipo anotación** para filtrar. Cada tipo muestra su descripción y **Categoria:**. Use **Editar tipo anotación** para cambiarlo o la x para eliminarlo, después de confirmar *Esta seguro que desea eliminar el tipo de anotación*.
+
+<GuideCallout type="warning">
+  No se puede eliminar un tipo que ya se usó en alguna anotación o seguimiento de la hoja de vida. En ese caso aparece *Error al eliminar tipo anotación. No se puede eliminar el tipo de anotación por que este, esta relacionado con alguna anotación o seguiento de la hoja de vida de uno o varios estudiantes!*.
+</GuideCallout>
+
+#### 3. Crear la información complementaria
+
+<GuideImagePending>
+  Pantalla **Información complementaria de las anotaciones** (`/ElementosAnotaciones/TiposElementos`) con la **Lista de información complementaria** y la ventana **Tipo elemento** abierta. Archivo previsto: `web/public/images/guides/morce/tipos-de-anotaciones/pantalla-informacion-complementaria.webp`.
+</GuideImagePending>
+
+1. Haga clic en **Nuevo**. Se abre la ventana **Tipo elemento**.
+2. Revise el **Orden**: al crear, MORCE asigna el siguiente número y el campo queda bloqueado.
+3. Elija la categoría en **Tipo**.
+4. Escriba el **Nombre del elemento** y la **Descripción**.
+5. Haga clic en **Guardar**.
+
+Debe aparecer **Tipo elemento registrado exitosamente**. El botón **Implementar** carga los elementos genéricos y muestra **Elementos de información complementaria implemntados correctamente**. Después, revise la categoría de cada elemento cargado y, si no corresponde, cámbiela editándolo.
+
+En la lista, cada elemento muestra el orden, el nombre, la categoría y la descripción. Para cambiar el orden, la categoría, el nombre o la descripción, haga clic en el ícono de editar del elemento, haga los cambios y haga clic en **Guardar**. Antes de guardar, verifique que en **Tipo** esté seleccionada la categoría correcta. Debe aparecer **Tipo elemento actualizado exitosamente**. Si el orden ya está usado aparece *El orden que le esta intentando asignar al elemento ya esta asignado. Por favor verifique*.
+
+Para eliminar un elemento, confirme *Esta seguro que desea eliminar el tipo de elemento de información complementaria de las anotaciones*. Si el elemento ya tiene datos en alguna anotación, no se elimina.
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question="¿Las categorías se pueden crear aquí?">
+    No. Las categorías son fijas en MORCE. En estas pantallas se crean los tipos y los campos de información complementaria de cada categoría.
+  </GuideFAQItem>
+  <GuideFAQItem index="02" question="¿Qué pasa si uso Implementar varias veces?">
+    El botón carga los tipos o elementos genéricos de MORCE para su institución. Revise la lista después de usarlo y elimine los que no necesite y que no tengan anotaciones.
+  </GuideFAQItem>
+  <GuideFAQItem index="03" question="¿Quién puede configurar estas listas?">
+    Los usuarios cuyo rol tenga los permisos de tipos de anotación y de elementos de las anotaciones. Revise los [permisos de su rol](/morce/administracion/administracion).
+  </GuideFAQItem>
+</GuideFAQ>
