@@ -34,6 +34,30 @@ export type SearchTool = Tool<{
   limit: number;
 }>;
 
+function createSessionId(): string {
+  return typeof crypto !== 'undefined' && 'randomUUID' in crypto
+    ? crypto.randomUUID()
+    : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
+}
+
+/** Transporte del chat con un sessionId por conversación (agrupa la traza en Langfuse). */
+function createChatSession() {
+  let sessionId: string | null = null;
+
+  return {
+    transport: new DefaultChatTransport<ChatUIMessage>({
+      api: '/api/chat',
+      body: () => {
+        sessionId ??= createSessionId();
+        return { sessionId };
+      },
+    }),
+    resetSession() {
+      sessionId = null;
+    },
+  };
+}
+
 const Context = createContext<{
   open: boolean;
   setOpen: (open: boolean) => void;
@@ -346,12 +370,15 @@ function Message({
 
 export function AISearch({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false);
-  const chat = useChat<ChatUIMessage>({
-    id: 'search',
-    transport: new DefaultChatTransport({
-      api: '/api/chat',
-    }),
-  });
+  const [session] = useState(createChatSession);
+  const chat = useChat<ChatUIMessage>({ id: 'search', transport: session.transport });
+  const isEmpty = chat.messages.length === 0;
+  const { resetSession } = session;
+
+  // Una sesión de Langfuse por conversación: se renueva al limpiar el chat.
+  useEffect(() => {
+    if (isEmpty) resetSession();
+  }, [isEmpty, resetSession]);
 
   return (
     <Context value={useMemo(() => ({ chat, open, setOpen }), [chat, open])}>{children}</Context>
