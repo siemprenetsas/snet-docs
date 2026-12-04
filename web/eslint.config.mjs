@@ -5,6 +5,22 @@ import nextTs from "eslint-config-next/typescript";
 const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
+  {
+    // Las páginas se piden solo al hacer clic: ningún enlace precarga guías.
+    // Todo enlace interno pasa por components/no-prefetch-link.tsx.
+    rules: {
+      "no-restricted-imports": ["error", {
+        paths: [{
+          name: "next/link",
+          message: "Use '@/components/no-prefetch-link': next/link precarga páginas y multiplica las peticiones.",
+        }],
+      }],
+    },
+  },
+  {
+    files: ["components/no-prefetch-link.tsx"],
+    rules: { "no-restricted-imports": "off" },
+  },
   globalIgnores([
     ".next/**",
     ".source/**",

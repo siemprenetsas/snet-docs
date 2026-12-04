@@ -19,9 +19,10 @@ export const docs = defineDocs({
 type MdNode = { type: string; name?: string | null; children?: MdNode[] };
 
 /**
- * Quita los bloques <GuideImagePending> (capturas que todavía no existen) del
- * sitio publicado: no se muestran, no entran al buscador ni al texto que lee el
- * asistente. En `pnpm dev` siguen visibles para quien redacta las guías.
+ * Quita los bloques <GuideImagePending> (capturas que todavía no existen) en
+ * todos los entornos: no se muestran, no entran al buscador ni al texto que lee
+ * el asistente. El inventario está en docs/capturas-pendientes.xlsx.
+ * Para verlos en local, arranque con SHOW_PENDING_CAPTURES=true pnpm dev.
  * Cuando la captura exista, se reemplaza el bloque por <GuideImageTrigger>.
  */
 function remarkHidePendingCaptures() {
@@ -34,7 +35,7 @@ function remarkHidePendingCaptures() {
   };
 
   return (tree: MdNode) => {
-    if (process.env.NODE_ENV === 'production') removePending(tree);
+    if (process.env.SHOW_PENDING_CAPTURES !== 'true') removePending(tree);
   };
 }
 
